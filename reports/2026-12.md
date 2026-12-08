@@ -97,4 +97,5 @@ Entre 2026-11-08 y 2026-12-08 KRA encontró **57 ensayos** reclutando o a punto 
 - Temas actualizados: 6
 - Knowledge Deltas: 11
 - Estudios implicados: 6
+- Ejecución: RUN-0003 (2026-12-08T18:37:40 → None)
 - Coste: $0.00 · Proveedor: manual
