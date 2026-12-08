@@ -1,9 +1,10 @@
 # KRA — common tasks. Run `make help` to list them.
 .PHONY: help test benchmark run discover report insights stats
 
-# Same interpreter choice as the ./kra launcher: KRA_PYTHON, then pyenv, then PATH — the
-# first one that can import pydantic (the system python3 often cannot).
-PYTHON ?= $(shell for p in "$$KRA_PYTHON" "$$(pyenv which python 2>/dev/null)" python3 python; do \
+# Same interpreter choice as the ./kra launcher: KRA_PYTHON, pyenv, PATH, then the installed
+# pyenv versions — the first one that can import pydantic (system python3 often cannot).
+PYTHON ?= $(shell for p in "$$KRA_PYTHON" "$$(pyenv which python 2>/dev/null)" python3 python \
+	$$(ls -1d "$${PYENV_ROOT:-$$HOME/.pyenv}"/versions/*/bin/python 2>/dev/null | sort -rV); do \
 	[ -n "$$p" ] && "$$p" -c "import pydantic" >/dev/null 2>&1 && { echo "$$p"; break; }; done)
 
 help:

@@ -18,6 +18,14 @@ pick_python() {
     pyenv_py="$(pyenv which python 2>/dev/null || true)"
     [ -n "$pyenv_py" ] && candidates=("$pyenv_py" "${candidates[@]}")
   fi
+  # Fallback when `pyenv which` cannot run (e.g. inside a sandbox): the installed pyenv
+  # versions, newest first.
+  local root="${PYENV_ROOT:-$HOME/.pyenv}" v
+  if [ -d "$root/versions" ]; then
+    for v in $(ls -1 "$root/versions" 2>/dev/null | sort -rV); do
+      candidates+=("$root/versions/$v/bin/python")
+    done
+  fi
   local py
   for py in "${candidates[@]}"; do
     if command -v "$py" >/dev/null 2>&1 && "$py" -c "import pydantic" >/dev/null 2>&1; then
