@@ -202,7 +202,8 @@ are the Gold Standard `areas`; `area_to_topic_id()` maps them to `TOPIC-…` ids
   `run research [--no-discover]`, `review-package --discovery YYYY-MM`, `consolidate-topic`,
   `report-month`, `insights-month`, `obsidian-sync`, `track` (personal measurements, local),
   `translations` (registers canonical texts lacking a Spanish Translation),
-  `recalibrate [--apply]` (replay confidence with the current model), `stats`;
+  `recalibrate [--apply]` (replay confidence with the current model), `consulta` (specialist
+  visit sheet, personal), `stats`;
   benchmark: `benchmark --model stub|fake|manual|claude`, `review-package`; legacy MVP:
   `ingest`, `review`, `consolidate`, `report`, `insight`, `list`, `run paper`. `make help`
   lists the shortcuts.
@@ -274,7 +275,8 @@ gap.
   reinterpreting; keep numbers, drug and device names. Leave a slot empty rather than guess —
   the view then shows the English original.
 - **Privacy:** the repository is **public** on GitHub. The Patient Profile, `tracking.jsonl`
-  and Personal Insights (`reports/*-insights.md`, `Insight-*.md`) are gitignored and never
+  Personal Insights (`*-insights.md`, `Insight-*.md`) and the visit sheet (`*-consulta.md`,
+  `Consulta-*.md`) are gitignored and never
   leave the machine — never put anything from `patient/` into a source query, a commit, an
   example in docs or a request to an outside service.
 

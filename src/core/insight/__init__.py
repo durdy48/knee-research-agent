@@ -10,6 +10,7 @@ from .engine import (
     InsightItem,
     PersonalInsightEngine,
     PersonalInsightReport,
+    personal_match,
 )
 
 __all__ = [
@@ -17,4 +18,5 @@ __all__ = [
     "PersonalInsightReport",
     "InsightItem",
     "DISCLAIMER",
+    "personal_match",
 ]

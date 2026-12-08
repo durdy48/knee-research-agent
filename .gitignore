@@ -23,6 +23,9 @@ patient/tracking.jsonl
 # Personal Insights are derived from the profile — keep them local too (the repo is public).
 reports/*-insights.md
 obsidian/Informes/*/Insight-*.md
+# The specialist visit sheet is ordered and worded from the profile: local too.
+reports/*-consulta.md
+obsidian/Informes/*/Consulta-*.md
 
 # Generated benchmark artefacts (keep the curated reviews, drop generated packages)
 runs/manual/packages/

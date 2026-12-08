@@ -161,6 +161,22 @@ def _novelty(impacts: set) -> float:
     return 0.0
 
 
+def personal_match(topic: ClinicalTopic, ctx: PersonalContext) -> tuple:
+    """(score 0..1, why[], touches_treatment) — how much a topic concerns this person,
+    independent of this month's changes. Generic wording; never echoes the profile."""
+    terms = _topic_terms(topic)
+    on_treatment = _matches(ctx.variables.current_treatments, terms)
+    why: List[str] = []
+    if on_treatment:
+        why.append("afecta a un tratamiento que sigues")
+    if _matches(ctx.patient.diagnoses + ctx.patient.injury_history + ctx.patient.surgeries, terms):
+        why.append("tiene que ver con tu diagnóstico o tus lesiones")
+    if _goal_match(terms, ctx) >= 0.8:
+        why.append("está ligado a tus objetivos")
+    score = round((_clinical_match(terms, ctx) + _goal_match(terms, ctx)) / 2, 3)
+    return score, why, on_treatment
+
+
 class PersonalInsightEngine:
     def generate(self, month: str, topics: List[ClinicalTopic], deltas_by_topic: dict,
                  ctx: PersonalContext) -> PersonalInsightReport:
@@ -198,14 +214,7 @@ class PersonalInsightEngine:
             else:
                 msg = (f"Nueva evidencia en {t.name} que conviene seguir; todavía no modifica "
                        "el consenso.")
-            on_treatment = _matches(ctx.variables.current_treatments, terms)
-            why: List[str] = []
-            if on_treatment:
-                why.append("afecta a un tratamiento que sigues")
-            if _matches(ctx.patient.diagnoses + ctx.patient.injury_history + ctx.patient.surgeries, terms):
-                why.append("tiene que ver con tu diagnóstico o tus lesiones")
-            if _goal_match(terms, ctx) >= 0.8:
-                why.append("está ligado a tus objetivos")
+            _, why, on_treatment = personal_match(t, ctx)
             order = {"Contradiction": 0, "New": 1, "Reinforcement": 2}
             evidence = sorted(((d.get("impact"), ev) for d in ds for ev in d.get("evidence", [])),
                               key=lambda x: order.get(x[0], 9))

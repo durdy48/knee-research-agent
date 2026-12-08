@@ -7,6 +7,11 @@ semantic versioning once it leaves the Release Candidate phase.
 ## [Unreleased] — Release Candidate (RC1), hardening
 
 ### Added
+- **Specialist visit sheet** (`kra consulta [--area] [--top N]`): one printable section per
+  treatment (evidence state and evolution, strongest studies for/against with their main
+  finding in Spanish, recruiting trials, questions, notes). Ordered from the profile, so it
+  is gitignored like the insights; `obsidian-sync` copies it as `Consulta-YYYY-MM.md`.
+  20 study findings translated.
 - **Personal Insight that cites studies**: per topic, why it matters to you (treatment,
   diagnosis, goals — generic wording, never echoing the profile), each study that reinforces
   or questions it, the confidence move, a prudent reading and points for the specialist;

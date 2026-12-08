@@ -47,7 +47,8 @@ def sync_obsidian(month: Optional[str] = None) -> Path:
         month_dir.mkdir(parents=True, exist_ok=True)
         for src_name, dst_name in [(f"{month}.md", f"Informe-{month}.md"),
                                    (f"{month}-insights.md", f"Insight-{month}.md"),
-                                   (f"{month}-descubrimientos.md", f"Descubrimientos-{month}.md")]:
+                                   (f"{month}-descubrimientos.md", f"Descubrimientos-{month}.md"),
+                                   (f"{month}-consulta.md", f"Consulta-{month}.md")]:
             src = reports / src_name
             if src.is_file():
                 (month_dir / dst_name).write_text(src.read_text(encoding="utf-8"), encoding="utf-8")

@@ -132,6 +132,15 @@ def main() -> int:
                    "no diagnostica, no prescribe"]:
             assert s_ in ins, f"missing in insight: {s_}"
 
+        # Specialist visit sheet: strongest studies, questions, room for notes; stays local.
+        from application.use_cases.specialist_sheet import consult_texts, generate_specialist_sheet
+        sheet = generate_specialist_sheet(month="2026-12", out_dir=root / "tmp-sheet").read_text(encoding="utf-8")
+        for s_ in ["# Hoja para tu consulta", "## 1. PRP (plasma rico en plaquetas)", "### Lo que dicen los estudios más sólidos",
+                   "*Paper 1*", "### Preguntas y puntos para tu especialista", "### Notas de la consulta",
+                   "no diagnostica, no prescribe"]:
+            assert s_ in sheet, f"missing in sheet: {s_}"
+        assert "From the abstract." in consult_texts()  # findings are registered for translation
+
         # Canonical texts: registered as pending, then shown in Spanish once translated.
         from infrastructure.repositories.text_translations import add_pending, view_texts
         texts = view_texts()

@@ -170,7 +170,9 @@ KRA had no input, not that it needed more features.
 - [x] **1. A Personal Insight that cites studies** — per topic: why it matters to you, which
   studies reinforce or question it (title, design, year, link), the confidence move, a
   prudent reading and points for the specialist; method recalibrations reported apart.
-- [ ] **3. Specialist visit sheet** — one page per treatment, printable.
+- [x] **3. Specialist visit sheet** — `kra consulta`: per treatment, ordered by what matters to
+  you: evidence state and its evolution, strongest studies for/against with their main finding
+  in Spanish, recruiting trials, questions, room for notes. Personal → local only.
 - [ ] **5. Approve changes before consolidating** — human check of the month's proposed deltas.
 - [ ] **6. Monthly autopilot** — discover → translate → review → approve → run → sync → notify.
 - [ ] **4. One Obsidian note per study.**

@@ -200,10 +200,25 @@ def cmd_recalibrate(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_consulta(args: argparse.Namespace) -> int:
+    from application.use_cases.specialist_sheet import consult_texts, generate_specialist_sheet
+    from infrastructure.repositories.text_translations import TextTranslations
+
+    out = generate_specialist_sheet(month=args.month, areas=args.area or None, top=args.top)
+    print(f"Specialist visit sheet (personal, local only): {out}")
+    tr = TextTranslations()
+    missing = [t for t in consult_texts() if not tr.has(t)]
+    if missing:
+        print(f"Study findings pending Spanish Translation: {len(missing)} — run ./kra translations")
+    print("Print it, or in Obsidian use 'Export to PDF' after ./kra obsidian-sync.")
+    return 0
+
+
 def cmd_translations(args: argparse.Namespace) -> int:
+    from application.use_cases.specialist_sheet import consult_texts
     from infrastructure.repositories.text_translations import TextTranslations, add_pending, view_texts
 
-    texts = view_texts()
+    texts = list(dict.fromkeys(view_texts() + consult_texts()))
     added = add_pending(texts)
     tr = TextTranslations()
     missing = [t for t in texts if not tr.has(t)]
@@ -446,6 +461,12 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--strength", default=None, help="free-text note on strength")
     p.add_argument("--notes", default=None, help="free-text notes")
     p.set_defaults(func=cmd_track)
+
+    p = sub.add_parser("consulta", help="printable sheet per treatment for the specialist visit (personal, local)")
+    p.add_argument("--month", default=None, help="YYYY-MM label (default: current month)")
+    p.add_argument("--area", action="append", default=[], help="clinical area (repeatable; default: all)")
+    p.add_argument("--top", type=int, default=None, help="only the N topics that matter most to you")
+    p.set_defaults(func=cmd_consulta)
 
     p = sub.add_parser("recalibrate", help="replay topic confidence with the current Confidence Model")
     p.add_argument("--apply", action="store_true", help="record Recalibration deltas (default: dry run)")
