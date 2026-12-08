@@ -1,0 +1,39 @@
+{
+  "study_type": "Meta-analysis",
+  "evidence_level": 3,
+  "primary_findings": "In 13 studies (380 patients) of combined ACL reconstruction and cartilage restoration (microfracture, OAT or ACI/MACI), every cohort improved from pre- to post-operation, with large pooled effect sizes for function, pain and activity but extreme heterogeneity and prediction intervals including zero; the pooled return-to-sport rate was 83.6%.",
+  "main_limitations": [
+    "Predominantly observational studies (six Level IV); uncontrolled pre-to-post comparisons.",
+    "Substantial heterogeneity (I2 92.8%-95.5%); all prediction intervals included zero.",
+    "Exploratory meta-analysis; between-technique comparisons confounded by lesion size, follow-up and treatment selection.",
+    "Return-to-sport rate based on only four studies.",
+    "Review based on the abstract only.",
+    "Systematic review/meta-analysis pooling mostly non-randomised studies: evidence level set to 3 (KRA scale reserves 5 for syntheses of RCTs)."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [],
+  "areas": [
+    "Cartilage Regeneration"
+  ],
+  "claims": [
+    {
+      "text": "Patients undergoing combined ACL reconstruction and cartilage restoration report pre-to-post improvement in function, pain and activity, but the magnitude is uncertain.",
+      "supporting_data": "Pooled Hedges' g 2.35 for global function (95% CI 1.47-3.24; I2 = 95.5%), 1.41 for pain (0.69-2.13; I2 = 92.8%), 1.56 for activity (0.61-2.52; I2 = 93.0%); all prediction intervals included zero.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "About four in five patients returned to sport after combined ACL reconstruction and cartilage restoration.",
+      "supporting_data": "Pooled return-to-sport rate 83.6% (four studies).",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Comparisons between cartilage restoration techniques combined with ACL reconstruction are not reliable from the available evidence.",
+      "supporting_data": "Effect sizes were largest in OAT cohorts and reoperations occurred only in ACI cohorts, but these indirect comparisons were confounded by lesion size and follow-up.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

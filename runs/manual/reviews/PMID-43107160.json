@@ -1,0 +1,25 @@
+{
+  "study_type": "Other",
+  "evidence_level": null,
+  "primary_findings": "Protocol for a single-centre four-arm RCT (n=192) comparing high, medium and low doses of Diprospan versus none in local infiltration analgesia during primary unilateral TKA, with NRS pain during active knee flexion at 72 h as the primary outcome. No results are reported.",
+  "main_limitations": [
+    "Trial protocol only; no efficacy or safety results.",
+    "Perioperative analgesia for total knee arthroplasty, outside the platform's clinical areas.",
+    "Single-centre design.",
+    "Review based on the abstract only."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [
+    "Optimal glucocorticoid dose in local infiltration analgesia for TKA (to be answered by this trial)."
+  ],
+  "areas": [],
+  "claims": [
+    {
+      "text": "A planned single-centre RCT will compare three Diprospan doses with no corticosteroid in local infiltration analgesia for total knee arthroplasty, with 72-hour NRS pain during active flexion as the primary outcome.",
+      "supporting_data": "192 patients randomized 1:1:1:1 to 3 mL, 2 mL, 1 mL Diprospan or no Diprospan; primary outcome NRS during active knee flexion at 72 h; NCT07337772. Protocol, no results.",
+      "evidence_level": null,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

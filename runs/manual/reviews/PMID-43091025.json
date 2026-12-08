@@ -1,0 +1,37 @@
+{
+  "study_type": "Systematic Review",
+  "evidence_level": 3,
+  "primary_findings": "Across 12 studies (1127 participants) of hamstring-autograft ACL reconstruction, surgery within 4 weeks of injury was not associated with more complications than delayed surgery and appeared to give better subjective outcomes and muscle strength; data on meniscal and chondral lesions were conflicting.",
+  "main_limitations": [
+    "Mixed designs: 3 RCTs and 9 cohort studies (5 prospective, 4 retrospective)",
+    "Restricted to hamstring autograft ACLR",
+    "Narrative synthesis; no universally optimal interval established",
+    "Abstract only reviewed"
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [
+    "What is the optimal time interval from ACL injury to reconstruction?"
+  ],
+  "areas": [],
+  "claims": [
+    {
+      "text": "ACL reconstruction within 4 weeks of injury is not associated with a higher incidence of complications than delayed surgery.",
+      "supporting_data": "Twelve studies (1127 participants, hamstring autografts): early or acute ACLR within 4 weeks seems not to be associated with a higher incidence of complications compared to delayed surgery.",
+      "evidence_level": 3,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Early ACL reconstruction may be associated with better patient-reported outcomes and quadriceps strength than later reconstruction.",
+      "supporting_data": "Earlier reconstruction appeared to provide more favorable outcomes in subjective clinical evaluation and preservation of muscle strength compared to later ACLR.",
+      "evidence_level": 3,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Evidence on whether surgical timing affects the frequency of meniscal tears and chondral lesions after ACL injury is conflicting.",
+      "supporting_data": "Data regarding the impact of time from injury to surgery and the frequency of meniscal tears and chondral lesions are conflicting.",
+      "evidence_level": 3,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

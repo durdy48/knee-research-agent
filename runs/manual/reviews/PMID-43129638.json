@@ -1,0 +1,38 @@
+{
+  "study_type": "Systematic Review",
+  "evidence_level": 3,
+  "primary_findings": "Across 11 publications (701 knees), greater valgus correction after high tibial osteotomy did not consistently improve medial meniscus posterior root healing, whether or not the root was repaired; residual medial mechanical-axis position was associated with nonhealing in one adjusted study.",
+  "main_limitations": [
+    "Narrative synthesis because alignment and healing measures differed",
+    "Most nonrandomized studies at high or very high risk of bias; level set to 3 (abstract states Level IV, review of Level II-IV studies)",
+    "Abstract only reviewed"
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [
+    "What postoperative alignment target, if any, optimises medial meniscus posterior root healing after high tibial osteotomy?"
+  ],
+  "areas": [
+    "Meniscus Repair / Scaffold"
+  ],
+  "claims": [
+    {
+      "text": "After medial meniscus posterior root repair with high tibial osteotomy, greater valgus correction shows no consistent additional healing benefit.",
+      "supporting_data": "After root repair, greater valgus or Fujisawa-range correction showed no consistent additional healing benefit; one small unadjusted cohort favoured greater valgus (11 publications, 340 repaired knees).",
+      "evidence_level": 3,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "For unrepaired medial meniscus posterior roots, greater valgus correction did not demonstrate a healing advantage in a randomised target comparison.",
+      "supporting_data": "Among unrepaired roots observational findings were mixed, and the randomised Fujisawa-versus-neutral target comparison did not establish a healing advantage for greater valgus correction.",
+      "evidence_level": 3,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Residual medial mechanical-axis position after high tibial osteotomy may be associated with nonhealing of the medial meniscus posterior root.",
+      "supporting_data": "Weight-bearing-line ratio below 50% was associated with nonhealing in one adjusted study (odds ratio 24.51; 95% CI 1.64-367.37).",
+      "evidence_level": 3,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

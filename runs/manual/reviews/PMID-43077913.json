@@ -1,0 +1,39 @@
+{
+  "study_type": "Meta-analysis",
+  "evidence_level": 3,
+  "primary_findings": "Across 11 studies (382 patients, mean follow-up 26 months), single-stage minced cartilage implantation in the knee was associated with promising short-term clinical and radiological outcomes, but the evidence is of low quality and heterogeneous.",
+  "main_limitations": [
+    "Mostly non-randomized studies (1 RCT, 8 retrospective); MINORS scores 11-17; level set to 3 rather than 5 because the pooled studies are not RCTs",
+    "Marked technical heterogeneity and frequent concomitant procedures",
+    "Short follow-up (mean 26 months)",
+    "Abstract only reviewed"
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [
+    "How does minced cartilage implantation compare with established cartilage-restoration procedures in high-quality prospective comparative studies with longer follow-up?"
+  ],
+  "areas": [
+    "Cartilage Regeneration"
+  ],
+  "claims": [
+    {
+      "text": "Single-stage minced cartilage implantation in the knee is associated with improvement in short-term patient-reported outcomes.",
+      "supporting_data": "Mean IKDC improvement 41.1; greatest mean KOOS subscore improvement in sports and recreation (41.9); 382 patients, mean follow-up 26 months.",
+      "evidence_level": 3,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Comparative evidence between minced cartilage implantation and other cartilage procedures is inconsistent.",
+      "supporting_data": "Three studies reported superior KOOS and IKDC scores with MCI compared with MACI, AMIC and microfracture, though one study favoured AMIC.",
+      "evidence_level": 3,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Radiological repair quality after minced cartilage implantation is variable.",
+      "supporting_data": "Seven studies reported radiological outcomes; MOCART scores ranged from 40.6 to 76.",
+      "evidence_level": 3,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

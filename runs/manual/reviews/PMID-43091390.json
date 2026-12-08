@@ -1,0 +1,50 @@
+{
+  "study_type": "Systematic Review",
+  "evidence_level": 5,
+  "primary_findings": "This systematic review of RCTs reports that PRP and mesenchymal stromal/stem cell therapies may improve pain and function in knee OA, but substantial heterogeneity in cell sources, doses, protocols, comparators and follow-up prevents conclusions on superiority, and structural cartilage effects were variable with limited evidence of consistent regeneration.",
+  "main_limitations": [
+    "Substantial heterogeneity in cell sources, doses, administration protocols, comparators and follow-up.",
+    "No pooled estimates, number of included trials or effect sizes reported in the abstract.",
+    "Structural and long-term evidence described as uncertain.",
+    "Abstract-only review."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": "Evidence for MSC therapy is limited by substantial heterogeneity in cell source, dose and delivery.",
+  "open_questions": [
+    "Do PRP or MSC therapies produce consistent structural cartilage effects or long-term benefit? Standardized RCTs with longer follow-up are needed."
+  ],
+  "areas": [
+    "PRP",
+    "Mesenchymal Stem Cells"
+  ],
+  "claims": [
+    {
+      "text": "PRP and mesenchymal stromal/stem cell therapies may improve pain and joint function in knee osteoarthritis, with variable magnitude and duration.",
+      "supporting_data": "Systematic review of RCTs (RoB 2, GRADE): clinical improvements reported across several stem cell-based protocols, magnitude and duration varied; authors conclude PRP and stromal stem cells may improve pain and function. No effect sizes given in abstract.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Heterogeneity in cell sources, doses, administration protocols, comparators and follow-up limits comparisons and prevents a standardized MSC/PRP therapeutic approach.",
+      "supporting_data": "Results state substantial heterogeneity limits direct comparisons and prevents definition of a standardized therapeutic approach.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Evidence that PRP or MSC therapies produce consistent cartilage regeneration in knee osteoarthritis is limited.",
+      "supporting_data": "Structural effects on cartilage were variable, with limited evidence of consistent cartilage regeneration; structural and long-term evidence remains uncertain.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    }
+  ],
+  "by_area": {
+    "PRP": {
+      "reinforces_existing": null,
+      "contradicts_existing": null
+    },
+    "Mesenchymal Stem Cells": {
+      "reinforces_existing": "Evidence for MSC therapy is limited by substantial heterogeneity in cell source, dose and delivery.",
+      "contradicts_existing": null
+    }
+  }
+}

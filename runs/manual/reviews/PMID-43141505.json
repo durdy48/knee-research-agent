@@ -1,0 +1,33 @@
+{
+  "study_type": "Meta-analysis",
+  "evidence_level": 3,
+  "primary_findings": "Across eight studies (182 knees) with at least 2-year follow-up, AMIC for isolated patellofemoral cartilage defects was associated with statistically significant improvements in KOOS pain, symptoms, ADL and QOL, with pain, symptoms, ADL, Kujala and VAS pain improvements exceeding MCID thresholds; reported failure rates ranged from 4% to 12.9%.",
+  "main_limitations": [
+    "Predominantly uncontrolled, non-comparative studies.",
+    "Small total sample (182 knees in eight studies).",
+    "MRI findings heterogeneous.",
+    "Short-to-mid-term follow-up (minimum 2 years).",
+    "Review based on the abstract only.",
+    "Systematic review/meta-analysis pooling mostly non-randomised studies: evidence level set to 3 (KRA scale reserves 5 for syntheses of RCTs)."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [],
+  "areas": [
+    "Cartilage Regeneration"
+  ],
+  "claims": [
+    {
+      "text": "AMIC for isolated patellofemoral cartilage defects is associated with clinically meaningful short-to-mid-term improvements in pain, symptoms and activities of daily living.",
+      "supporting_data": "Statistically significant improvements in KOOS pain, symptoms, ADL and QOL; improvements in KOOS pain, symptoms, ADL, Kujala and VAS pain exceeded MCID thresholds (8 studies, 182 knees, >=2-year follow-up); evidence predominantly uncontrolled.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Reported failure rates after AMIC for patellofemoral cartilage defects range from 4% to 12.9%.",
+      "supporting_data": "Reported failure rates ranged from 4% to 12.9%; MRI findings were heterogeneous.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

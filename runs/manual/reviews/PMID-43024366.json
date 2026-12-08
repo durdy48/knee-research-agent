@@ -1,0 +1,39 @@
+{
+  "study_type": "Meta-analysis",
+  "evidence_level": 5,
+  "primary_findings": "In a network meta-analysis of 36 RCTs (3067 patients after TKA), rehabilitation robots, mobile app-based telerehabilitation and virtual reality improved active knee flexion ROM versus conventional rehabilitation, and VR, intelligent rehabilitation system telerehabilitation and robots improved the HSS knee score; effects on pain were mostly not significant and certainty was low or very low.",
+  "main_limitations": [
+    "Certainty of evidence for most comparisons was low or very low (CINeMA).",
+    "Star-shaped network; rankings derived largely from indirect comparisons.",
+    "Population is post-total knee arthroplasty, not non-operative knee osteoarthritis.",
+    "Review based on the abstract only."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [
+    "High-quality studies with direct head-to-head comparisons between digital health interventions after TKA are needed."
+  ],
+  "areas": [
+    "Exercise & Rehabilitation"
+  ],
+  "claims": [
+    {
+      "text": "After total knee arthroplasty, rehabilitation robots, mobile app-based telerehabilitation and virtual reality improved active knee flexion range of motion compared with conventional rehabilitation.",
+      "supporting_data": "NMA vs conventional rehabilitation for active flexion ROM: rehabilitation robot MD 8.96 (95% CI 5.86-12.05), mobile app-based telerehabilitation MD 6.36 (2.81-9.91), virtual reality MD 5.92 (2.94-8.90); certainty mostly low or very low.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "After total knee arthroplasty, virtual reality, intelligent rehabilitation system-based telerehabilitation and rehabilitation robots improved the Hospital for Special Surgery knee score compared with conventional rehabilitation.",
+      "supporting_data": "HSS score vs conventional rehabilitation: VR MD 9.53 (95% CI 5.18-13.88), intelligent rehabilitation system telerehabilitation MD 6.90 (2.35-11.44), rehabilitation robot MD 5.32 (1.61-9.04).",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Evidence that digital health interventions reduce pain after total knee arthroplasty compared with conventional rehabilitation is inconclusive.",
+      "supporting_data": "For pain, rehabilitation robots and mobile app telerehabilitation had relatively high ranking probabilities, but the 95% CIs of most comparisons included 0.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

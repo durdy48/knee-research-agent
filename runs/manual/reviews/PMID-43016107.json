@@ -1,0 +1,40 @@
+{
+  "study_type": "Randomized Controlled Trial",
+  "evidence_level": 4,
+  "primary_findings": "This two-arm feasibility RCT (n=41) of VR-enhanced versus traditional supervised cycling in painful knee osteoarthritis met all a priori feasibility criteria (73% enrolment, 91% session attendance, 90% follow-up), and clinical outcomes improved within both groups.",
+  "main_limitations": [
+    "Pilot/feasibility RCT, not powered to evaluate efficacy.",
+    "Small sample (41 participants).",
+    "Clinical improvements are within-group changes; both arms received cycling exercise, so there is no non-exercise control.",
+    "Short intervention (6 weeks) with 1-month follow-up.",
+    "Review based on the abstract only; effect sizes not reported in the abstract."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [
+    "Whether VR-enhanced cycling is more effective than traditional cycling needs a full, adequately powered trial."
+  ],
+  "areas": [
+    "Exercise & Rehabilitation"
+  ],
+  "claims": [
+    {
+      "text": "A trial of VR-enhanced cycling for people with knee osteoarthritis is feasible and acceptable in a supervised physical therapy setting.",
+      "supporting_data": "All a priori feasibility criteria were met: 73% enrollment rate, 91% session attendance, 90% follow-up completion, VR technical issues in 3% of sessions, high acceptability and credibility.",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Both VR-enhanced and traditional supervised cycling were followed by within-group improvements in knee pain, function and exercise capacity.",
+      "supporting_data": "Clinical outcomes improved in both groups; the authors note the trial was not powered to evaluate efficacy and the changes are within-group.",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "VR-enhanced cycling was not associated with VR-related adverse events in this feasibility trial.",
+      "supporting_data": "Adverse events were rare (2, both unrelated to VR).",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

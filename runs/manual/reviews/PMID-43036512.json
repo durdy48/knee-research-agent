@@ -1,0 +1,37 @@
+{
+  "study_type": "Systematic Review",
+  "evidence_level": 5,
+  "primary_findings": "Across 39 predominantly Level III studies of pediatric discoid meniscus, bilateral involvement was reported more often in Asia-Pacific (7%-33%) than North America (2%-21%); partial meniscectomy/saucerization predominated in both regions, while adjunctive repair or stabilization was more common in Asia-Pacific (47.7% vs 26.6%).",
+  "main_limitations": [
+    "Qualitative synthesis only because of heterogeneity; authors grade it Level IV (systematic review of Level II-IV studies).",
+    "Pediatric discoid meniscus population, not knee osteoarthritis.",
+    "Describes regional practice patterns rather than comparative clinical outcomes.",
+    "Review based on the abstract only."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [
+    "Standardized diagnostic and treatment frameworks for pediatric discoid meniscus are needed."
+  ],
+  "areas": [],
+  "claims": [
+    {
+      "text": "A higher incidence of bilateral discoid meniscus is reported in Asia-Pacific pediatric populations than in North American ones.",
+      "supporting_data": "Reported bilateral incidence 7%-33% in Asia-Pacific vs 2%-21% in North America; findings were heterogeneous.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Partial meniscectomy/saucerization is the predominant surgical approach for pediatric discoid meniscus in both Asia-Pacific and North America.",
+      "supporting_data": "Partial meniscectomy/saucerization in 89.7% vs 94.5% (P = .08), with low rates of subtotal or total meniscectomy (24 surgical studies; 671 and 1442 knees).",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Adjunctive meniscal repair or stabilization with saucerization is reported more frequently in Asia-Pacific than in North American pediatric discoid meniscus series.",
+      "supporting_data": "Concurrent repair or stabilization procedures 47.7% vs 26.6% (P = .0001).",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

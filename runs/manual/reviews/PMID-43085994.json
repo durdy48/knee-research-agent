@@ -1,0 +1,29 @@
+{
+  "study_type": "Other",
+  "evidence_level": null,
+  "primary_findings": "Protocol for BEPKO-3, a pragmatic multicentre two-arm superiority RCT (n=252) comparing Cognitive Muscular Therapy plus usual care with usual care alone in people with knee OA dissatisfied with therapeutic exercise; primary outcome is WOMAC composite at 12 months. No results are reported.",
+  "main_limitations": [
+    "Trial protocol only; no efficacy or safety results.",
+    "Review based on the abstract only."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [
+    "Whether Cognitive Muscular Therapy plus usual care is clinically and cost-effective compared with usual care alone in knee OA (to be answered by BEPKO-3)."
+  ],
+  "areas": [],
+  "claims": [
+    {
+      "text": "BEPKO-3 is a planned multicentre RCT of 252 people with knee OA comparing Cognitive Muscular Therapy plus usual care versus usual care alone, with WOMAC composite score at 12 months as the primary outcome.",
+      "supporting_data": "Randomisation 1:1; CMT arm receives 7 weekly individual physiotherapy sessions; primary outcome WOMAC composite at 12 months; outcomes at baseline, 6 and 12 months; ISRCTN17829217. Protocol, no results.",
+      "evidence_level": null,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "A previous feasibility trial reported that Cognitive Muscular Therapy is acceptable to patients and physiotherapists in knee OA.",
+      "supporting_data": "Stated in the introduction: 'A previous feasibility trial demonstrated that CMT is acceptable to patients and physiotherapists and may improve pain and disability' (background statement, not a result of this paper).",
+      "evidence_level": null,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

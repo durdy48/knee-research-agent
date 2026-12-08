@@ -1,0 +1,13 @@
+{
+  "area": "PRP",
+  "topic_id": "TOPIC-PRP",
+  "confidence_before": 0.64,
+  "confidence_after": 0.68,
+  "version": 8,
+  "ledger_ids": [
+    "KD-2026-00019",
+    "KD-2026-00020",
+    "KD-2026-00021"
+  ],
+  "skipped_gate": []
+}

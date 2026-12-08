@@ -1,0 +1,33 @@
+{
+  "study_type": "Randomized Controlled Trial",
+  "evidence_level": 4,
+  "primary_findings": "In a 24-participant pilot RCT, home-based active or sham tDCS combined with an 8-week exercise program was feasible, acceptable and well tolerated in knee OA, meeting all prespecified feasibility and safety criteria; pain decreased in both groups at week 8.",
+  "main_limitations": [
+    "Pilot/feasibility RCT (n=24) not powered for efficacy; quantitative data analysed descriptively",
+    "No exercise-free control, so pain change cannot be attributed to exercise or tDCS",
+    "A future trial would require 80 participants",
+    "Abstract only reviewed"
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [
+    "Does home-based tDCS added to exercise improve pain and function versus sham in a fully powered trial?"
+  ],
+  "areas": [
+    "Exercise & Rehabilitation"
+  ],
+  "claims": [
+    {
+      "text": "Home-based tDCS combined with exercise was feasible and well tolerated in people with knee osteoarthritis.",
+      "supporting_data": "All prespecified feasibility and safety criteria were met; 88% (21/24) completed at least 75% of tDCS sessions and 75% (18/24) at least 75% of exercise sessions; no significant adverse events occurred.",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Pain intensity decreased over 8 weeks in both the active and sham tDCS groups receiving exercise, with no formal efficacy comparison reported.",
+      "supporting_data": "Mean (SD) pain /100 decreased from 47.3 (25.6) to 28.3 (16.1) in the active group and from 46.4 (17.8) to 33.5 (16.7) in the sham group at week 8; data analysed descriptively.",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

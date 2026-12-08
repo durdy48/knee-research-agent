@@ -1,0 +1,41 @@
+{
+  "study_type": "Systematic Review",
+  "evidence_level": 3,
+  "primary_findings": "Across 15 comparative studies (6 randomized; 630 patients), the evidence that augmenting marrow stimulation improves function over isolated marrow stimulation was inconsistent and augment-specific: collagen I/III membranes may improve patient-reported function and cellular/autologous tissue products may improve pain (low certainty), while effects on structure, reoperation and safety are very uncertain.",
+  "main_limitations": [
+    "Mixed randomized and non-randomized studies; no meta-analysis (SWiM synthesis by effect direction).",
+    "Low to very low GRADE certainty.",
+    "PROSPERO registration was retrospective.",
+    "Harms inconsistently reported and few reoperation events.",
+    "Review based on the abstract only.",
+    "Systematic review/meta-analysis pooling mostly non-randomised studies: evidence level set to 3 (KRA scale reserves 5 for syntheses of RCTs)."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [
+    "Adequately powered randomized trials of each specific augment versus isolated marrow stimulation are needed."
+  ],
+  "areas": [
+    "Cartilage Regeneration"
+  ],
+  "claims": [
+    {
+      "text": "Evidence that augmenting marrow stimulation improves function over isolated marrow stimulation for focal knee cartilage defects is inconsistent and not robust.",
+      "supporting_data": "Point estimate for function favored augmentation in 8 of 9 independent evidence sources (p = 0.039) but not when 4 unclassifiable studies were counted as unfavorable (8 of 13; p = 0.58); clinically important IKDC differences occurred only in non-randomized cohorts.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Type I/III collagen membrane augmentation of marrow stimulation may improve patient-reported function compared with isolated marrow stimulation (low certainty).",
+      "supporting_data": "Authors' conclusion: Type I/III collagen membranes may improve patient-reported function (low certainty).",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "A structural advantage of augmented over isolated marrow stimulation is not consistently supported.",
+      "supporting_data": "A structural advantage was statistically supported in 2 of 10 studies, in one only on a group-by-time interaction; effects on structure are very uncertain.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

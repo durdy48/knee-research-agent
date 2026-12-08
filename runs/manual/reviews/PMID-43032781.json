@@ -1,0 +1,45 @@
+{
+  "study_type": "Meta-analysis",
+  "evidence_level": 5,
+  "primary_findings": "A network meta-analysis of 51 RCTs (3,045 participants) with knee OA ranked mind-body exercise as most effective for pain (SMD -1.13) and stiffness (SMD -1.15), mixed exercise highest for knee function (SMD -1.43), and strength training most effective for muscle strength (SMD 0.79).",
+  "main_limitations": [
+    "Network meta-analysis rankings (SUCRA) rely partly on indirect comparisons.",
+    "The comparator for the reported SMDs is not specified in the abstract.",
+    "Authors advise cautious interpretation given uncertainty and limitations of the available evidence.",
+    "Abstract-only review; heterogeneity and risk of bias not reported in the abstract."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": "Land-based therapeutic exercise reduces knee pain in osteoarthritis (mind-body exercise SMD -1.13 for pain, P<0.001).",
+  "open_questions": [
+    "Which exercise modality is optimal for an individual patient remains uncertain; rankings may inform individualized prescription."
+  ],
+  "areas": [
+    "Exercise & Rehabilitation"
+  ],
+  "claims": [
+    {
+      "text": "Mind-body exercise ranked as the most effective exercise modality for reducing pain in knee osteoarthritis.",
+      "supporting_data": "NMA of 51 RCTs (3,045 participants): SMD -1.13, 95% CI -1.47 to -0.79, P<0.001, SUCRA 83%.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Mind-body exercise ranked as the most effective exercise modality for improving joint stiffness in knee osteoarthritis.",
+      "supporting_data": "SMD -1.15, 95% CI -1.59 to -0.70, P<0.001, SUCRA 78.5%.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Mixed exercise ranked highest for improving knee function in knee osteoarthritis, followed by mind-body exercise.",
+      "supporting_data": "Mixed exercise SMD -1.43, 95% CI -2.31 to -0.55, SUCRA 81.8%; mind-body exercise SMD -1.28, 95% CI -1.64 to -0.93, SUCRA 77.4%.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Strength training ranked as the most effective exercise modality for increasing muscle strength in knee osteoarthritis.",
+      "supporting_data": "SMD 0.79, 95% CI 0.47 to 1.12, P<0.001, SUCRA 79.1%.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

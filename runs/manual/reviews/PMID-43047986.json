@@ -1,0 +1,56 @@
+{
+  "study_type": "Meta-analysis",
+  "evidence_level": 5,
+  "primary_findings": "Across 28 human studies (2,515 participants), pooled PRP did not significantly reduce knee OA pain or improve function or quality of life, whereas MSC therapy significantly reduced pain and improved quality of life but not function; EV evidence was limited and heterogeneous.",
+  "main_limitations": [
+    "Heterogeneous comparators (placebo/saline, HA, corticosteroids, other biologics, procedural controls)",
+    "Some PRP studies and all three EV studies could not be pooled and were synthesized narratively",
+    "Abstract does not report heterogeneity values or risk-of-bias results",
+    "Abstract only reviewed"
+  ],
+  "contradicts_existing": "Does intra-articular PRP reduce knee OA pain versus control? This meta-analysis found no statistically significant pooled pain reduction with PRP (SMD -0.45; 95% CI -0.98 to 0.08), conflicting with the consolidated claim that PRP reduces pain compared with control.",
+  "reinforces_existing": null,
+  "open_questions": [
+    "Are extracellular vesicle therapies effective for knee OA in large, well-designed clinical trials?"
+  ],
+  "areas": [
+    "PRP",
+    "Mesenchymal Stem Cells"
+  ],
+  "claims": [
+    {
+      "text": "Pooled PRP was not associated with a statistically significant reduction in pain in osteoarthritis.",
+      "supporting_data": "PRP pain SMD = -0.45; 95% CI -0.98 to 0.08; p = 0.09.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Pooled PRP did not significantly improve function or quality of life in osteoarthritis.",
+      "supporting_data": "PRP function SMD = -0.16; 95% CI -0.81 to 0.49; p = 0.63; quality of life SMD = 0.13; 95% CI -0.06 to 0.32.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "MSC therapy was associated with a statistically significant reduction in pain and improvement in quality of life in osteoarthritis.",
+      "supporting_data": "MSC pain SMD = -0.387; 95% CI -0.634 to -0.140; p = 0.002; quality of life SMD = 0.23; 95% CI 0.02-0.44.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "MSC therapy did not demonstrate a statistically significant improvement in functional outcomes.",
+      "supporting_data": "MSC function SMD = -0.349; 95% CI -0.726 to 0.029; p = 0.070.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    }
+  ],
+  "by_area": {
+    "PRP": {
+      "reinforces_existing": null,
+      "contradicts_existing": "Does intra-articular PRP reduce knee OA pain versus control? This meta-analysis found no statistically significant pooled pain reduction with PRP (SMD -0.45; 95% CI -0.98 to 0.08), conflicting with the consolidated claim that PRP reduces pain compared with control."
+    },
+    "Mesenchymal Stem Cells": {
+      "reinforces_existing": "Supports the consolidated claim that intra-articular MSC therapy improves knee OA pain in pooled analyses: MSC pain SMD -0.387 (95% CI -0.634 to -0.140; p = 0.002); function not significant.",
+      "contradicts_existing": null
+    }
+  }
+}

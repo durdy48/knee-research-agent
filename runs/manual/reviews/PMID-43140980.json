@@ -1,0 +1,38 @@
+{
+  "study_type": "Randomized Controlled Trial",
+  "evidence_level": 4,
+  "primary_findings": "In an assessor-blinded RCT of 120 patients with knee OA, adding three weekly intra-articular PRP injections to an 8-week supervised strengthening program reduced pain more than exercise alone (NPRS MD -3.19) and improved WOMAC, knee flexion ROM, muscle strength and TUG, with no serious adverse effects.",
+  "main_limitations": [
+    "No placebo injection; participants were not blinded (assessor-blind only).",
+    "Outcomes assessed only at baseline and post-intervention (8 weeks); no longer-term follow-up.",
+    "Abstract-only review."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": "Intra-articular PRP reduces pain (WOMAC / VAS) compared with control in knee osteoarthritis (here added to exercise vs exercise alone).",
+  "open_questions": [
+    "Does the PRP add-on benefit persist beyond 8 weeks, and against a placebo injection, given the placebo-controlled RCT showing no benefit at 12 months?"
+  ],
+  "areas": [
+    "PRP"
+  ],
+  "claims": [
+    {
+      "text": "Adding intra-articular PRP to supervised strengthening exercise reduced knee OA pain more than exercise alone at the end of an 8-week program.",
+      "supporting_data": "RCT, 60 vs 60: group x time interaction p<0.001; NPRS mean difference -3.19 (95% CI -4.36 to -2.03; p<0.001).",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Adding intra-articular PRP to supervised strengthening exercise improved WOMAC, knee flexion range of motion, muscle strength and functional mobility versus exercise alone.",
+      "supporting_data": "WOMAC MD -10.13 (p<0.01); knee flexion ROM MD 10.17 degrees (p<0.05); flexion strength MD 9.76 and extensor strength MD 11.47 (p<0.05); TUG MD -1.95 s (p<0.05).",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "No serious adverse effects were reported with PRP combined with strengthening exercise.",
+      "supporting_data": "No serious adverse effects were reported.",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

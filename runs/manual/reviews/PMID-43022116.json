@@ -1,0 +1,40 @@
+{
+  "study_type": "Systematic Review",
+  "evidence_level": 2,
+  "primary_findings": "Across 17 studies (493 patients) with ICRS grade III-IV knee cartilage defects, minced cartilage implantation was associated with improvements in IKDC, VAS pain and KOOS, MOCART scores from the low 50s to mid-80s, and complication rates of 0-14% at 12 months and 0-8% at 24 months. Comparisons with microfracture were mixed at 12 months, with numerically higher IKDC at >=24 months.",
+  "main_limitations": [
+    "Descriptive synthesis of study-level data without pooled estimates.",
+    "Included studies range from Level I to IV; authors rate the review Level IV (mapped here to KRA level 2).",
+    "Short- to midterm follow-up (12 to 60 months).",
+    "Comparisons with microfracture are descriptive and mixed, not statistically pooled.",
+    "Abstract-only review."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [
+    "Whether minced cartilage implantation is superior to microfracture remains unclear given mixed 12-month comparative findings."
+  ],
+  "areas": [
+    "Cartilage Regeneration"
+  ],
+  "claims": [
+    {
+      "text": "Minced cartilage implantation for knee cartilage defects is associated with improvements in knee function and pain at short- to midterm follow-up.",
+      "supporting_data": "17 studies, 493 patients (ICRS III-IV, defects 2.53-4.5 cm2): IKDC improved 21.6-40.8 points at 12 months and 19.7-43.9 at >=24 months; VAS pain improved from 3.5-7.2 preoperatively to 0.6-2.5.",
+      "evidence_level": 2,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Minced cartilage implantation shows low reported complication rates at short-term follow-up.",
+      "supporting_data": "Complication rates ranged from 0% to 14% at 12 months and 0% to 8% at 24 months.",
+      "evidence_level": 2,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Comparative evidence of minced cartilage implantation versus microfracture is mixed and not pooled.",
+      "supporting_data": "Comparative studies with microfracture displayed mixed findings of functional scores at 12 months and numerically higher IKDC scores at >=24 months; outcomes summarized descriptively without pooled estimates.",
+      "evidence_level": 2,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

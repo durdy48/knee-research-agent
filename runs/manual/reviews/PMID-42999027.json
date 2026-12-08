@@ -1,0 +1,38 @@
+{
+  "study_type": "Randomized Controlled Trial",
+  "evidence_level": 4,
+  "primary_findings": "In a randomized, single-blind pilot trial of 36 patients with knee cartilage defects, both Type I collagen matrix implantation and microfracture improved, with the collagen group achieving consistently higher Lysholm/IKDC and MOCART scores over 12 months (P<0.05). A parallel rat model (n=18) showed superior cartilage and subchondral bone repair with collagen implantation.",
+  "main_limitations": [
+    "Exploratory pilot RCT with a small sample (36 patients; 20 vs 16, unequal arms).",
+    "Short follow-up (12 months).",
+    "Single-blind design; MOCART not measured preoperatively.",
+    "Animal component (18 rats) is preclinical and does not by itself establish clinical efficacy.",
+    "Abstract-only review; effect sizes not reported in the abstract."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [],
+  "areas": [
+    "Cartilage Regeneration"
+  ],
+  "claims": [
+    {
+      "text": "In a pilot RCT of knee cartilage defects, Type I collagen matrix implantation achieved higher short-term functional scores than microfracture.",
+      "supporting_data": "Randomized single-blind trial, collagen n=20 vs microfracture n=16, followed 12 months; collagen group consistently achieved higher Lysholm and IKDC scores (P<0.05).",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "In the same pilot RCT, Type I collagen matrix implantation achieved higher MRI MOCART repair-tissue scores than microfracture.",
+      "supporting_data": "MOCART recorded at 3, 6 and 12 months; collagen group consistently higher (P<0.05).",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Both Type I collagen matrix implantation and microfracture improved clinical outcomes from baseline in knee cartilage defects.",
+      "supporting_data": "Clinically, both groups showed significant improvement over 12 months.",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

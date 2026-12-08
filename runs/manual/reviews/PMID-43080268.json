@@ -1,0 +1,45 @@
+{
+  "study_type": "Randomized Controlled Trial",
+  "evidence_level": 4,
+  "primary_findings": "In 120 patients with knee OA undergoing arthroscopic debridement, adjunct sodium hyaluronate gave better VAS and WOMAC at 4 weeks, while adjunct PRP gave significantly better ROM, VAS and WOMAC at 24 and 48 weeks and better MOCART at 48 weeks; between-group pain differences (0.5-1 VAS point) were below the MCID.",
+  "main_limitations": [
+    "Single-hospital RCT (120 patients); blinding not described in the abstract.",
+    "PRP and HA given as adjuncts to arthroscopic debridement, so results may not transfer to injection-only treatment.",
+    "Between-group pain differences below the minimal clinically important difference per the authors.",
+    "Abstract-only review."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": "PRP superior to HA in WOMAC and VAS at mid-term follow-up (here at 24 and 48 weeks, as an adjunct to arthroscopic debridement; differences below MCID).",
+  "open_questions": [
+    "Is the mid-term PRP advantage over HA after debridement clinically meaningful given sub-MCID pain differences?"
+  ],
+  "areas": [
+    "PRP"
+  ],
+  "claims": [
+    {
+      "text": "As an adjunct to arthroscopic debridement in knee OA, PRP gave better pain, WOMAC and range of motion than sodium hyaluronate at 24 and 48 weeks, though pain differences were below the MCID.",
+      "supporting_data": "RCT, 60 vs 60: PRP significantly superior in ROM, VAS and WOMAC at 24 and 48 weeks (P<0.001); between-group VAS differences 0.5-1 point, below the MCID per the authors.",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "As an adjunct to arthroscopic debridement, sodium hyaluronate gave better short-term pain and WOMAC scores than PRP at 4 weeks.",
+      "supporting_data": "At 4 weeks VAS and WOMAC favoured the HA group (P<0.05); no ROM difference; no VAS/WOMAC difference at 12 weeks.",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Adjunct PRP was associated with better MRI MOCART scores than sodium hyaluronate at 48 weeks after arthroscopic debridement.",
+      "supporting_data": "MOCART at 48 weeks significantly improved in the PRP group compared with the HA group (P<0.05).",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Complication rates did not differ between adjunct PRP and sodium hyaluronate after arthroscopic debridement.",
+      "supporting_data": "No statistically significant difference in incidence of complications between groups (P>0.05).",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

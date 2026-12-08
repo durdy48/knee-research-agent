@@ -1,0 +1,39 @@
+{
+  "study_type": "Systematic Review",
+  "evidence_level": 3,
+  "primary_findings": "In five studies of 519 professional athletes undergoing ACL reconstruction, concomitant meniscal injuries were highly prevalent (59%-86%) and meniscal repair was favoured; medial repairs showed higher failure and secondary meniscectomy rates than lateral repairs, especially with all-inside techniques, and repair did not appear to compromise return to sport.",
+  "main_limitations": [
+    "Only five included studies (519 patients), all non-randomized; the authors cite retrospective designs and heterogeneity.",
+    "Single database searched (PubMed).",
+    "Population limited to professional athletes undergoing ACL reconstruction, not knee osteoarthritis.",
+    "Variable rehabilitation protocols across studies.",
+    "Review based on the abstract only.",
+    "Systematic review/meta-analysis pooling mostly non-randomised studies: evidence level set to 3 (KRA scale reserves 5 for syntheses of RCTs)."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [],
+  "areas": [
+    "Meniscus Repair / Scaffold"
+  ],
+  "claims": [
+    {
+      "text": "Concomitant meniscal injuries are highly prevalent in professional athletes undergoing ACL reconstruction.",
+      "supporting_data": "Across cohorts, reported meniscal injury rates ranged from 59% to 86% (5 studies, 519 patients).",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "In athletes undergoing ACL reconstruction, medial meniscal repairs showed higher failure and secondary meniscectomy rates than lateral repairs, particularly with all-inside techniques.",
+      "supporting_data": "Medial meniscal tears demonstrated higher failure and secondary meniscectomy rates than lateral tears, especially when repaired with all-inside techniques, whereas inside-out and suture-hook techniques appeared more favorable for medial-sided pathology.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Meniscal repair at the time of ACL reconstruction did not appear to compromise return to sport in performance athletes.",
+      "supporting_data": "Despite variability in rehabilitation protocols, meniscal repair did not appear to compromise return-to-sport and may support longer athletic career longevity compared with meniscectomy.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "study_type": "Systematic Review",
+  "evidence_level": 5,
+  "primary_findings": "Across 40 studies of pediatric ACL reconstruction rehabilitation protocols, early bracing, weight-bearing and range-of-motion practices were similar between North America and Asia-Pacific, but North American centres more often introduced sport-specific drills earlier and used functional criteria alongside time-based thresholds for return to sport.",
+  "main_limitations": [
+    "Authors grade it Level IV (systematic review of Level II-IV studies, including technical notes and cross-sectional studies).",
+    "Describes protocol content, not patient outcomes.",
+    "Pediatric ACL reconstruction population, not knee osteoarthritis.",
+    "Review based on the abstract only."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [],
+  "areas": [],
+  "claims": [
+    {
+      "text": "Early rehabilitation protocols after pediatric ACL reconstruction are similar between North America and Asia-Pacific for bracing, weight-bearing and range of motion.",
+      "supporting_data": "Bracing used in 86% (North America) and 72% (Asia-Pacific) of protocols; early ROM restoration advocated in 85% and 91%; both supported early weight-bearing regardless of surgical technique.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "North American pediatric ACL rehabilitation protocols more often incorporate functional criteria alongside time-based thresholds for return to sport than Asia-Pacific protocols.",
+      "supporting_data": "North American centers more often incorporated functional criteria (50%) alongside time-based measures, whereas Asia-Pacific centers relied primarily on time-based thresholds.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Return-to-sport clearance after pediatric ACL reconstruction is delayed beyond 9 months in most protocols, with North American centres showing more flexibility.",
+      "supporting_data": "Clearance delayed beyond 9 months in most protocols (North America 46%, Asia-Pacific 62%); 46% of North American centers allowed clearance before 9 months.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

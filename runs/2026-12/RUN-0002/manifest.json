@@ -1,0 +1,78 @@
+{
+  "run_id": "RUN-0002",
+  "month": "2026-12",
+  "phase": 4,
+  "status": "completed",
+  "started": "2026-12-08T17:46:24",
+  "finished": "2026-12-08T17:46:24",
+  "areas": [
+    "Cartilage Regeneration",
+    "Clinical Guidelines & Systematic Reviews",
+    "Early Knee Osteoarthritis",
+    "Exercise & Rehabilitation",
+    "Meniscus Repair / Scaffold",
+    "Mesenchymal Stem Cells",
+    "PRP"
+  ],
+  "stages": [
+    {
+      "area": "Cartilage Regeneration",
+      "status": "completed",
+      "deltas": 0,
+      "version": 3,
+      "reviewed": 8,
+      "changed": false
+    },
+    {
+      "area": "Clinical Guidelines & Systematic Reviews",
+      "status": "completed",
+      "deltas": 0,
+      "version": 2,
+      "reviewed": 1,
+      "changed": false
+    },
+    {
+      "area": "Early Knee Osteoarthritis",
+      "status": "completed",
+      "deltas": 0,
+      "version": 3,
+      "reviewed": 2,
+      "changed": false
+    },
+    {
+      "area": "Exercise & Rehabilitation",
+      "status": "completed",
+      "deltas": 2,
+      "version": 4,
+      "reviewed": 9,
+      "changed": true
+    },
+    {
+      "area": "Meniscus Repair / Scaffold",
+      "status": "completed",
+      "deltas": 0,
+      "version": 3,
+      "reviewed": 6,
+      "changed": false
+    },
+    {
+      "area": "Mesenchymal Stem Cells",
+      "status": "completed",
+      "deltas": 2,
+      "version": 5,
+      "reviewed": 4,
+      "changed": true
+    },
+    {
+      "area": "PRP",
+      "status": "completed",
+      "deltas": 3,
+      "version": 8,
+      "reviewed": 8,
+      "changed": true
+    }
+  ],
+  "report": "reports/2026-12.md",
+  "insight": "reports/2026-12-insights.md",
+  "obsidian": "/Users/antonioduarteruiz/orca/workspaces/knee-research-agent/Mejorar-la-idea-y-evolucionar-el-producto/obsidian"
+}

@@ -1,0 +1,23 @@
+{
+  "study_type": "Other",
+  "evidence_level": null,
+  "primary_findings": "Protocol for a two-phase single-centre trial in knee OA (planned 108 participants): an acute aerobic-intensity selection phase followed by a three-arm RCT of aerobic exercise, aerobic-cognitive training or physical-agent therapy for 12 weeks, primary outcome NRS knee pain; no results are reported.",
+  "main_limitations": [
+    "Trial protocol without results.",
+    "Single-centre design with a planned 36 participants per Phase II arm."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [
+    "What is the optimal aerobic exercise intensity in knee OA, and does aerobic or aerobic-cognitive training reduce pain more than physical-agent therapy?"
+  ],
+  "areas": [],
+  "claims": [
+    {
+      "text": "The optimal aerobic exercise intensity for knee osteoarthritis remains uncertain; this protocol plans to test it but reports no results.",
+      "supporting_data": "Planned Phase I randomization of 60 participants to cycling at 55%, 65% or 75% HRR, then Phase II 1:1:1 allocation (36 per group) to AE, aerobic-cognitive training or physical-agent therapy for 12 weeks; registered ChiCTR2600116813.",
+      "evidence_level": null,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

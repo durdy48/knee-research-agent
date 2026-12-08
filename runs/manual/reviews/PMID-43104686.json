@@ -1,0 +1,31 @@
+{
+  "study_type": "Meta-analysis",
+  "evidence_level": 3,
+  "primary_findings": "Across 5 comparative studies (252 patients), adding meniscal centralization to medial meniscus posterior root repair did not significantly reduce postoperative medial meniscus extrusion or its change compared with isolated root repair.",
+  "main_limitations": [
+    "Only 5 studies, 4 Level III and 1 Level II (non-randomized); level set to 3 rather than 5",
+    "Substantial heterogeneity in techniques, indications, MRI timing and outcome definitions",
+    "Radiological outcome (extrusion) only",
+    "Abstract only reviewed"
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [],
+  "areas": [
+    "Meniscus Repair / Scaffold"
+  ],
+  "claims": [
+    {
+      "text": "Adding centralization to medial meniscus posterior root repair does not significantly reduce postoperative medial meniscus extrusion compared with isolated root repair.",
+      "supporting_data": "Postoperative MME mean difference 0.38 mm (95% CI -0.43 to 1.19; P = .36); 252 patients (129 centralization, 123 no centralization).",
+      "evidence_level": 3,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Centralization does not significantly change the pre- to postoperative change in medial meniscus extrusion after root repair.",
+      "supporting_data": "Change in MME mean difference 0.45 mm (95% CI -0.46 to 1.35; P = .33); substantial heterogeneity observed.",
+      "evidence_level": 3,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

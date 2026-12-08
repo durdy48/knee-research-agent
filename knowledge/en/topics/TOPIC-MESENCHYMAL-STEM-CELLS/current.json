@@ -2,15 +2,17 @@
   "topic_id": "TOPIC-MESENCHYMAL-STEM-CELLS",
   "name": "Mesenchymal Stem Cells",
   "status": "Living Topic",
-  "version": 3,
-  "confidence": 0.48,
+  "version": 5,
+  "confidence": 0.64,
   "research_confidence": null,
   "consensus": "",
   "executive_summary": "",
   "current_scientific_consensus": "",
   "evidence_timeline": [],
   "supporting_evidence": [
-    "10.1016/j.arthro.2020.05.037"
+    "10.1016/j.arthro.2020.05.037",
+    "10.3389/fmed.2026.1956249",
+    "10.3390/medsci14070753"
   ],
   "contradicting_evidence": [
     "10.1016/j.joca.2024.05.005"
@@ -31,7 +33,10 @@
       "last_updated": "2026-07-11"
     }
   ],
-  "open_questions": [],
+  "open_questions": [
+    "Are extracellular vesicle therapies effective for knee OA in large, well-designed clinical trials?",
+    "Do PRP or MSC therapies produce consistent structural cartilage effects or long-term benefit? Standardized RCTs with longer follow-up are needed."
+  ],
   "relevance_for_patient": "",
   "discussion_points": [],
   "references": [],
@@ -53,7 +58,25 @@
       "confidence_before": 0.6,
       "confidence_after": 0.48,
       "summary": "Contradiction from 1 review(s)"
+    },
+    {
+      "topic_id": "TOPIC-MESENCHYMAL-STEM-CELLS",
+      "date": "2026-12-08",
+      "impact": "Reinforcement",
+      "papers_added": 1,
+      "confidence_before": 0.48,
+      "confidence_after": 0.56,
+      "summary": "Reinforcement from 1 review(s)"
+    },
+    {
+      "topic_id": "TOPIC-MESENCHYMAL-STEM-CELLS",
+      "date": "2026-12-08",
+      "impact": "Reinforcement",
+      "papers_added": 1,
+      "confidence_before": 0.56,
+      "confidence_after": 0.64,
+      "summary": "Reinforcement from 1 review(s)"
     }
   ],
-  "last_updated": "2026-07-11"
+  "last_updated": "2026-12-08"
 }

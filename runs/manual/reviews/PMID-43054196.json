@@ -1,0 +1,25 @@
+{
+  "study_type": "Other",
+  "evidence_level": null,
+  "primary_findings": "This structured narrative review of 13 studies found that biochemical markers provide a plausible mechanistic framework for ultrasound-guided nerve hydrodissection, but no included study measured biomarkers before and after hydrodissection, so proposed injectate mechanisms (including PRP/platelet lysate) remain theoretical.",
+  "main_limitations": [
+    "Structured narrative review with qualitative synthesis of 13 studies.",
+    "Clinical evidence base described as small and heterogeneous.",
+    "Topic is perineural hydrodissection for nerve entrapment/chronic pain, not intra-articular knee OA treatment.",
+    "Abstract-only review."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [
+    "Does biomarker change after ultrasound-guided hydrodissection relate to clinical improvement? Prospective pre/post biomarker sampling is needed."
+  ],
+  "areas": [],
+  "claims": [
+    {
+      "text": "Direct evidence linking biomarker change to ultrasound-guided nerve hydrodissection or to clinical improvement is absent; proposed injectate mechanisms remain theoretical.",
+      "supporting_data": "Of 13 included studies, none measured biochemical markers before and after hydrodissection.",
+      "evidence_level": null,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

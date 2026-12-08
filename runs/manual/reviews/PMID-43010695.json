@@ -1,0 +1,23 @@
+{
+  "study_type": "Systematic Review",
+  "evidence_level": null,
+  "primary_findings": "A systematic review of 14 studies (6 basic science, 8 clinical case series) found that contaminated lumens of supposedly sterile cannulated orthopaedic instruments are frequently demonstrated in laboratory studies and may be associated with infection clusters after arthroscopic procedures (knee/shoulder arthroscopy, inside-out meniscal repair, ACL reconstruction).",
+  "main_limitations": [
+    "Included evidence is basic science studies and clinical case series only; synthesis is narrative.",
+    "Association with infection is not causal (cluster reports with epidemiologic investigation).",
+    "Topic is instrument sterilization / surgical infection control, not knee osteoarthritis treatment.",
+    "Abstract-only review."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [],
+  "areas": [],
+  "claims": [
+    {
+      "text": "Contaminated lumens of supposedly sterile cannulated orthopaedic instruments may be associated with clusters of infection after arthroscopic procedures.",
+      "supporting_data": "8 clinical case series reported infection clusters after knee or shoulder arthroscopy (1), inside-out meniscal repair (1) or ACL reconstruction (6), each with epidemiologic investigation; 6 basic science studies frequently demonstrated contaminated lumens.",
+      "evidence_level": null,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

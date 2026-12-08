@@ -1,0 +1,22 @@
+{
+  "study_type": "Other",
+  "evidence_level": null,
+  "primary_findings": "Protocol of the EDUEX RCT, which will randomize 150 people with hip osteoarthritis to education alone or education plus 12 months of progressive resistance training; no results are reported.",
+  "main_limitations": [
+    "Trial protocol without results",
+    "Hip osteoarthritis population, not knee",
+    "Abstract only reviewed"
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [],
+  "areas": [],
+  "claims": [
+    {
+      "text": "The EDUEX trial will test whether adding progressive resistance training to patient education improves function and hip cartilage collagen integrity in hip osteoarthritis.",
+      "supporting_data": "150 people with hip OA randomized 1:1 to EDU alone or EDU plus 12 months of partly supervised group-based PRT; primary outcomes are change in HOOS ADL function and hip cartilage T2 relaxation time at 12 months (NCT06391554).",
+      "evidence_level": null,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

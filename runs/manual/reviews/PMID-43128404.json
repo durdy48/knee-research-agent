@@ -1,0 +1,39 @@
+{
+  "study_type": "Meta-analysis",
+  "evidence_level": 5,
+  "primary_findings": "A meta-analysis of 11 RCTs (709 patients) with non-surgical knee OA found that gamified interventions reduced pain (SMD -0.75) and improved joint function (SMD -1.13), but effects on physical performance, balance and quality of life were heterogeneous and fragile.",
+  "main_limitations": [
+    "Small evidence base (11 RCTs, 709 patients).",
+    "High heterogeneity and statistical fragility; TUG and QoL lost significance in sensitivity analyses.",
+    "Authors consider the joint-function effect uncertain despite a significant pooled estimate.",
+    "Comparator conditions not specified in the abstract; abstract-only review."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [
+    "Do gamified interventions improve function, physical performance, balance and quality of life in knee OA beyond pain relief?"
+  ],
+  "areas": [
+    "Exercise & Rehabilitation"
+  ],
+  "claims": [
+    {
+      "text": "Gamified interventions reduce pain intensity in non-surgical knee osteoarthritis.",
+      "supporting_data": "Meta-analysis of 11 RCTs (709 patients): SMD -0.75, 95% CI -1.21 to -0.28.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Gamified interventions improved joint function in pooled analysis, but the effect is uncertain due to high heterogeneity.",
+      "supporting_data": "SMD -1.13, 95% CI -2.11 to -0.15; authors judge the joint-function effect uncertain due to high heterogeneity and statistical fragility.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Effects of gamified interventions on physical performance, balance and quality of life in knee osteoarthritis are not robust.",
+      "supporting_data": "TUG and QoL lost statistical significance in sensitivity analyses; BBS showed no significant difference in the primary analysis.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

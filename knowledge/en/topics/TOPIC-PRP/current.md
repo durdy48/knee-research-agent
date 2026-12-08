@@ -1,9 +1,9 @@
 # PRP
 
 **Topic:** TOPIC-PRP  
-**Version:** v5  
-**Confidence:** 0.64 (moderate)  
-**Last updated:** 2026-07-11
+**Version:** v8  
+**Confidence:** 0.68 (moderate)  
+**Last updated:** 2026-12-08
 
 ## Consensus
 
@@ -12,9 +12,9 @@ _Not yet established._
 ## Controversies
 
 ### Contradicts the favourable PRP-vs-control meta-analyses: a rigorous RCT found PRP no better than placebo.
-- Resolution level: **open**
+- Resolution level: **emerging**
 - Supporting: 10.1177/0363546520909397, 10.1016/j.arthro.2016.09.024, 10.1177/2325967120973284
-- Contradicting: 10.1001/jama.2021.19415
+- Contradicting: 10.1001/jama.2021.19415, 10.3389/fmed.2026.1956249
 
 
 ## Supporting evidence
@@ -22,14 +22,19 @@ _Not yet established._
 - 10.1177/0363546520909397
 - 10.1016/j.arthro.2016.09.024
 - 10.1177/2325967120973284
+- 10.3389/fmed.2026.1958505
+- 10.1177/1759720X261507743
 
 ## Contradicting evidence
 
 - 10.1001/jama.2021.19415
+- 10.3389/fmed.2026.1956249
 
 ## Open questions
 
-_None tracked._
+- Are extracellular vesicle therapies effective for knee OA in large, well-designed clinical trials?
+- Is the mid-term PRP advantage over HA after debridement clinically meaningful given sub-MCID pain differences?
+- Does the PRP add-on benefit persist beyond 8 weeks, and against a placebo injection, given the placebo-controlled RCT showing no benefit at 12 months?
 
 ## Recent changes
 
@@ -37,3 +42,6 @@ _None tracked._
 - 2026-07-11: Reinforcement (confidence 0.6 -> 0.68)
 - 2026-07-11: Reinforcement (confidence 0.68 -> 0.76)
 - 2026-07-11: Contradiction (confidence 0.76 -> 0.64)
+- 2026-12-08: Contradiction (confidence 0.64 -> 0.52)
+- 2026-12-08: Reinforcement (confidence 0.52 -> 0.6)
+- 2026-12-08: Reinforcement (confidence 0.6 -> 0.68)

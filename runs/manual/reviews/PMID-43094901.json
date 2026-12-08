@@ -1,0 +1,34 @@
+{
+  "study_type": "Randomized Controlled Trial",
+  "evidence_level": 4,
+  "primary_findings": "In a three-arm open-label RCT (94 randomized) with knee OA, radial pressure wave therapy applied to the two most painful points, the medial joint line or both joint lines, all combined with exercise, produced similar improvements in pain and WOMAC with no group-by-time interaction and no significant four-month differences.",
+  "main_limitations": [
+    "Single-centre, open-label design.",
+    "Attrition: 94 randomized, 71 assessed at four months; findings sensitive to assumptions about missing outcomes.",
+    "All arms received RPWT plus exercise, so improvements cannot be attributed specifically to RPWT; no sham or exercise-only arm.",
+    "MMRM contrasts were exploratory post hoc; results do not establish equivalence.",
+    "Abstract-only review."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [
+    "Does RPWT add benefit over exercise alone in knee OA? This design cannot answer it."
+  ],
+  "areas": [
+    "Exercise & Rehabilitation"
+  ],
+  "claims": [
+    {
+      "text": "Joint-line application of radial pressure wave therapy did not show superiority over pain-site-guided application for knee OA pain or WOMAC at four months.",
+      "supporting_data": "Four-month MMRM differences vs pain-site-guided: medial -0.01 NRS (95% CI -1.33 to 1.31) and -0.52 WOMAC (-10.78 to 9.74); combined 1.01 NRS (-0.32 to 2.35) and 7.07 WOMAC (-3.35 to 17.49); none significant after Holm adjustment; no group-by-time interaction in ANOVA.",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Radial pressure wave therapy was associated with transient application pain in about one in five patients, with no other adverse events recorded.",
+      "supporting_data": "Six participants per group (18.2%-20.0%) reported application pain, three per group with concurrent erythema; pain did not persist.",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

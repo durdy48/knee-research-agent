@@ -1,0 +1,39 @@
+{
+  "study_type": "Randomized Controlled Trial",
+  "evidence_level": 4,
+  "primary_findings": "In a double-blind RCT of 50 patients with isolated meniscal tears, augmenting arthroscopic repair with bone marrow stimulation produced superior IKDC, WOMAC, Lysholm, Tegner, pain and satisfaction scores at 12 months, while MRI healing did not differ between groups.",
+  "main_limitations": [
+    "Small sample (n=50) and short 12-month follow-up",
+    "Baseline imbalance: augmented group received more sutures and had fewer horizontal tears",
+    "No difference in structural (MRI) healing",
+    "Abstract only reviewed"
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [
+    "Are the patient-reported benefits of BMS augmentation durable, and what are its indications, in larger trials with longer follow-up and structural assessment?"
+  ],
+  "areas": [
+    "Meniscus Repair / Scaffold"
+  ],
+  "claims": [
+    {
+      "text": "Bone marrow stimulation augmentation of isolated meniscal repair improved patient-reported outcomes at 12 months compared with standard repair.",
+      "supporting_data": "At 12 months IKDC 82.5 ± 12.6 vs 56.5 ± 18.5, WOMAC 14.6 ± 20.0 vs 41.8 ± 32.5, Lysholm 91.8 ± 6.4 vs 72.6 ± 17.2, pain 0.6 ± 0.7 vs 2.3 ± 2.3; all p < 0.05.",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Bone marrow stimulation augmentation did not improve meniscal healing on 12-month MRI compared with standard repair.",
+      "supporting_data": "MRI healing did not differ between groups (p = 0.783; unhealed 2/25 [8%] per group).",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Bone marrow stimulation augmentation did not add complications or operative time at 12 months.",
+      "supporting_data": "Operative time was similar and no complications occurred within 12 months.",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

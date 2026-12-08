@@ -2,8 +2,8 @@
   "topic_id": "TOPIC-PRP",
   "name": "PRP",
   "status": "Living Topic",
-  "version": 5,
-  "confidence": 0.64,
+  "version": 8,
+  "confidence": 0.68,
   "research_confidence": null,
   "consensus": "",
   "executive_summary": "",
@@ -12,10 +12,13 @@
   "supporting_evidence": [
     "10.1177/0363546520909397",
     "10.1016/j.arthro.2016.09.024",
-    "10.1177/2325967120973284"
+    "10.1177/2325967120973284",
+    "10.3389/fmed.2026.1958505",
+    "10.1177/1759720X261507743"
   ],
   "contradicting_evidence": [
-    "10.1001/jama.2021.19415"
+    "10.1001/jama.2021.19415",
+    "10.3389/fmed.2026.1956249"
   ],
   "controversies": [
     {
@@ -27,15 +30,20 @@
         "10.1177/2325967120973284"
       ],
       "contradicting_studies": [
-        "10.1001/jama.2021.19415"
+        "10.1001/jama.2021.19415",
+        "10.3389/fmed.2026.1956249"
       ],
       "possible_explanations": [],
-      "resolution_level": "open",
+      "resolution_level": "emerging",
       "opened": "2026-07-11",
-      "last_updated": "2026-07-11"
+      "last_updated": "2026-12-08"
     }
   ],
-  "open_questions": [],
+  "open_questions": [
+    "Are extracellular vesicle therapies effective for knee OA in large, well-designed clinical trials?",
+    "Is the mid-term PRP advantage over HA after debridement clinically meaningful given sub-MCID pain differences?",
+    "Does the PRP add-on benefit persist beyond 8 weeks, and against a placebo injection, given the placebo-controlled RCT showing no benefit at 12 months?"
+  ],
   "relevance_for_patient": "",
   "discussion_points": [],
   "references": [],
@@ -75,7 +83,34 @@
       "confidence_before": 0.76,
       "confidence_after": 0.64,
       "summary": "Contradiction from 1 review(s)"
+    },
+    {
+      "topic_id": "TOPIC-PRP",
+      "date": "2026-12-08",
+      "impact": "Contradiction",
+      "papers_added": 1,
+      "confidence_before": 0.64,
+      "confidence_after": 0.52,
+      "summary": "Contradiction from 1 review(s)"
+    },
+    {
+      "topic_id": "TOPIC-PRP",
+      "date": "2026-12-08",
+      "impact": "Reinforcement",
+      "papers_added": 1,
+      "confidence_before": 0.52,
+      "confidence_after": 0.6,
+      "summary": "Reinforcement from 1 review(s)"
+    },
+    {
+      "topic_id": "TOPIC-PRP",
+      "date": "2026-12-08",
+      "impact": "Reinforcement",
+      "papers_added": 1,
+      "confidence_before": 0.6,
+      "confidence_after": 0.68,
+      "summary": "Reinforcement from 1 review(s)"
     }
   ],
-  "last_updated": "2026-07-11"
+  "last_updated": "2026-12-08"
 }

@@ -1,0 +1,37 @@
+{
+  "study_type": "Systematic Review",
+  "evidence_level": 5,
+  "primary_findings": "Across 33 studies (3263 knees), ultrasound measures of osseous trochlear morphology and patellar height showed moderate-to-excellent reliability, whereas cartilaginous sulcus angle and trochlear facet asymmetry were less reliable, and ultrasound showed high accuracy (about 90%-100%) for soft-tissue and osteochondral abnormalities in patellofemoral instability.",
+  "main_limitations": [
+    "Diagnostic/measurement-reliability review in patellofemoral instability, not a treatment or knee osteoarthritis study.",
+    "Authors grade the evidence Level IV.",
+    "Fewer studies on axial alignment and dynamic tracking; pediatric validation still needed.",
+    "Review based on the abstract only."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [
+    "Further pediatric validation and standardization of image acquisition are needed before broader clinical adoption of ultrasound for patellofemoral instability."
+  ],
+  "areas": [],
+  "claims": [
+    {
+      "text": "Ultrasound measures of osseous trochlear morphology show moderate-to-excellent reliability in patellofemoral instability.",
+      "supporting_data": "Osseous sulcus angle and trochlear depth: interrater ICCs 0.71-0.90; intrarater ICCs 0.67-0.97.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Ultrasound measures of cartilaginous sulcus angle and trochlear facet asymmetry show limited reliability.",
+      "supporting_data": "Cartilaginous sulcus angle interrater ICC 0.50, intrarater 0.45; trochlear facet asymmetry interrater ICC 0.34, intrarater -0.07.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Ultrasound shows high accuracy for detecting soft-tissue and osteochondral abnormalities in patellofemoral instability.",
+      "supporting_data": "Seven studies reported approximately 90% to 100% accuracy, including medial patellar ligamentous complex injuries and osteochondral lesions.",
+      "evidence_level": 5,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

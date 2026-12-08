@@ -1,0 +1,31 @@
+{
+  "study_type": "Randomized Controlled Trial",
+  "evidence_level": 4,
+  "primary_findings": "In a randomized crossover study of 40 adults with knee OA, intermittent local vastus medialis vibration during sit-to-stand exercise produced smaller immediate knee joint position sense errors than continuous vibration, which elicited larger hemodynamic responses.",
+  "main_limitations": [
+    "Crossover design measuring only immediate responses after a single 120-s session",
+    "Small sample (n=40)",
+    "Surrogate outcomes (joint position sense, NIRS hemodynamics); no pain or function outcomes",
+    "Abstract only reviewed"
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [],
+  "areas": [
+    "Exercise & Rehabilitation"
+  ],
+  "claims": [
+    {
+      "text": "In knee osteoarthritis, intermittent local muscle vibration during sit-to-stand exercise produces smaller immediate knee joint position sense errors than continuous vibration.",
+      "supporting_data": "JPS errors intermittent vs continuous: 1.96° vs 2.87° at 20°, 2.17° vs 3.20° at 40°, 2.78° vs 4.72° at 60° of flexion; all p ≤ 0.019.",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Continuous local muscle vibration elicits larger prefrontal and muscle hemodynamic responses than intermittent vibration.",
+      "supporting_data": "Prefrontal total hemoglobin 0.23 vs 0.66 μM (p < 0.001), muscle oxygenated hemoglobin 2.32 vs 5.53 μM (p = 0.003), muscle total hemoglobin 2.59 vs 6.13 μM (p = 0.004), intermittent vs continuous.",
+      "evidence_level": 4,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

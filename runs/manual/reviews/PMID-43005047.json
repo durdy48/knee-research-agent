@@ -1,0 +1,28 @@
+{
+  "study_type": "Other",
+  "evidence_level": null,
+  "primary_findings": "Bibliometric and topic-modeling map of 3110 knee OA biomechanics publications (2005-2025): annual output rose from 37 to 321, and topic share shifted towards mechanobiology, regenerative cartilage repair and meniscal tears/extrusion/root repair, while gait research remained largest.",
+  "main_limitations": [
+    "Bibliometric/topic-modeling study: describes publication patterns, not clinical outcomes",
+    "Restricted to English-language articles from Web of Science and Scopus",
+    "Abstract only reviewed"
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [],
+  "areas": [],
+  "claims": [
+    {
+      "text": "Annual publication output on knee osteoarthritis biomechanics increased substantially between 2005 and 2025.",
+      "supporting_data": "Annual output increased from 37 publications in 2005 to 321 in 2025 (corpus of 3110 publications).",
+      "evidence_level": null,
+      "needs_full_text_confirmation": true
+    },
+    {
+      "text": "Stem cells and regenerative cartilage repair, chondrocyte mechanotransduction, and meniscal tears/extrusion/root repair were the research topics with the greatest increase in share between 2016-2020 and 2021-2025.",
+      "supporting_data": "The greatest increases in mean annual topic share from 2016-2020 to 2021-2025 involved stem cells and regenerative cartilage repair, chondrocyte mechanotransduction, and meniscal tears, extrusion, and root repair (19-topic NMF model).",
+      "evidence_level": null,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}

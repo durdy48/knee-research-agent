@@ -1,0 +1,23 @@
+{
+  "study_type": "Other",
+  "evidence_level": null,
+  "primary_findings": "Protocol for a double-blind RCT of 84 participants with knee OA comparing resistance exercise plus active versus sham NMES (twice weekly for 8 weeks), with KOOS pain as primary outcome; no results are reported.",
+  "main_limitations": [
+    "Trial protocol without results.",
+    "Planned sample of 84 participants; short intervention (8 weeks) and 12-week follow-up."
+  ],
+  "contradicts_existing": null,
+  "reinforces_existing": null,
+  "open_questions": [
+    "Does adding NMES concurrent with voluntary contraction to resistance exercise provide additional benefit in knee OA?"
+  ],
+  "areas": [],
+  "claims": [
+    {
+      "text": "The added benefit of NMES concurrent with resistance exercise in knee osteoarthritis is untested by this protocol, which reports no results yet.",
+      "supporting_data": "Planned double-blind RCT, 84 participants randomized 1:1 to resistance exercise plus active or sham NMES, primary outcome KOOS pain; registered RBR-77f8rjq.",
+      "evidence_level": null,
+      "needs_full_text_confirmation": true
+    }
+  ]
+}
