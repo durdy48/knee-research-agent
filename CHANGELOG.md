@@ -7,6 +7,11 @@ semantic versioning once it leaves the Release Candidate phase.
 ## [Unreleased] — Release Candidate (RC1), hardening
 
 ### Added
+- **Quality-weighted confidence (CONFIDENCE_MODEL v0.2, ADR-0002)**: each step scales by the
+  evidence's quality weight (level/classification + pilot, below-MCID and no-placebo
+  modifiers); contested topics are capped at 0.75; `kra recalibrate` replays the Ledger and
+  records `Recalibration` deltas (dry run by default). Gold RCTs RESTORE and Knutsen 2004
+  corrected from level 2 to 4.
 - **Literature Discovery** (`kra discover`, spike of Sprint 8): real PubMed (E-utilities) and
   ClinicalTrials.gov (API v2) adapters behind the `LiteratureSearcher` / new `TrialSearcher`
   ports; English Topic Queries in `sources/topic_queries.json`; a dated Discovery Batch in

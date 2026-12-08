@@ -184,6 +184,22 @@ def cmd_discover(args: argparse.Namespace) -> int:
     return 1 if total_failure else 0
 
 
+def cmd_recalibrate(args: argparse.Namespace) -> int:
+    from application.use_cases.recalibrate import recalibrate_topics
+    from core.confidence import MODEL_VERSION
+
+    results = recalibrate_topics(apply=args.apply)
+    print(f"Confidence Model v{MODEL_VERSION} — {'APPLIED' if args.apply else 'dry run (use --apply)'}")
+    for r in results:
+        mark = "→ changes" if r.changed else "  same"
+        print(f"  {r.topic_id:<44} {r.before:.2f} -> {r.after:.2f}  {mark}"
+              + (f"  [{r.ledger_id}]" if r.ledger_id else ""))
+        if args.verbose:
+            for n in r.weights:
+                print(f"      {n}")
+    return 0
+
+
 def cmd_translations(args: argparse.Namespace) -> int:
     from infrastructure.repositories.text_translations import TextTranslations, add_pending, view_texts
 
@@ -430,6 +446,11 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--strength", default=None, help="free-text note on strength")
     p.add_argument("--notes", default=None, help="free-text notes")
     p.set_defaults(func=cmd_track)
+
+    p = sub.add_parser("recalibrate", help="replay topic confidence with the current Confidence Model")
+    p.add_argument("--apply", action="store_true", help="record Recalibration deltas (default: dry run)")
+    p.add_argument("-v", "--verbose", action="store_true", help="show the weight of every evidence event")
+    p.set_defaults(func=cmd_recalibrate)
 
     p = sub.add_parser("translations", help="register canonical texts that still need a Spanish Translation")
     p.set_defaults(func=cmd_translations)

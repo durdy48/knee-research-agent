@@ -154,12 +154,23 @@ class ConfidenceCalculator:
     """Move the topic's confidence through the knowledge engine (records an EvolutionEvent)."""
 
     def apply(self, topic: ClinicalTopic, impact: Impact, merged: MergedEvidence, when: str) -> EvolutionEvent:
+        from ..confidence import mean_weight
+
+        weight, reasons = mean_weight(merged.reviews)
+        contested = any(str(c.resolution_level) != "resolved" for c in topic.controversies)
+        summary = f"{impact} from {merged.count} review(s); quality weight {weight}"
+        if reasons:
+            summary += f" ({'; '.join(reasons)})"
+        if contested:
+            summary += "; contested ceiling 0.75"
         return apply_event(
             topic,
             impact=impact,
             papers_added=merged.count,
-            summary=f"{impact} from {merged.count} review(s)",
+            summary=summary,
             when=when,
+            weight=weight,
+            contested=contested,
         )
 
 
@@ -186,16 +197,19 @@ class DeltaGenerator:
             Impact.reinforcement: (consensus_note or "consensus reinforced"),
             Impact.contradiction: "consensus contested; confidence lowered",
             Impact.irrelevant: "no change",
+            Impact.recalibration: "confidence recalibrated (Confidence Model revision, no new evidence)",
         }[impact]
         if controversy_changes:
             what += "; " + "; ".join(controversy_changes)
         # Explainability: the change must be reconstructable — which rule, which evidence,
         # what the confidence did (CONFIDENCE_MODEL). Not just the final value.
         why = (
-            f"CONFIDENCE_MODEL '{impact.value}' rule applied "
+            f"CONFIDENCE_MODEL v0.2 '{impact.value}' rule applied "
             f"({event.confidence_before} -> {event.confidence_after}); "
             f"triggered by: {', '.join(evidence)}"
         )
+        if event.summary:
+            why += f"; {event.summary}"
         return KnowledgeDelta(
             delta_id=f"{topic.topic_id}-v{to_version}",
             topic_id=topic.topic_id,

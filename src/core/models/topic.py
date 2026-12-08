@@ -44,6 +44,7 @@ class EvolutionEvent(BaseModel):
     papers_added: int = 0
     confidence_before: Optional[float] = None
     confidence_after: Optional[float] = None
+    weight: Optional[float] = None  # quality weight applied (CONFIDENCE_MODEL v0.2)
     summary: str = ""
 
 

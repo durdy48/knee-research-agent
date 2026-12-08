@@ -27,7 +27,7 @@ Before acting, read the foundational documents in this order:
 4. `docs/ARCHITECTURE.md` — responsibilities, layers and boundaries.
 5. `docs/GLOSSARY.md` — the official language of the project.
 6. `docs/adr/ADR-0001-project-philosophy.md` — the ten principles that must never be
-   broken.
+   broken (later ADRs in `docs/adr/`, e.g. ADR-0002 quality-weighted confidence).
 7. `docs/DEFINITION_OF_DONE.md` — when a workflow is actually finished.
 8. `docs/ROADMAP.md` — the current phase and what comes next.
 
@@ -201,7 +201,8 @@ are the Gold Standard `areas`; `area_to_topic_id()` maps them to `TOPIC-…` ids
 - **CLI** — `./kra <command>`. Current pipeline: `discover` (needs network),
   `run research [--no-discover]`, `review-package --discovery YYYY-MM`, `consolidate-topic`,
   `report-month`, `insights-month`, `obsidian-sync`, `track` (personal measurements, local),
-  `translations` (registers canonical texts lacking a Spanish Translation), `stats`;
+  `translations` (registers canonical texts lacking a Spanish Translation),
+  `recalibrate [--apply]` (replay confidence with the current model), `stats`;
   benchmark: `benchmark --model stub|fake|manual|claude`, `review-package`; legacy MVP:
   `ingest`, `review`, `consolidate`, `report`, `insight`, `list`, `run paper`. `make help`
   lists the shortcuts.
@@ -260,6 +261,10 @@ gap.
   Discovery Batch are leads, not Evidence: they reach a Topic only through review →
   Quality Gates → consolidation. A Clinical Trial is never Evidence until its results are
   published as a Paper.
+- **Confidence is quality-weighted** (`src/core/confidence.py`, ADR-0002). Evidence Level
+  and recorded limitations change how far a study moves a topic, so keep levels on the
+  GLOSSARY scale (RCT = 4). After changing the model, run `kra recalibrate` (dry run), then
+  `--apply` — never edit stored confidences or Ledger entries by hand.
 - **Spanish views cite studies, not ids.** `EvidenceCatalog`
   (`infrastructure/repositories/evidence_catalog.py`) turns a DOI/PMID into title, design,
   year and link for the Obsidian topics and the Executive Report. After a run adds evidence,

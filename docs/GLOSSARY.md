@@ -279,7 +279,19 @@ An immutable, dated snapshot of the Executive Report for a given month.
 The Change Analyzer's assessment of how new Evidence affects a Clinical Topic. Exactly
 one of: *New* (adds knowledge that did not exist), *Reinforcement* (strengthens the
 existing consensus), *Contradiction* (conflicts with the existing consensus) or
-*Irrelevant* (no meaningful effect).
+*Irrelevant* (no meaningful effect). A fifth value, *Recalibration*, is not about evidence:
+it records a confidence change caused by a revision of the Confidence Model (ADR-0002).
+
+**Quality Weight**
+The factor in (0, 1] by which a piece of evidence scales its confidence step, from its
+Evidence Level or Evidence Classification and the limitations its review records (pilot,
+below-MCID effect, no placebo). Strong evidence moves confidence more; weak evidence still
+counts, less. See `docs/knowledge/CONFIDENCE_MODEL.md`.
+
+**Recalibration**
+Replaying a Topic's Knowledge Deltas with a revised Confidence Model and recording the
+difference as a new Knowledge Delta (Impact *Recalibration*, no evidence, new Topic Version,
+Evidence Snapshot kept). History is never rewritten (`kra recalibrate`).
 
 **Knowledge Consolidator**
 The component (design in `docs/knowledge/`) that turns many validated Evidence items about

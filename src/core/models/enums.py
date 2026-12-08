@@ -95,6 +95,8 @@ class Impact(StrValueEnum):
     reinforcement = "Reinforcement"
     contradiction = "Contradiction"
     irrelevant = "Irrelevant"
+    # Not an evidence impact: a Confidence Model revision replayed over the Topic's evidence.
+    recalibration = "Recalibration"
 
 
 class RiskOfBias(StrValueEnum):

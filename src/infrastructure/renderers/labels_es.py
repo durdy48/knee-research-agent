@@ -15,7 +15,7 @@ STUDY_TYPE_ES = {
 
 IMPACT_ES = {
     "New": "Nuevo", "Reinforcement": "Refuerzo", "Contradiction": "Contradicción",
-    "Irrelevant": "Sin efecto",
+    "Irrelevant": "Sin efecto", "Recalibration": "Recalibración",
 }
 
 # What a Knowledge Delta of each impact means, in plain Spanish.
@@ -24,6 +24,7 @@ IMPACT_MEANING_ES = {
     "Reinforcement": "la nueva evidencia refuerza lo que ya se sabía",
     "Contradiction": "la nueva evidencia cuestiona lo que se sabía; baja la confianza",
     "Irrelevant": "sin efecto sobre el conocimiento",
+    "Recalibration": "se recalcula la confianza con el modelo de calidad v0.2 (sin evidencia nueva)",
 }
 
 RESOLUTION_ES = {

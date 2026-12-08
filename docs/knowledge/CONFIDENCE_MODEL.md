@@ -1,8 +1,8 @@
 # CONFIDENCE_MODEL — how sure KRA is, and why
 
-**Version:** 0.1 (design, pre-implementation)
-**Status:** Draft for human curation
-**Last Updated:** 2026-07-11
+**Version:** 0.2 (quality-weighted; implemented in `src/core/confidence.py`)
+**Status:** Accepted (ADR-0002)
+**Last Updated:** 2026-12-08
 
 > Confidence is *how sure the current consensus is* for a Clinical Topic, expressed as a
 > number in `0..1`. This document fixes the **factors** that determine it and the **rules**
@@ -71,8 +71,25 @@ Each consolidation applies **one Impact event** to the Topic. This is already im
 | **Contradiction** | credible evidence against the consensus | lower |
 | **Irrelevant** | no bearing on this consensus | unchanged |
 
-Current engine steps (base, before scaling): New `+0.10`, Reinforcement `+0.08`,
-Contradiction `−0.12`, Irrelevant `0`. Two properties matter and should be preserved:
+Base steps: New `+0.10`, Reinforcement `+0.08`, Contradiction `−0.12`, Irrelevant `0`.
+**Since v0.2 (ADR-0002) every step is multiplied by the evidence's quality weight:**
+
+| Evidence | Weight |
+|----------|--------|
+| Level 5 (meta-analysis / systematic review of RCTs) | 1.0 |
+| Level 4 (RCT) | 0.75 |
+| Level 3 (cohort, syntheses of observational studies) | 0.5 |
+| Level 2 (case-control / case series) | 0.3 |
+| Level 1 (expert opinion) | 0.15 |
+| No level: Consensus (guideline) / Exploratory or Unclassified | 0.5 / 0.25 |
+
+Modifiers from the reviewer's recorded limitations multiply the weight: pilot/feasibility
+×0.6, effect below the minimal clinically important difference ×0.7, no placebo / not
+blinded ×0.85. While a Topic has an unresolved Controversy, confidence is **capped at 0.75**
+(the contested ceiling). A model revision is applied with `kra recalibrate`, which replays
+the Ledger and records a `Recalibration` Delta (never rewrites history).
+
+Properties preserved from v0.1:
 
 - **Contradiction outweighs Reinforcement** (`−0.12` vs `+0.08`): it is easier to lose
   confidence than to gain it. This is the mathematical face of "preserve uncertainty".
@@ -100,10 +117,10 @@ not have reached "settled" on this evidence.
 
 ## Open design questions (for human curation)
 
-- Turn the six factors into an explicit weighting, or keep them as an ordered checklist that
-  maps to Impact + step size? (Start with the latter; formalise only if the benchmark asks.)
+- ~~Turn the factors into an explicit weighting?~~ Done for methodological quality and
+  controversy (v0.2). Consistency, reproducibility and recency remain qualitative.
 - Should confidence **decay** over time when no new evidence arrives (recency)?
-- Should effect size modulate the step (a large, clinically meaningful effect moving more
-  than a statistically-significant-but-tiny one)?
+- Effect size: partially addressed (below-MCID modifier). A structured effect-size field
+  would be more robust than keywords.
 - How should conflicting high-level evidence set the *ceiling* on confidence, not just the
   current value?
