@@ -14,5 +14,5 @@
 
 ## Informes del mes
 
-- [[Informe-2026-07]]
-- [[Insight-2026-07]]
+- [[Informe-2026-10]]
+- [[Insight-2026-10]]

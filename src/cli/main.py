@@ -187,6 +187,20 @@ def cmd_insights_month(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_track(args: argparse.Namespace) -> int:
+    from datetime import date
+    from application.use_cases.personal_tracking import record_tracking
+
+    month = args.month or date.today().strftime("%Y-%m")
+    entry = record_tracking(
+        month, weight_kg=args.weight, thigh_right_cm=args.thigh_right, thigh_left_cm=args.thigh_left,
+        swelling=args.swelling, strength_note=args.strength or "", notes=args.notes or "",
+    )
+    print(f"Seguimiento {month} guardado en patient/tracking.jsonl: "
+          + ", ".join(f"{k}={v}" for k, v in entry.items() if k not in ("month", "recorded_on")))
+    return 0
+
+
 def cmd_run_research(args: argparse.Namespace) -> int:
     from application.research_run import ResearchRun, default_areas
 
@@ -359,6 +373,16 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--area", action="append", default=[], help="clinical area (repeatable; default: all)")
     p.add_argument("--render-only", action="store_true", help="re-render the Spanish digest (after translating)")
     p.set_defaults(func=cmd_discover)
+
+    p = sub.add_parser("track", help="record your monthly measurements (weight, thigh, swelling) locally")
+    p.add_argument("--month", default=None, help="YYYY-MM (default: current month)")
+    p.add_argument("--weight", type=float, default=None, help="body weight in kg")
+    p.add_argument("--thigh-right", type=float, default=None, help="right thigh circumference, cm, 10 cm above the patella")
+    p.add_argument("--thigh-left", type=float, default=None, help="left thigh circumference, cm, same point")
+    p.add_argument("--swelling", default=None, choices=["ninguna", "leve", "moderada", "alta"])
+    p.add_argument("--strength", default=None, help="free-text note on strength")
+    p.add_argument("--notes", default=None, help="free-text notes")
+    p.set_defaults(func=cmd_track)
 
     p = sub.add_parser("stats", help="show a one-glance dashboard of the knowledge base and runs")
     p.set_defaults(func=cmd_stats)
