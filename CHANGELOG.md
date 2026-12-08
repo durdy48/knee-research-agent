@@ -7,6 +7,9 @@ semantic versioning once it leaves the Release Candidate phase.
 ## [Unreleased] — Release Candidate (RC1), hardening
 
 ### Added
+- **Monthly autopilot**: `agents/workflows/monthly-autopilot.md` — the versioned, executable
+  monthly flow the scheduled task follows (discover, translate, review, prepare approvals
+  without deciding, refresh all views, test, commit locally, summarise). `make apply`.
 - **Human approval before consolidation**: reviewed discoveries that take a stance are
   Proposed Changes; `Aprobaciones.md` in the Obsidian view lists them (Spanish: design,
   quality weight and why, stance per topic, finding) with Aprobar/Rechazar boxes that KRA

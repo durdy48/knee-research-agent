@@ -5,6 +5,8 @@ roles and define hand-offs. Each role is defined in agents/roles/. Follows ADR-0
 
 # Workflow — Monthly Research
 
+> Executable form for an AI agent: `monthly-autopilot.md` (what the scheduled task runs).
+
 ## Purpose
 
 Run one complete monthly Research Cycle from literature to report and insight.

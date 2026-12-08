@@ -266,6 +266,8 @@ gap.
   and recorded limitations change how far a study moves a topic, so keep levels on the
   GLOSSARY scale (RCT = 4). After changing the model, run `kra recalibrate` (dry run), then
   `--apply` — never edit stored confidences or Ledger entries by hand.
+- **The monthly run is a versioned workflow**: `agents/workflows/monthly-autopilot.md`. The
+  scheduled task only points at it — change monthly behaviour there.
 - **Humans approve Proposed Changes.** A reviewed discovery with a stance is consolidated only
   after the person ticks Aprobar in `Aprobaciones.md` (or runs `kra approve`). **Never record
   an approval or rejection on the person's behalf** — prepare the note and stop.

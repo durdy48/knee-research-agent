@@ -1,5 +1,5 @@
 # KRA — common tasks. Run `make help` to list them.
-.PHONY: help test benchmark run discover report insights stats
+.PHONY: help test benchmark run apply discover report insights stats
 
 # Same interpreter choice as the ./kra launcher: KRA_PYTHON, pyenv, PATH, then the installed
 # pyenv versions — the first one that can import pydantic (system python3 often cannot).
@@ -11,7 +11,8 @@ help:
 	@echo "make test       - run every test suite"
 	@echo "make benchmark  - benchmark the manual provider vs the Gold Standard"
 	@echo "make discover   - Literature Discovery: new PubMed papers + recruiting trials (needs network)"
-	@echo "make run        - run the full pipeline (ResearchRun: consolidate + report + insight)"
+	@echo "make run        - run the full pipeline (ResearchRun: discover + consolidate + report + insight)"
+	@echo "make apply      - apply the approvals ticked in Obsidian now (no new discovery) + refresh views"
 	@echo "make report     - regenerate the current month's Executive Report"
 	@echo "make insights   - regenerate the current month's Personal Insight"
 	@echo "make stats      - show the knowledge-base dashboard"
@@ -29,6 +30,11 @@ discover:
 
 run:
 	./kra run research
+
+apply:
+	./kra run research --no-discover
+	./kra consulta
+	./kra obsidian-sync --month $$(date +%Y-%m)
 
 report:
 	./kra report-month

@@ -177,7 +177,10 @@ KRA had no input, not that it needed more features.
   Aprobar/Rechazar) or `kra approve|reject`; only approved Proposed Changes are consolidated;
   rejecting consolidated evidence withdraws it via Recalibration. The 6 changes consolidated
   on 2026-12-08 await the user's retroactive decision.
-- [ ] **6. Monthly autopilot** — discover → translate → review → approve → run → sync → notify.
+- [x] **6. Monthly autopilot** — `agents/workflows/monthly-autopilot.md` (versioned) is what the
+  scheduled task "Kra monthly run" (day 1, 08:00 Madrid, on the user's Mac) follows: run →
+  translate → review → prepare approvals (never approve) → refresh views → test → local commit
+  → Spanish summary. `make apply` applies ticked approvals mid-month.
 - [ ] **4. One Obsidian note per study.**
 - [ ] **7. Evidence timeline** — confidence over time with the studies as points.
 - [ ] **8. Watch specific trials** — alert on status change / posted results.
