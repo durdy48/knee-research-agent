@@ -1,8 +1,9 @@
 """Obsidian sync (ResearchRun Phase 4) — put the human-facing knowledge in one vault folder.
 
-Writes the Spanish topic views AND the month's Executive Report + Personal Insight into the
-Obsidian directory (`paths.obsidian_dir()`, configurable via `KRA_OBSIDIAN_DIR`). Obsidian is
-a *view*, never the source of truth (that stays in `knowledge/en/`).
+Writes the Spanish topic views AND the month's Executive Report, Personal Insight and
+Literature Discovery digest into the Obsidian directory (`paths.obsidian_dir()`,
+configurable via `KRA_OBSIDIAN_DIR`). Obsidian is a *view*, never the source of truth (that
+stays in `knowledge/en/`).
 """
 from __future__ import annotations
 
@@ -40,7 +41,8 @@ def sync_obsidian(month: Optional[str] = None) -> Path:
         month_dir = paths.obsidian_informes_dir(month)
         month_dir.mkdir(parents=True, exist_ok=True)
         for src_name, dst_name in [(f"{month}.md", f"Informe-{month}.md"),
-                                   (f"{month}-insights.md", f"Insight-{month}.md")]:
+                                   (f"{month}-insights.md", f"Insight-{month}.md"),
+                                   (f"{month}-descubrimientos.md", f"Descubrimientos-{month}.md")]:
             src = reports / src_name
             if src.is_file():
                 (month_dir / dst_name).write_text(src.read_text(encoding="utf-8"), encoding="utf-8")

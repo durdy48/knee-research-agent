@@ -3,7 +3,8 @@
 Reads the month's Knowledge Deltas (knowledge/ledger.jsonl), the current Living Topics
 (knowledge/en/) and, if given, the ResearchRun metrics, and writes reports/YYYY-MM.md in
 Spanish (patient-facing). Five fixed sections: resumen, cambios por tema, controversias,
-preguntas de investigación, métricas. Deterministic — same inputs, same report.
+preguntas de investigación, métricas — plus "Ensayos clínicos que reclutan" when the month
+has a Discovery Batch (`kra discover`). Deterministic — same inputs, same report.
 """
 from __future__ import annotations
 
@@ -43,6 +44,34 @@ def _open_questions_for(area: str, provider: ManualAIProvider, gold) -> List[str
             if q and q not in qs:
                 qs.append(q)
     return qs
+
+
+def _trials_section(month: str) -> List[str]:
+    """Recruiting Clinical Trials from the month's Discovery Batch (empty if none)."""
+    from application.use_cases.literature_discovery import load_batch, load_translations
+    from infrastructure.renderers.discovery_renderer import AREA_ES, PHASE_ES, STATUS_ES
+
+    batch = load_batch(month)
+    if batch is None:
+        return []
+    tr = load_translations(month)
+    new = sorted((t for t in batch.trials if t.first_posted and t.first_posted >= batch.window_start),
+                 key=lambda t: t.first_posted, reverse=True)
+    lines = ["## Ensayos clínicos que reclutan", "",
+             f"Entre {batch.window_start} y {batch.window_end} KRA encontró **{len(batch.trials)} ensayos** "
+             f"reclutando o a punto de reclutar (todos los países), **{len(new)} registrados en esa "
+             f"ventana**, y **{len(batch.papers)} publicaciones nuevas** candidatas a revisión. "
+             "Son investigación en curso, no evidencia. Detalle completo en "
+             f"`reports/{month}-descubrimientos.md` (en Obsidian: [[Descubrimientos-{month}]]).", ""]
+    for t in new[:8]:
+        title = ((tr.get(t.nct_id) or {}).get("title_es") or "").strip() or t.title
+        phase = ", ".join(PHASE_ES.get(x, x) for x in t.phases) or "—"
+        area = AREA_ES.get(t.topics[0], t.topics[0]) if t.topics else "—"
+        lines.append(f"- **{title}** — {area} · {STATUS_ES.get(t.status, t.status)} · {phase} · "
+                     f"[{t.nct_id}]({t.url})")
+    if new:
+        lines.append("")
+    return lines
 
 
 def generate_executive_report(month: str, *, run_dir: Optional[Path] = None,
@@ -115,6 +144,9 @@ def generate_executive_report(month: str, *, run_dir: Optional[Path] = None,
         lines += [f"- {q}" for q in open_qs] + [""]
     else:
         lines += ["_Ninguna registrada._", ""]
+
+    # Optional: recruiting trials from the month's Literature Discovery.
+    lines += _trials_section(month)
 
     # 5. Métricas de la ejecución
     lines += ["## Métricas de la ejecución", ""]

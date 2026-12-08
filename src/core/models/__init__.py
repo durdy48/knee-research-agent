@@ -20,6 +20,7 @@ from .enums import (
 from .paper import Claim, Paper, PaperReview
 from .topic import ClinicalTopic, Controversy, EvidenceTimelineEntry, EvolutionEvent
 from .delta import KnowledgeDelta
+from .trial import ClinicalTrial, DiscoveryBatch
 from .evidence import Evidence
 from .insight import Insight
 from .report import ExecutiveReport
@@ -50,6 +51,8 @@ __all__ = [
     "ClinicalTopic",
     "Controversy",
     "KnowledgeDelta",
+    "ClinicalTrial",
+    "DiscoveryBatch",
     "EvidenceTimelineEntry",
     "EvolutionEvent",
     "Evidence",

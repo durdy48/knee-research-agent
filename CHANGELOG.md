@@ -7,11 +7,32 @@ semantic versioning once it leaves the Release Candidate phase.
 ## [Unreleased] — Release Candidate (RC1), hardening
 
 ### Added
+- **Literature Discovery** (`kra discover`, spike of Sprint 8): real PubMed (E-utilities) and
+  ClinicalTrials.gov (API v2) adapters behind the `LiteratureSearcher` / new `TrialSearcher`
+  ports; English Topic Queries in `sources/topic_queries.json`; a dated Discovery Batch in
+  `sources/discovery/YYYY-MM/` (known papers skipped, cross-area duplicates merged, source
+  failures recorded without aborting); Spanish digest `reports/YYYY-MM-descubrimientos.md`
+  with recruiting trials worldwide (🆕 = registered in the window) and new high-evidence
+  papers. Free text is shown in Spanish via `translations.es.json` (faithful Spanish
+  Translations filled by an engine such as Claude Code; originals always kept).
+- The Executive Report gains an optional "Ensayos clínicos que reclutan" section, and
+  `kra obsidian-sync` copies the digest as `Descubrimientos-YYYY-MM.md`.
+- Domain: `ClinicalTrial`, `DiscoveryBatch`; `Paper` gains `journal`, `authors`,
+  `publication_types`. Glossary: Candidate Paper, Clinical Trial, Literature Discovery,
+  Topic Query, Discovery Batch, Spanish Translation.
 - Repository hygiene: `README.md` (users + developers), `CHANGELOG.md`, `CONTRIBUTING.md`,
   `LICENSE` (MIT), `.editorconfig`, `Makefile`.
 - Architectural docs: `docs/DECISIONS.md` (why KRA is different) and
   `docs/SECURITY_AND_PRIVACY.md`.
 - Observability: `kra stats` — a one-glance dashboard of the knowledge base and runs.
+
+### Fixed
+- Tests that use a temporary `KRA_ROOT` no longer write into a real Obsidian vault when
+  `KRA_OBSIDIAN_DIR` is set in the shell (`test_persistence` wrote `TOPIC-X.md` there).
+- `make test` now uses the same interpreter as `./kra` (one that has `pydantic`) and unsets
+  `KRA_OBSIDIAN_DIR`.
+- HTTPS works even on a Python built without `ssl` (e.g. pyenv after Homebrew replaced
+  `openssl@3`): the source adapters fall back to the system `curl`.
 
 ## [0.2.0] — Knowledge that lives and reaches the person
 

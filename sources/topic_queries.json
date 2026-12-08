@@ -1,0 +1,39 @@
+{
+  "_note": "Topic Queries for Literature Discovery (see docs/GLOSSARY.md). English only. Keys are the clinical areas of the Gold Standard. 'pubmed' is PubMed syntax (animal-only studies are always excluded); 'high_evidence_only' keeps meta-analyses, systematic reviews, RCTs and guidelines (by publication type or title). 'trials' feeds ClinicalTrials.gov (Essie syntax): 'condition' -> query.cond, optional 'intervention' -> query.intr, optional 'term' -> query.term (must match anywhere). Omit 'trials' to skip trials for an area.",
+  "areas": {
+    "PRP": {
+      "pubmed": "(\"osteoarthritis, knee\"[mh] OR knee osteoarthritis[tiab]) AND (\"platelet-rich plasma\"[mh] OR platelet-rich plasma[tiab] OR platelet rich plasma[tiab])",
+      "high_evidence_only": true,
+      "trials": {"condition": "knee osteoarthritis", "intervention": "\"platelet-rich plasma\" OR \"platelet rich plasma\""}
+    },
+    "Mesenchymal Stem Cells": {
+      "pubmed": "(\"osteoarthritis, knee\"[mh] OR knee osteoarthritis[tiab] OR knee cartilage[tiab]) AND (\"mesenchymal stem cells\"[mh] OR mesenchymal stem cell*[tiab] OR mesenchymal stromal cell*[tiab] OR stromal vascular fraction[tiab] OR bone marrow aspirate concentrate[tiab] OR adipose-derived[tiab])",
+      "high_evidence_only": true,
+      "trials": {"condition": "knee osteoarthritis OR \"knee cartilage\"", "intervention": "\"mesenchymal stem cells\" OR \"mesenchymal stromal cells\" OR \"stromal vascular fraction\" OR \"bone marrow aspirate\" OR \"stem cell\""}
+    },
+    "Cartilage Regeneration": {
+      "pubmed": "knee[tiab] AND (cartilage repair[tiab] OR cartilage regeneration[tiab] OR autologous chondrocyte implantation[tiab] OR microfracture[tiab] OR osteochondral[tiab] OR chondral defect*[tiab])",
+      "high_evidence_only": true,
+      "trials": {"condition": "\"cartilage defect\" OR \"chondral defect\" OR \"chondral lesion\" OR \"osteochondral lesion\" OR \"osteochondral defect\" OR \"cartilage injury\"", "term": "knee"}
+    },
+    "Meniscus Repair / Scaffold": {
+      "pubmed": "(meniscus[tiab] OR meniscal[tiab] OR \"menisci, tibial\"[mh]) AND (repair[tiab] OR scaffold*[tiab] OR allograft*[tiab] OR transplant*[tiab] OR meniscectomy[tiab])",
+      "high_evidence_only": true,
+      "trials": {"condition": "\"meniscus tear\" OR \"meniscal tear\" OR \"meniscus injury\" OR \"meniscal injury\" OR \"meniscus lesion\" OR \"meniscal lesion\"", "term": "knee"}
+    },
+    "Exercise & Rehabilitation": {
+      "pubmed": "(\"osteoarthritis, knee\"[mh] OR knee osteoarthritis[tiab]) AND (\"exercise therapy\"[mh] OR exercise[tiab] OR rehabilitation[tiab] OR physiotherapy[tiab] OR physical therapy[tiab] OR strength training[tiab])",
+      "high_evidence_only": true,
+      "trials": {"condition": "knee osteoarthritis", "intervention": "exercise OR physiotherapy OR rehabilitation OR \"physical therapy\""}
+    },
+    "Early Knee Osteoarthritis": {
+      "pubmed": "knee[tiab] AND (early osteoarthritis[tiab] OR early knee osteoarthritis[tiab] OR pre-osteoarthritis[tiab] OR post-traumatic osteoarthritis[tiab] OR posttraumatic osteoarthritis[tiab])",
+      "high_evidence_only": true,
+      "trials": {"condition": "\"early knee osteoarthritis\" OR \"early osteoarthritis\" OR \"post-traumatic osteoarthritis\" OR \"posttraumatic osteoarthritis\"", "term": "knee"}
+    },
+    "Clinical Guidelines & Systematic Reviews": {
+      "pubmed": "(\"osteoarthritis, knee\"[mh] OR knee osteoarthritis[tiab]) AND (guideline[pt] OR practice guideline[pt] OR guideline*[ti] OR consensus statement[ti] OR recommendations[ti])",
+      "high_evidence_only": false
+    }
+  }
+}

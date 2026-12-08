@@ -82,6 +82,16 @@ def obsidian_informes_dir(month: str) -> Path:
     return obsidian_dir() / "Informes" / month
 
 
+def topic_queries_file() -> Path:
+    """Topic Queries used by Literature Discovery (English, editable by the human)."""
+    return root() / "sources" / "topic_queries.json"
+
+
+def discovery_dir(month: str) -> Path:
+    """Where a month's Discovery Batch and its Spanish Translations live."""
+    return root() / "sources" / "discovery" / month
+
+
 def templates_dir() -> Path:
     return root() / "templates"
 

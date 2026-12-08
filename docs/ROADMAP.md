@@ -1,8 +1,8 @@
 # ROADMAP — Knee Research Agent (KRA)
 
-**Version:** 1.1.0
+**Version:** 1.2.0
 **Status:** Living
-**Last Updated:** 2026-07-11
+**Last Updated:** 2026-12-08
 
 > How the project advances, sprint by sprint. The guiding rule of this phase: **the
 > benchmark drives the evolution of the corpus, not the other way around.** We grow the
@@ -138,10 +138,26 @@ Design first (`docs/RESEARCH_RUN.md`), then automate by phases.
 
 - Alerts on relevant change (new evidence → consensus change → High Priority for the user).
 
-## Sprint 8 — Real sources & scheduling
+## Sprint 8 — Real sources & scheduling *(started 2026-12, pulled forward by the validation)*
 
-- Real integration with TomeSphere / PubMed / ClinicalTrials.gov; automatic discovery of new
-  evidence; periodic scheduling (cron / GitHub Actions).
+Why now: five months of monthly runs all ended in "no change" — the real-use signal was that
+KRA had no input, not that it needed more features.
+
+- [x] **Literature Discovery spike** — `kra discover`: PubMed (E-utilities) +
+  ClinicalTrials.gov (API v2) adapters behind the `LiteratureSearcher` / `TrialSearcher`
+  ports, English Topic Queries (`sources/topic_queries.json`), Discovery Batch
+  (`sources/discovery/YYYY-MM/`), Spanish digest with recruiting trials worldwide
+  (`reports/YYYY-MM-descubrimientos.md`), Spanish Translations filled by an engine
+  (`translations.es.json`), trials section in the Executive Report. First real batch
+  (2026-12, 30-day window): 35 candidate papers, 57 trials.
+- [ ] **Promote Candidate Papers into review** — emit review packages for discovered papers
+  (abstract included) so the `manual` provider can review them → Quality Gates →
+  consolidation. This is what finally moves the Living Topics.
+- [ ] **Discovery as a ResearchRun phase** (Phase 0) with run record, metrics and EventBus
+  events, so it meets the Definition of Done and runs in the monthly scheduled task.
+- [ ] **Tune Topic Queries against noise** — measure precision of a batch (how many
+  candidates were worth reviewing) and adjust; personal ranking stays local.
+- [ ] Semantic Scholar / TomeSphere only if PubMed coverage proves insufficient.
 
 ## Sprint 9 — Scale & compare, only if the metrics ask for it
 

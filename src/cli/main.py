@@ -138,6 +138,38 @@ def cmd_obsidian_sync(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_discover(args: argparse.Namespace) -> int:
+    from datetime import date
+    from application.use_cases.literature_discovery import (
+        discover, load_batch, pending_translations, render_discovery_report)
+
+    month = args.month or date.today().strftime("%Y-%m")
+    total_failure = False
+    if not args.render_only:
+        print(f"Literature Discovery {month}: PubMed + ClinicalTrials.gov, last {args.days} days...")
+        try:
+            batch = discover(month, days=args.days, areas=args.area or None)
+        except ValueError as e:
+            print(f"Cannot run discovery: {e}")
+            return 1
+        print(f"  Candidate Papers : {len(batch.papers)}  ({len(batch.already_known)} already known, skipped)")
+        print(f"  Clinical Trials  : {len(batch.trials)}  (recruiting / not yet recruiting, all countries)")
+        for e in batch.errors:
+            print(f"  ! {e}")
+        print(f"Recorded: sources/discovery/{month}/discovery.json")
+        total_failure = bool(batch.errors) and not (batch.papers or batch.trials)
+    elif load_batch(month) is None:
+        print(f"No Discovery Batch for {month}. Run: ./kra discover")
+        return 1
+    out = render_discovery_report(month)
+    missing, total = pending_translations(month)
+    print(f"Spanish digest: {out}")
+    if missing:
+        print(f"Spanish Translations pending: {missing}/{total} in sources/discovery/{month}/translations.es.json")
+        print("  Fill them (e.g. ask Claude Code), then: ./kra discover --render-only")
+    return 1 if total_failure else 0
+
+
 def cmd_stats(args: argparse.Namespace) -> int:
     from application.use_cases.stats import format_stats, gather_stats
 
@@ -320,6 +352,13 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("insights-month", help="generate the monthly Personal Insight ('¿Ha cambiado algo para mí?')")
     p.add_argument("--month", default=None, help="YYYY-MM (default: current month)")
     p.set_defaults(func=cmd_insights_month)
+
+    p = sub.add_parser("discover", help="Literature Discovery: new PubMed papers + recruiting trials -> Spanish digest")
+    p.add_argument("--month", default=None, help="YYYY-MM label for the batch (default: current month)")
+    p.add_argument("--days", type=int, default=30, help="search window in days (default: 30)")
+    p.add_argument("--area", action="append", default=[], help="clinical area (repeatable; default: all)")
+    p.add_argument("--render-only", action="store_true", help="re-render the Spanish digest (after translating)")
+    p.set_defaults(func=cmd_discover)
 
     p = sub.add_parser("stats", help="show a one-glance dashboard of the knowledge base and runs")
     p.set_defaults(func=cmd_stats)

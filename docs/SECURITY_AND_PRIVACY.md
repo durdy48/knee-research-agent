@@ -44,8 +44,13 @@ knowledge derived from public literature and contains no personal data.
 ## What is never sent to third parties
 
 - KRA does not transmit the Patient Profile or any personal data to third parties.
-- The only outbound call KRA can make is to the Anthropic API **when you explicitly run the
-  `claude` provider** — and that sends *paper text for review*, never your personal profile.
+- KRA makes outbound calls only when you explicitly run a command that needs them:
+  - **`kra discover`** queries PubMed (NCBI E-utilities) and ClinicalTrials.gov (API v2) with
+    the English **Topic Queries** in `sources/topic_queries.json` and a generic client name
+    (`kra-literature-collector`, no e-mail). Nothing from the Patient Profile is ever part of
+    a query; any personal ranking happens locally.
+  - The Anthropic API **when you explicitly run the `claude` provider** — and that sends
+    *paper text for review*, never your personal profile.
 - No analytics, telemetry or background network calls.
 
 ## Consent and scope

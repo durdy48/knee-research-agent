@@ -48,6 +48,13 @@ the `StubAIReviewer`, which fabricates nothing), generates the `PaperReview`, ex
 in the registry and prints a step-by-step summary. Replacing the stub with a real
 `ClaudeAIReviewer` (Sprint 3B) fills the review with real content — no other layer changes.
 
+### Literature Discovery: `kra discover`
+
+Collects new Candidate Papers (PubMed) and recruiting Clinical Trials (ClinicalTrials.gov) per
+clinical area into `sources/discovery/YYYY-MM/discovery.json`, and renders a Spanish digest to
+`reports/YYYY-MM-descubrimientos.md`. Spanish Translations of titles/summaries go in
+`translations.es.json` next to the batch; re-render with `kra discover --render-only`.
+
 ## Scope of the MVP
 
 This wires the pipeline: registry, state transitions, stable ids, topic versioning

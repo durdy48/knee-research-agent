@@ -15,7 +15,7 @@ measured → consolidated, and only then does it become part of the knowledge ba
 
 ## Why it is built this way
 
-Eight golden principles govern the project (see `docs/adr/ADR-0001-project-philosophy.md`).
+Ten foundational principles govern the project (see `docs/adr/ADR-0001-project-philosophy.md`).
 The ones you feel in every feature:
 
 - **Knowledge is the product.** Papers are inputs; consolidated knowledge is the output.
@@ -67,6 +67,8 @@ API key:
   modelled on purpose (e.g. the RESTORE RCT contradicting the favourable PRP meta-analyses).
 - **Sprint 5A complete** — provider layer, Quality Gates, GRSS/CDR/UCR, evidence
   classification.
+- **Literature Discovery (spike)** — `kra discover` brings real new papers (PubMed) and
+  recruiting trials worldwide (ClinicalTrials.gov) into a monthly Spanish digest.
 - **First measured baseline** — see `docs/BASELINE_v0.1.md` (measured with the `manual`
   provider; an optimistic calibration, not a blind evaluation — the caveat is documented).
 
@@ -95,8 +97,10 @@ knee-research-agent/
 └── kra                 CLI entry point
 ```
 
-Folders like `knowledge/` (Spanish Living Topics), `patient/` (Patient Profile) and
-`reports/` are created as later sprints reach them.
+Also: `knowledge/` (canonical English Living Topics + `ledger.jsonl`), `obsidian/` (the
+Spanish view), `patient/` (Patient Profile — `profile.json` is local-only, never committed),
+`reports/` (monthly Spanish reports) and `sources/` (abstracts, Topic Queries and monthly
+Discovery Batches).
 
 ---
 
@@ -107,6 +111,10 @@ pip install -r requirements.txt
 
 # run the test suites
 for t in src/tests/test_*.py; do python3 "$t"; done
+
+# Literature Discovery (needs network): new PubMed papers + recruiting trials
+./kra discover                          # -> reports/YYYY-MM-descubrimientos.md (Spanish)
+./kra discover --render-only            # re-render after filling translations.es.json
 
 # benchmark (key-free)
 ./kra benchmark --model manual          # score the curated manual reviews vs the gold
@@ -121,8 +129,9 @@ export KRA_ANTHROPIC_API_KEY=sk-ant-...
 
 ## Language conventions
 
-Everything technical or agent-facing is **English** (code, prompts, `docs/`). Everything the
-patient reads — the consolidated knowledge base and the executive reports — is **Spanish**.
+Everything technical or agent-facing is **English** (code, prompts, `docs/`), including the
+canonical knowledge base in `knowledge/en/`. Everything the patient reads — the `obsidian/`
+view, the reports and the discovery digest — is **Spanish**, rendered from the English source.
 
 ## Documentation map
 

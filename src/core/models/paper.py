@@ -24,6 +24,9 @@ class Paper(BaseModel):
     year: Optional[int] = None
     abstract: Optional[str] = None  # source text handed to the reviewer (never fabricated)
     study_type: Optional[str] = None  # free text at registry level; PaperReview uses the StudyType enum
+    journal: Optional[str] = None
+    authors: List[str] = Field(default_factory=list)
+    publication_types: List[str] = Field(default_factory=list)  # as indexed by the source (e.g. PubMed)
     status: PaperStatus = PaperStatus.discovered
     review: Optional[str] = None
     claims: Optional[str] = None

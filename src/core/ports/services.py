@@ -8,7 +8,7 @@ from __future__ import annotations
 from abc import ABC, abstractmethod
 from typing import List
 
-from ..models import ClinicalTopic, Paper, PaperReview
+from ..models import ClinicalTopic, ClinicalTrial, Paper, PaperReview
 
 
 class AIReviewer(ABC):
@@ -23,6 +23,14 @@ class LiteratureSearcher(ABC):
 
     @abstractmethod
     def search(self, topic_id: str, query: str = "") -> List[Paper]: ...
+
+
+class TrialSearcher(ABC):
+    """Finds registered Clinical Trials for a topic (role: Literature Collector)."""
+
+    @abstractmethod
+    def search_trials(self, topic_id: str, condition: str, intervention: str = "",
+                      term: str = "") -> List[ClinicalTrial]: ...
 
 
 class KnowledgeRenderer(ABC):

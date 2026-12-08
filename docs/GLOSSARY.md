@@ -1,8 +1,8 @@
 # Glossary
 
-**Version:** 1.0.0
+**Version:** 1.1.0
 **Status:** Stable
-**Last Updated:** 2026-07-11
+**Last Updated:** 2026-12-08
 
 ---
 
@@ -22,6 +22,18 @@
 **Paper**
 An individual scientific publication (article, preprint, review). A paper is an
 *input* to the system and is never, by itself, consolidated knowledge.
+
+**Candidate Paper**
+A Paper found by Literature Discovery (status `discovered`) that has not yet been reviewed.
+It is only a lead: it becomes Evidence solely through review → Quality Gates →
+Knowledge Consolidation, never directly.
+
+**Clinical Trial**
+A registered clinical study (identified by its NCT number in ClinicalTrials.gov) that is
+planned, recruiting or ongoing. A trial is *Data about research in progress*, not Evidence:
+it produces no consolidated knowledge until its results are published as a Paper and
+reviewed. KRA tracks trials so the person knows what is being studied and what is
+recruiting.
 
 **Claim**
 
@@ -203,6 +215,28 @@ their Personal Context.
 **Research Cycle**
 One complete execution of the system (for example, monthly). It runs the full pipeline
 from literature to executive report.
+
+**Literature Discovery**
+The Research Cycle step in which the Literature Collector queries real sources (PubMed,
+ClinicalTrials.gov) for new Candidate Papers and Clinical Trials per Clinical Topic. It
+*collects only*: it never reviews, evaluates, consolidates or personalises.
+
+**Topic Query**
+The English search definition of a Clinical Topic used by Literature Discovery: a PubMed
+query, ClinicalTrials.gov condition/intervention terms and whether to keep only
+high-evidence publication types. Kept in `sources/topic_queries.json`.
+
+**Discovery Batch**
+The dated record of one Literature Discovery (`sources/discovery/YYYY-MM/discovery.json`):
+search window, Topic Queries, Candidate Papers, Clinical Trials (each with its stable
+identifier — PMID / DOI / NCT) and any source errors. One per month; earlier months are
+never modified.
+
+**Spanish Translation**
+A faithful Spanish rendering of a source's title or summary for the patient-facing view,
+produced by an engine (e.g. Claude Code) and stored beside the English original
+(`translations.es.json`). It never replaces, summarises or reinterprets the original; when
+missing, the view falls back to the original text and flags it as untranslated.
 
 **Evidence Extraction**
 The step that reads papers and extracts structured evidence.

@@ -37,6 +37,14 @@ Never review or summarise papers.
 Never evaluate evidence or extract claims.
 Never personalise or invent references.
 
+## Implementation
+
+`kra discover` (`src/application/use_cases/literature_discovery.py`) with the
+`PubMedSearcher` and `ClinicalTrialsGovSearcher` adapters (`src/infrastructure/sources/`).
+Topic Queries live in `sources/topic_queries.json`; each run writes a Discovery Batch to
+`sources/discovery/YYYY-MM/`. Papers already in the registry or the Gold Standard are
+skipped.
+
 ## Success Criteria
 
 The relevant, non-duplicate papers for the topic are found and handed to the Paper
