@@ -176,10 +176,12 @@ Gold Standard / manual reviews (runs/manual/reviews/) ─▶ AIReviewer provider
    ─▶ Personal Insight Engine (core/insight, reads patient/profile.json) ─▶ reports/YYYY-MM-insights.md
 ```
 
-`kra run research` (`application/research_run.py`) orchestrates consolidation → report →
-insight per area and records `runs/YYYY-MM/RUN-NNNN/`. `kra discover` is not yet a phase
-of it. Clinical areas are the Gold Standard `areas`; `area_to_topic_id()` maps them to
-`TOPIC-…` ids.
+`kra run research` (`application/research_run.py`) orchestrates Phase 0 discovery (skip with
+`--no-discover`) → consolidation per area → report → insight → Obsidian sync, recording
+`runs/YYYY-MM/RUN-NNNN/`. Reviewed Candidate Papers (`runs/manual/reviews/PMID-*.json`,
+packages from `kra review-package --discovery YYYY-MM`) are consolidated after the gold;
+their review's `areas` decides which topics they touch (`[]` = off-topic). Clinical areas
+are the Gold Standard `areas`; `area_to_topic_id()` maps them to `TOPIC-…` ids.
 
 ---
 
@@ -197,7 +199,8 @@ of it. Clinical areas are the Gold Standard `areas`; `area_to_topic_id()` maps t
   target, set on the user's machine to a real vault), `KRA_PYTHON`, `KRA_ANTHROPIC_API_KEY`
   (only for `--model claude`).
 - **CLI** — `./kra <command>`. Current pipeline: `discover` (needs network),
-  `run research`, `consolidate-topic`, `report-month`, `insights-month`, `obsidian-sync`,
+  `run research [--no-discover]`, `review-package --discovery YYYY-MM`, `consolidate-topic`,
+  `report-month`, `insights-month`, `obsidian-sync`, `track` (personal measurements, local),
   `stats`; benchmark: `benchmark --model stub|fake|manual|claude`, `review-package`; legacy
   MVP: `ingest`, `review`, `consolidate`, `report`, `insight`, `list`, `run paper`.
   `make help` lists the shortcuts.
@@ -259,8 +262,10 @@ gap.
 - **Spanish Translations** (`sources/discovery/YYYY-MM/translations.es.json`) must be
   faithful: no summarising, adding or reinterpreting; keep numbers, drug and device names.
   Leave a slot empty rather than guess — the view then shows the English original.
-- **Privacy:** the Patient Profile never leaves the machine — never put anything from
-  `patient/` into a source query, a commit or a request to an outside service.
+- **Privacy:** the repository is **public** on GitHub. The Patient Profile, `tracking.jsonl`
+  and Personal Insights (`reports/*-insights.md`, `Insight-*.md`) are gitignored and never
+  leave the machine — never put anything from `patient/` into a source query, a commit, an
+  example in docs or a request to an outside service.
 
 ---
 

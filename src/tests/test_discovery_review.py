@@ -1,0 +1,149 @@
+#!/usr/bin/env python3
+"""Discovery -> review -> consolidation tests (Candidate Paper to Evidence, no shortcuts).
+
+Offline, in a temporary KRA_ROOT seeded with the real Gold Standard and its manual reviews.
+Run: python3 src/tests/test_discovery_review.py
+"""
+from __future__ import annotations
+
+import json
+import os
+import shutil
+import sys
+import tempfile
+from datetime import datetime
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+REPO = Path(__file__).resolve().parents[2]
+
+
+def _review(stance: dict, areas=None, supported=True) -> dict:
+    data = {
+        "study_type": "Randomized Controlled Trial", "evidence_level": 4,
+        "primary_findings": "From the abstract.", "main_limitations": ["Abstract only."],
+        "open_questions": [],
+        "claims": [{"text": "PRP improved WOMAC versus saline at 12 months.",
+                    "supporting_data": "WOMAC difference reported in the abstract." if supported else "",
+                    "evidence_level": 4, "needs_full_text_confirmation": True}],
+        **stance,
+    }
+    if areas is not None:
+        data["areas"] = areas
+    return data
+
+
+def main() -> int:
+    prev = os.environ.get("KRA_ROOT")
+    with tempfile.TemporaryDirectory() as d:
+        os.environ["KRA_ROOT"] = d
+        # Never write into a real Obsidian vault configured in the shell (KRA_OBSIDIAN_DIR).
+        os.environ.pop("KRA_OBSIDIAN_DIR", None)
+        root = Path(d)
+        (root / "benchmark" / "gold_standard").mkdir(parents=True)
+        shutil.copy(REPO / "benchmark" / "gold_standard" / "dataset.json",
+                    root / "benchmark" / "gold_standard" / "dataset.json")
+        reviews = root / "runs" / "manual" / "reviews"
+        reviews.mkdir(parents=True)
+        shutil.copy(REPO / "runs" / "manual" / "reviews" / "reviews.json", reviews / "reviews.json")
+
+        from application.use_cases import discovery_review as dr
+        from application.use_cases.consolidate_knowledge import consolidate_topic_knowledge
+        from application.use_cases.literature_discovery import known_identifiers, save_batch
+        from core.models import DiscoveryBatch, Paper
+
+        def cand(pmid, doi=None):
+            return Paper(paper_id=f"PMID-{pmid}", title=f"Paper {pmid}", pmid=pmid, doi=doi,
+                         year=2026, abstract=f"Real abstract {pmid}.", study_type="Randomized Controlled Trial",
+                         status="discovered", topics=["PRP"])
+
+        save_batch(DiscoveryBatch(batch_id="DISC-2026-12", month="2026-12", window_start="2026-11-08",
+                                  window_end="2026-12-08", queries={"PRP": {}},
+                                  papers=[cand("1", "10.9/one"), cand("2"), cand("3"), cand("4")]))
+        save_batch(DiscoveryBatch(batch_id="DISC-2026-11", month="2026-11", papers=[cand("9")]))
+
+        # Cross-month dedup: other batches count as known, the month itself does not.
+        known = known_identifiers(exclude_month="2026-12")
+        assert "9" in known and "1" not in known
+
+        # 1) Packages: one per pending candidate, with abstract + the topic's current knowledge.
+        assert [p.paper_id for p in dr.pending_candidates("2026-12")] == ["PMID-1", "PMID-2", "PMID-3", "PMID-4"]
+        folder, ids = dr.emit_discovery_packages("2026-12")
+        assert ids == ["PMID-1", "PMID-2", "PMID-3", "PMID-4"]
+        prompt = (folder / "PMID-1" / "prompt.md").read_text(encoding="utf-8")
+        for s in ["Real abstract 1.", "## Current knowledge — PRP", "Claims already consolidated",
+                  "`areas`", "needs_full_text_confirmation=true"]:
+            assert s in prompt, f"missing in package: {s}"
+        assert "areas" in json.loads((folder / "PMID-1" / "schema.json").read_text(encoding="utf-8"))
+
+        # 2) The engine answers: reinforcing (1), off-topic (2), untraceable (3); 4 stays pending.
+        (reviews / "PMID-1.json").write_text(json.dumps(_review({"reinforces_existing": "Supports PRP benefit."})))
+        (reviews / "PMID-2.json").write_text(json.dumps(_review({"reinforces_existing": "x"}, areas=[])))
+        (reviews / "PMID-3.json").write_text(json.dumps(_review({"contradicts_existing": "Is PRP better?"},
+                                                                supported=False)))
+        assert dr.review_status("2026-12") == {"candidates": 4, "reviewed": 3, "pending": 1, "off_topic": 1}
+        assert [p.paper_id for p, _ in dr.discovered_reviews_for("PRP")] == ["PMID-1", "PMID-3"]
+        assert dr.discovered_reviews_for("Mesenchymal Stem Cells") == []
+
+        # Per-area stance: one paper contradicting PRP but supporting MSC.
+        from application.use_cases.discovery_review import _stance_for
+        base = dr._try_review(dr._provider(), cand("1"))
+        raw = {"by_area": {"Mesenchymal Stem Cells": {"reinforces_existing": "MSC pain benefit",
+                                                       "contradicts_existing": None}}}
+        msc = _stance_for(base.model_copy(update={"contradicts_existing": "PRP no better"}), raw,
+                          "Mesenchymal Stem Cells")
+        assert msc.reinforces_existing == "MSC pain benefit" and msc.contradicts_existing is None
+        assert _stance_for(base, raw, "PRP") is base
+
+        # 3) Consolidation: gold first, then the validated discovery; gates still apply.
+        run = consolidate_topic_knowledge("PRP", when="2026-12-08")
+        assert run.changed and "PMID-3" in run.skipped_gate
+        ledger = [json.loads(x) for x in (root / "knowledge" / "ledger.jsonl").read_text().splitlines()]
+        disc = [x for x in ledger if x.get("produced_by") == "manual:discovery"]
+        assert len(disc) == 1 and disc[0]["evidence"] == ["10.9/one"], disc
+        assert disc[0]["impact"] == "Reinforcement"
+        assert not any("PMID-2" in json.dumps(x) for x in ledger)  # off-topic never reaches a topic
+
+        # Idempotent: nothing new on a re-run.
+        again = consolidate_topic_knowledge("PRP", when="2026-12-08")
+        assert not again.changed and again.ledger_ids == []
+
+        # 4) The package context now includes the discovered claim (the topic evolved).
+        ctx = dr.topic_context(["PRP"])
+        assert "[10.9/one]" in ctx and "Open controversies" in ctx
+
+        # 5) ResearchRun Phase 0: recorded when given; a failure never blocks the run.
+        from application.research_run import ResearchRun
+        from application.use_cases.consolidate_knowledge import ConsolidationRun
+
+        def ok(area):
+            return ConsolidationRun(topic_id="T", area=area, reviewed=0, confidence_before=0.5,
+                                    confidence_after=0.5, version=1)
+
+        stub = lambda month, **_: root / f"{month}.md"  # noqa: E731
+        when = datetime(2026, 12, 8)
+        m = ResearchRun(ok, report_fn=stub, insight_fn=stub, now=when,
+                        discover_fn=lambda month: {"papers": 2, "trials": 3, "packages": 1, "errors": []}
+                        ).run(["PRP"])
+        assert m["status"] == "completed" and m["discovery"]["papers"] == 2
+
+        def boom(month):
+            raise RuntimeError("no network")
+
+        m2 = ResearchRun(ok, report_fn=stub, insight_fn=stub, now=when, discover_fn=boom).run(["PRP"])
+        assert m2["status"] == "completed" and "no network" in m2["discovery"]["error"]
+        m3 = ResearchRun(ok, report_fn=stub, insight_fn=stub, now=when).run(["PRP"])
+        assert "discovery" not in m3  # offline by default (tests, --no-discover)
+        metrics = json.loads((root / "runs" / "2026-12" / m["run_id"] / "metrics.json").read_text())
+        assert metrics["discovery"] == {"papers": 2, "trials": 3, "packages": 1}
+
+    if prev is None:
+        os.environ.pop("KRA_ROOT", None)
+    else:
+        os.environ["KRA_ROOT"] = prev
+    print("OK — discovery review test passed (packages + areas + gates + consolidation + Phase 0)")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

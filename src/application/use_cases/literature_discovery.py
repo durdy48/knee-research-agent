@@ -40,9 +40,16 @@ def load_topic_queries(areas: Optional[Iterable[str]] = None) -> Dict[str, dict]
     return {a: all_areas[a] for a in wanted}
 
 
-def known_identifiers() -> set:
-    """PMIDs and DOIs the system already holds (Paper Registry + Gold Standard)."""
+def known_identifiers(exclude_month: Optional[str] = None) -> set:
+    """PMIDs and DOIs the system already holds (registry, Gold Standard, other batches)."""
     ids: set = set()
+    root = paths.root() / "sources" / "discovery"
+    if root.is_dir():
+        for f in root.glob("*/" + BATCH_FILE):
+            if f.parent.name == exclude_month:
+                continue
+            for p in json.loads(f.read_text(encoding="utf-8")).get("papers", []):
+                ids.update(str(x).lower() for x in (p.get("pmid"), p.get("doi")) if x)
     try:
         for p in registry.load().get("papers", []):
             ids.update(x.lower() for x in (p.get("pmid"), p.get("doi")) if x)
@@ -87,7 +94,7 @@ def discover(month: str, *, days: int = 30, areas: Optional[Iterable[str]] = Non
         trials = trials or ClinicalTrialsGovSearcher()
 
     queries = load_topic_queries(areas)
-    known = known_identifiers()
+    known = known_identifiers(exclude_month=month)
     papers: Dict[str, Paper] = {}
     found_trials: Dict[str, ClinicalTrial] = {}
     skipped: List[str] = []

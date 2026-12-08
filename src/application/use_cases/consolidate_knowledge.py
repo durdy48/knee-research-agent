@@ -3,6 +3,10 @@
 Application-layer orchestration (hexagonal): loads validated reviews (infrastructure), runs
 the pure Knowledge Consolidation Engine (core), and persists the topic + ledger
 (infrastructure). Deterministic and idempotent: re-running with no new evidence is a no-op.
+
+Evidence comes from two places, in this order: the curated Gold Standard entries of the area,
+then reviewed Candidate Papers from Literature Discovery (all months, chronological) whose
+review assigns them to the area. Both pass the same Quality Gates.
 """
 from __future__ import annotations
 
@@ -73,6 +77,19 @@ def consolidate_topic_knowledge(
             continue
         run.reviewed += 1
         result = eng.consolidate(topic, [review], produced_by=produced_by, when=when)
+        if result.changed and result.delta is not None:
+            run.ledger_ids.append(store.append_delta(result.delta))
+            run.changed = True
+
+    # Reviewed discoveries (Candidate Paper -> manual review) for this area.
+    from application.use_cases.discovery_review import discovered_reviews_for
+
+    for paper, review in discovered_reviews_for(area, reviews_dir):
+        if not check_review(review).passed:
+            run.skipped_gate.append(paper.paper_id)
+            continue
+        run.reviewed += 1
+        result = eng.consolidate(topic, [review], produced_by=f"{produced_by}:discovery", when=when)
         if result.changed and result.delta is not None:
             run.ledger_ids.append(store.append_delta(result.delta))
             run.changed = True

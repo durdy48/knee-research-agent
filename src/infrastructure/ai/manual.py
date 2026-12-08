@@ -48,6 +48,8 @@ _SCHEMA = {
     "contradicts_existing": "string or null",
     "reinforces_existing": "string or null",
     "open_questions": ["string"],
+    "areas": ["optional: the clinical areas this paper really bears on; [] = off-topic"],
+    "by_area": {"<area>": {"reinforces_existing": "string or null", "contradicts_existing": "string or null"}},
     "claims": [
         {
             "text": "string",
@@ -63,8 +65,12 @@ class ReviewPendingError(RuntimeError):
     """Raised when no manual review exists yet for a paper."""
 
 
-def build_review_package(paper: Paper, out_dir: Path) -> Path:
-    """Write prompt.md, schema.json and metadata.json for one paper. Returns the folder."""
+def build_review_package(paper: Paper, out_dir: Path, context: str = "") -> Path:
+    """Write prompt.md, schema.json and metadata.json for one paper. Returns the folder.
+
+    ``context`` (optional, Markdown) describes the current state of the paper's Clinical
+    Topic(s) so the reviewer can judge whether it reinforces or contradicts it.
+    """
     folder = Path(out_dir) / paper.paper_id
     folder.mkdir(parents=True, exist_ok=True)
 
@@ -80,6 +86,8 @@ def build_review_package(paper: Paper, out_dir: Path) -> Path:
     body.append("")
     body.append("## Abstract")
     body.append(paper.abstract or "(none provided — review from metadata and flag needs_full_text_confirmation=true)")
+    if context:
+        body += ["", context.rstrip()]
 
     (folder / "prompt.md").write_text("\n".join(body) + "\n", encoding="utf-8")
     (folder / "schema.json").write_text(json.dumps(_SCHEMA, indent=2) + "\n", encoding="utf-8")
@@ -110,6 +118,10 @@ class ManualAIProvider(AIReviewer):
             if paper_id in data:
                 return data[paper_id]
         return None
+
+    def load_raw(self, paper_id: str) -> Optional[dict]:
+        """The stored review dict as the engine wrote it (None if pending)."""
+        return self._load(paper_id)
 
     def review(self, paper: Paper) -> PaperReview:
         data = self._load(paper.paper_id)

@@ -17,7 +17,7 @@ from .normalize import normalize_study_type
 # The keys a review dict may carry (the review-package schema).
 REVIEW_KEYS = (
     "study_type", "evidence_level", "primary_findings", "main_limitations",
-    "contradicts_existing", "reinforces_existing", "open_questions", "claims",
+    "contradicts_existing", "reinforces_existing", "open_questions", "claims", "areas", "by_area",
 )
 
 
@@ -46,7 +46,9 @@ def build_review(paper: Paper, data: dict, notes: str = "") -> PaperReview:
         study_type=normalize_study_type(raw_study_type),
         evidence_level=data.get("evidence_level"),
         evidence_class=evidence_class,
-        clinical_topics=list(paper.topics),
+        # The reviewer may narrow the clinical areas the paper really bears on ("areas");
+        # an empty list marks it off-topic. Absent -> the areas that found the paper.
+        clinical_topics=list(paper.topics if data.get("areas") is None else data["areas"]),
         primary_findings=data.get("primary_findings", "") or "",
         main_limitations=data.get("main_limitations", []) or [],
         contradicts_existing=data.get("contradicts_existing"),

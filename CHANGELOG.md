@@ -15,6 +15,15 @@ semantic versioning once it leaves the Release Candidate phase.
   with recruiting trials worldwide (🆕 = registered in the window) and new high-evidence
   papers. Free text is shown in Spanish via `translations.es.json` (faithful Spanish
   Translations filled by an engine such as Claude Code; originals always kept).
+- **Candidate Papers reach the knowledge base**: `kra review-package --discovery YYYY-MM`
+  (packages with the real abstract + the topic's current claims and controversies); reviews
+  may set `areas` (`[]` = off-topic); consolidation includes reviewed discoveries after the
+  gold, through the same Quality Gates. Discovery also dedups against earlier batches.
+- **ResearchRun Phase 0**: `kra run research` runs Literature Discovery first (manifest +
+  metrics; network failures never stop the run; `--no-discover` to skip).
+- **Personal tracking** (`kra track`): monthly measurements in the local
+  `patient/tracking.jsonl`, shown with month-to-month change in the Personal Insight.
+  Personal Insights are now gitignored (the repository is public).
 - The Executive Report gains an optional "Ensayos clínicos que reclutan" section, and
   `kra obsidian-sync` copies the digest as `Descubrimientos-YYYY-MM.md`.
 - Domain: `ClinicalTrial`, `DiscoveryBatch`; `Paper` gains `journal`, `authors`,

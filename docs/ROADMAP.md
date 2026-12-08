@@ -150,11 +150,16 @@ KRA had no input, not that it needed more features.
   (`reports/YYYY-MM-descubrimientos.md`), Spanish Translations filled by an engine
   (`translations.es.json`), trials section in the Executive Report. First real batch
   (2026-12, 30-day window): 35 candidate papers, 57 trials.
-- [ ] **Promote Candidate Papers into review** — emit review packages for discovered papers
-  (abstract included) so the `manual` provider can review them → Quality Gates →
-  consolidation. This is what finally moves the Living Topics.
-- [ ] **Discovery as a ResearchRun phase** (Phase 0) with run record, metrics and EventBus
-  events, so it meets the Definition of Done and runs in the monthly scheduled task.
+- [x] **Promote Candidate Papers into review** — `kra review-package --discovery YYYY-MM`
+  emits packages with the real abstract **and the topic's current claims/controversies**; the
+  reviewer sets the stance and the `areas` it bears on (`[]` = off-topic); consolidation then
+  includes reviewed discoveries after the gold, through the same Quality Gates (Ledger
+  `produced_by: manual:discovery`).
+- [x] **Discovery as ResearchRun Phase 0** — `kra run research` discovers first (recorded in
+  the manifest/metrics, failures non-fatal, `--no-discover` offline).
+- [ ] Wire Phase 0 into the workflow framework's EventBus (full Definition of Done).
+- [ ] **Monthly human check** — Candidate Paper reviews have no gold; sample a few each month
+  before trusting the deltas they produce.
 - [ ] **Tune Topic Queries against noise** — measure precision of a batch (how many
   candidates were worth reviewing) and adjust; personal ranking stays local.
 - [ ] Semantic Scholar / TomeSphere only if PubMed coverage proves insufficient.

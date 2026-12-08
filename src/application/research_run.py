@@ -1,5 +1,8 @@
 """ResearchRun — one command that drives the whole pipeline and records the execution.
 
+Phase 0 (optional, needs network): Literature Discovery — new Candidate Papers and recruiting
+Clinical Trials, the Spanish digest and review packages for what is still unreviewed. A failure
+here is logged and never stops the run.
 Phase 1: for each area, Review -> Quality Gates -> Knowledge Consolidation (persisted). The
 run is recorded under runs/YYYY-MM/RUN-NNNN/ (manifest, metrics, logs, outputs). Deterministic
 and idempotent (a run over unchanged evidence produces no new Deltas). See docs/RESEARCH_RUN.md.
@@ -44,9 +47,11 @@ class ResearchRun:
         *,
         report_fn: Optional[Reporter] = None,
         insight_fn: Optional[Callable[[str], Path]] = None,
+        discover_fn: Optional[Callable[[str], dict]] = None,
         now: Optional[datetime] = None,
     ) -> None:
         self._consolidate = consolidate or consolidate_topic_knowledge
+        self._discover_fn = discover_fn  # Phase 0; None = skip (offline / tests)
         self._report_fn = report_fn    # Phase 2; default resolved lazily
         self._insight_fn = insight_fn  # Phase 3; default resolved lazily
         self._now = now or datetime.now()
@@ -76,6 +81,18 @@ class ResearchRun:
 
         log = run_dir / "logs" / "run.log"
         done = {s["area"] for s in manifest["stages"] if s.get("status") == "completed"}
+        if self._discover_fn is not None and "discovery" not in manifest:
+            try:
+                manifest["discovery"] = self._discover_fn(month)
+                d = manifest["discovery"]
+                self._append(log, f"Discovery: {d.get('papers')} paper(s), {d.get('trials')} trial(s), "
+                                  f"{d.get('packages')} review package(s) pending")
+                for err in d.get("errors") or []:
+                    self._append(log, f"Discovery source error: {err}")
+            except Exception as e:  # no network must never block consolidation
+                manifest["discovery"] = {"error": repr(e)}
+                self._append(log, f"Discovery skipped: {e!r}")
+            self._write(run_dir / "manifest.json", manifest)
         try:
             for stage in manifest["stages"]:
                 area = stage["area"]
@@ -159,4 +176,6 @@ def _metrics(manifest: dict) -> dict:
         "areas": len(stages),
         "topics_updated": sum(1 for s in stages if s.get("changed")),
         "total_deltas": sum(s.get("deltas", 0) for s in stages),
+        "discovery": {k: v for k, v in (manifest.get("discovery") or {}).items()
+                      if k in ("papers", "trials", "packages", "error")},
     }

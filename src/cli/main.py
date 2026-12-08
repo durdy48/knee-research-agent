@@ -100,6 +100,15 @@ def cmd_review_package(args: argparse.Namespace) -> int:
     from core.models import Paper
     from infrastructure.ai import build_review_package
 
+    if args.discovery:
+        from application.use_cases.discovery_review import emit_discovery_packages
+
+        folder, ids = emit_discovery_packages(args.discovery)
+        print(f"Wrote {len(ids)} review package(s) for Discovery {args.discovery} under {folder}/")
+        if ids:
+            print("Fill each answer as runs/manual/reviews/<paper_id>.json, then run: "
+                  "./kra run research --no-discover")
+        return 0
     gold = load_dataset(name=args.dataset)
     out = Path(args.out)
     n = 0
@@ -162,6 +171,11 @@ def cmd_discover(args: argparse.Namespace) -> int:
         print(f"No Discovery Batch for {month}. Run: ./kra discover")
         return 1
     out = render_discovery_report(month)
+    from application.use_cases.discovery_review import review_status
+    st = review_status(month)
+    if st["pending"]:
+        print(f"Candidate Papers pending review: {st['pending']}/{st['candidates']} — "
+              f"./kra review-package --discovery {month}")
     missing, total = pending_translations(month)
     print(f"Spanish digest: {out}")
     if missing:
@@ -205,9 +219,24 @@ def cmd_run_research(args: argparse.Namespace) -> int:
     from application.research_run import ResearchRun, default_areas
 
     areas = args.area or default_areas()
-    print(f"ResearchRun (Phase 1) over {len(areas)} area(s): {', '.join(areas)}")
-    manifest = ResearchRun().run(areas, resume=args.resume)
+    discover_fn = None
+    if not args.no_discover:
+        from application.use_cases.discovery_review import discovery_phase
+        discover_fn = discovery_phase
+    print(f"ResearchRun over {len(areas)} area(s): {', '.join(areas)}"
+          + ("" if discover_fn else "  (Literature Discovery skipped)"))
+    manifest = ResearchRun(discover_fn=discover_fn).run(areas, resume=args.resume)
     print(f"Run {manifest['run_id']} — status: {manifest['status']}")
+    d = manifest.get("discovery")
+    if d:
+        if "error" in d:
+            print(f"  Discovery skipped: {d['error']}")
+        else:
+            print(f"  Discovery: {d['papers']} new paper(s), {d['trials']} recruiting trial(s); "
+                  f"{d['packages']} review package(s) pending"
+                  + (f" in {d['packages_dir']}/" if d.get("packages_dir") else ""))
+            if d.get("translations_pending"):
+                print(f"  Spanish Translations pending: {d['translations_pending']}/{d['translations_total']}")
     for s in manifest["stages"]:
         if s.get("status") == "completed":
             print(f"  {s['area']:<32} v{s.get('version','?')}  {s.get('deltas',0)} delta(s)"
@@ -342,6 +371,7 @@ def build_parser() -> argparse.ArgumentParser:
     pr = runsub.add_parser("research", help="ResearchRun: drive the whole pipeline (Phase 1)")
     pr.add_argument("--area", action="append", default=[], help="area to run (repeatable; default: all)")
     pr.add_argument("--resume", default=None, help="resume an existing run id, e.g. RUN-0001")
+    pr.add_argument("--no-discover", action="store_true", help="skip Phase 0 Literature Discovery (offline)")
     pr.set_defaults(func=cmd_run_research)
 
     p = sub.add_parser("benchmark", help="benchmark the pipeline over a dataset")
@@ -353,6 +383,8 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("review-package", help="emit review packages for manual (key-free) reviewing")
     p.add_argument("--dataset", default="gold-standard")
     p.add_argument("--out", default="runs/manual/packages")
+    p.add_argument("--discovery", default=None, metavar="YYYY-MM",
+                   help="emit packages for that month's unreviewed Candidate Papers instead of the gold")
     p.set_defaults(func=cmd_review_package)
 
     p = sub.add_parser("consolidate-topic", help="consolidate a topic's validated reviews into a Living Topic + Ledger")
