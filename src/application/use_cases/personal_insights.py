@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
-from typing import Dict, List
+from typing import Dict, List, Optional
 
 from core.insight import PersonalInsightEngine, PersonalInsightReport
 from core.models import PersonalContext
@@ -71,7 +71,7 @@ def _render_es(rep: PersonalInsightReport) -> str:
     return "\n".join(lines)
 
 
-def generate_personal_insights(month: str) -> Path:
+def generate_personal_insights(month: str, *, out_dir: Optional[Path] = None) -> Path:
     store = KnowledgeStore()
     ctx = load_context()
     by_topic = _month_deltas_by_topic(month)
@@ -79,7 +79,7 @@ def generate_personal_insights(month: str) -> Path:
 
     report = PersonalInsightEngine().generate(month, topics, by_topic, ctx)
 
-    out_dir = paths.ensure(paths.root() / "reports")
-    out = out_dir / f"{month}-insights.md"
+    dest = paths.ensure(out_dir if out_dir is not None else paths.root() / "reports")
+    out = dest / f"{month}-insights.md"
     out.write_text(_render_es(report), encoding="utf-8")
     return out

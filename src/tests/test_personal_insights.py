@@ -83,9 +83,14 @@ def test_bilingual_profile_matching() -> None:
 def test_render_if_knowledge_exists() -> None:
     if not paths.ledger_file().is_file():
         return
+    import tempfile
+
     from application.use_cases.personal_insights import generate_personal_insights
-    out = generate_personal_insights("2026-07")
-    text = out.read_text(encoding="utf-8")
+    # Read the real knowledge base but write to a temp dir: never rewrite reports/ (a
+    # Personal Insight derives from the private profile).
+    with tempfile.TemporaryDirectory() as tmp:
+        out = generate_personal_insights("2026-07", out_dir=Path(tmp))
+        text = out.read_text(encoding="utf-8")
     assert "¿Ha cambiado algo para mí?" in text
     assert "Acciones sugeridas" in text
     assert "no sustituye" in text
