@@ -26,7 +26,17 @@ _Ninguno._
 
 _Ninguna en seguimiento._
 
-## Cambios recientes
+## Evolución de la confianza
 
-- 2026-07-11: Nuevo (confianza 0,50 → 0,60)
-- 2026-12-08: Recalibración (confianza 0,60 → 0,55)
+```mermaid
+xychart-beta
+    title "Confianza — Clinical Guidelines & Systematic Reviews"
+    x-axis ["v1", "v2", "v3"]
+    y-axis "Confianza" 0 --> 1
+    line [0.50, 0.60, 0.55]
+```
+
+| Versión | Fecha | Cambio | Estudio | Confianza |
+|---|---|---|---|---|
+| v2 | 2026-07-11 | Nuevo | [[Estudios/10.1016_j.joca.2019.06.011\|Guías de la OARSI para el tratamiento no quirúrgico de la artrosis de rodilla, de cadera y poliarticular]] (Guía clínica, 2019) | 0,50 → 0,60 |
+| v3 | 2026-12-08 | Recalibración | — (ajuste de método) | 0,60 → 0,55 |

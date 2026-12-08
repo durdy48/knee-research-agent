@@ -4,13 +4,13 @@
 
 ## Temas (Living Topics)
 
-- [[TOPIC-EARLY-KNEE-OSTEOARTHRITIS]] — Artrosis de rodilla temprana (v4, confianza 0,52)
-- [[TOPIC-MENISCUS-REPAIR-SCAFFOLD]] — Menisco: reparación y scaffolds (v3, confianza 0,68)
-- [[TOPIC-CLINICAL-GUIDELINES-&-SYSTEMATIC-REVIEWS]] — Guías clínicas y revisiones sistemáticas (v3, confianza 0,55)
-- [[TOPIC-EXERCISE-&-REHABILITATION]] — Ejercicio y rehabilitación (v4, confianza 0,76)
-- [[TOPIC-MESENCHYMAL-STEM-CELLS]] — Células madre mesenquimales (v5, confianza 0,64)
-- [[TOPIC-CARTILAGE-REGENERATION]] — Regeneración del cartílago (v4, confianza 0,51)
-- [[TOPIC-PRP]] — PRP (plasma rico en plaquetas) (v9, confianza 0,64)
+- [[TOPIC-EARLY-KNEE-OSTEOARTHRITIS]] — Artrosis de rodilla temprana (v4, confianza 0,52; empezó en 0,50)
+- [[TOPIC-MENISCUS-REPAIR-SCAFFOLD]] — Menisco: reparación y scaffolds (v3, confianza 0,68; empezó en 0,50)
+- [[TOPIC-CLINICAL-GUIDELINES-&-SYSTEMATIC-REVIEWS]] — Guías clínicas y revisiones sistemáticas (v3, confianza 0,55; empezó en 0,50)
+- [[TOPIC-EXERCISE-&-REHABILITATION]] — Ejercicio y rehabilitación (v4, confianza 0,76; empezó en 0,50)
+- [[TOPIC-MESENCHYMAL-STEM-CELLS]] — Células madre mesenquimales (v5, confianza 0,64; empezó en 0,50)
+- [[TOPIC-CARTILAGE-REGENERATION]] — Regeneración del cartílago (v4, confianza 0,51; empezó en 0,50)
+- [[TOPIC-PRP]] — PRP (plasma rico en plaquetas) (v9, confianza 0,64; empezó en 0,50)
 
 ## Pendiente de tu aprobación
 

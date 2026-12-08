@@ -165,6 +165,17 @@ def main() -> int:
             assert s_ in sheet, f"missing in sheet: {s_}"
         assert "From the abstract." in consult_texts()  # findings are registered for translation
 
+        # Evidence Timeline: chart + table from the Ledger; wikilink pipes escaped in the table.
+        from infrastructure.renderers.topic_renderer import render_timeline_es
+        tl = "\n".join(render_timeline_es("PRP", [
+            {"from_version": 1, "to_version": 2, "date": "2026-07-11", "impact": "New", "evidence": ["10.9/one"],
+             "confidence_before": 0.5, "confidence_after": 0.6},
+            {"from_version": 2, "to_version": 3, "date": "2026-12-08", "impact": "Recalibration", "evidence": [],
+             "confidence_before": 0.6, "confidence_after": 0.55}], catalog))
+        for s_ in ["xychart-beta", 'x-axis ["v1", "v2", "v3"]', "line [0.50, 0.60, 0.55]",
+                   "[[Estudios/10.9_one\\|Paper 1]]", "| v3 | 2026-12-08 | Recalibración | — (ajuste de método) | 0,60 → 0,55 |"]:
+            assert s_ in tl, f"missing in timeline: {s_}"
+
         # One Obsidian note per study, linked to its topics and to the Deltas it caused.
         from application.use_cases.study_notes import write_study_notes
         notes = {p_.name: p_.read_text(encoding="utf-8") for p_ in write_study_notes()}

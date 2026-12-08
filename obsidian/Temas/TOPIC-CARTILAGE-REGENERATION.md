@@ -32,8 +32,18 @@ _Aún no establecido._
 
 _Ninguna en seguimiento._
 
-## Cambios recientes
+## Evolución de la confianza
 
-- 2026-07-11: Nuevo (confianza 0,50 → 0,60)
-- 2026-07-11: Contradicción (confianza 0,60 → 0,48)
-- 2026-12-08: Recalibración (confianza 0,48 → 0,51)
+```mermaid
+xychart-beta
+    title "Confianza — Cartilage Regeneration"
+    x-axis ["v1", "v2", "v3", "v4"]
+    y-axis "Confianza" 0 --> 1
+    line [0.50, 0.60, 0.48, 0.51]
+```
+
+| Versión | Fecha | Cambio | Estudio | Confianza |
+|---|---|---|---|---|
+| v2 | 2026-07-11 | Nuevo | [[Estudios/10.1016_j.arthro.2019.08.024\|Implante de condrocitos autólogos frente a microfractura en la rodilla: metaanálisis y revisión sistemática]] (Metaanálisis, 2020) | 0,50 → 0,60 |
+| v3 | 2026-07-11 | Contradicción | [[Estudios/10.2106_00004623-200403000-00001\|Implante de condrocitos autólogos comparado con microfractura en la rodilla. Un ensayo aleatorizado]] (Ensayo controlado aleatorizado, 2004) | 0,60 → 0,48 |
+| v4 | 2026-12-08 | Recalibración | — (ajuste de método) | 0,48 → 0,51 |

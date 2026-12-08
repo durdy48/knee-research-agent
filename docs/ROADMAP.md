@@ -184,7 +184,8 @@ KRA had no input, not that it needed more features.
 - [x] **4. One Obsidian note per study** — `Estudios/<id>.md`: Spanish title, design, link,
   main finding, quality weight and why, the topics it counts in and every Delta it caused;
   topics, insight and visit sheet link to it (graph view).
-- [ ] **7. Evidence timeline** — confidence over time with the studies as points.
+- [x] **7. Evidence Timeline** — each Obsidian topic shows a Mermaid chart of confidence per
+  version and a table of every step (date, change, study, confidence), from the Ledger.
 - [ ] **8. Watch specific trials** — alert on status change / posted results.
 - [ ] **9. Full text when open access** (Europe PMC) to confirm abstract-only claims.
 

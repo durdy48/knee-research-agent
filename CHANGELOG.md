@@ -7,6 +7,9 @@ semantic versioning once it leaves the Release Candidate phase.
 ## [Unreleased] — Release Candidate (RC1), hardening
 
 ### Added
+- **Evidence Timeline** in every Obsidian topic: a Mermaid line chart of confidence per
+  version and a table of each step (date, change, linked study, confidence), built from the
+  Knowledge Ledger; the index shows where each topic started.
 - **One Obsidian note per study** (`Estudios/<id>.md`, written by `obsidian-sync`): Spanish
   title (original kept), design, year, link, main finding, quality weight and why, topics it
   supports or questions, and each Knowledge Delta it caused. Topic views, the insight and

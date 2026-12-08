@@ -36,8 +36,17 @@ def sync_obsidian(month: Optional[str] = None) -> Path:
     from infrastructure.repositories.evidence_catalog import EvidenceCatalog
 
     catalog = EvidenceCatalog()
+    import json as _json
+
+    ledger: dict = {}
+    if paths.ledger_file().is_file():
+        for line in paths.ledger_file().read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                d = _json.loads(line)
+                ledger.setdefault(d.get("topic_id"), []).append(d)
     for t in topics:
-        paths.obsidian_topic_file(t.topic_id).write_text(render_topic_es(t, catalog), encoding="utf-8")
+        view = render_topic_es(t, catalog, deltas=ledger.get(t.topic_id, []))  # with Evidence Timeline
+        paths.obsidian_topic_file(t.topic_id).write_text(view, encoding="utf-8")
 
     # 2) The month's reports (Executive Report + Personal Insight), if they exist.
     reports = paths.root() / "reports"
@@ -73,7 +82,8 @@ def sync_obsidian(month: Optional[str] = None) -> Path:
         "",
         "## Temas (Living Topics)",
         "",
-        *[f"- [[{t.topic_id}]] — {AREA_ES.get(t.name, t.name)} (v{t.version}, confianza {num(t.confidence)})"
+        *[f"- [[{t.topic_id}]] — {AREA_ES.get(t.name, t.name)} (v{t.version}, confianza {num(t.confidence)}"
+          + (f"; empezó en {num(t.events[0].confidence_before)}" if t.events else "") + ")"
           for t in topics],
         "",
         "## Pendiente de tu aprobación",

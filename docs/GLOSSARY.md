@@ -334,6 +334,11 @@ preserved explicitly (Golden Rule 2). Design in `docs/knowledge/CONTROVERSY_MODE
 The state of a Controversy: *open → emerging → contested → resolving → resolved* (a resolved
 controversy may reopen with new contradicting evidence). Its history is always kept.
 
+**Evidence Timeline**
+How a Topic's confidence evolved, version by version, with the Knowledge Delta and the study
+behind each step. Built from the Knowledge Ledger and shown in each Obsidian topic as a chart
+plus a table.
+
 **Topic Version**
 A dated state of a Living Clinical Topic. The live state is kept in `current.md`; past
 states are preserved as Evidence Snapshots under `history/`, so knowledge evolves

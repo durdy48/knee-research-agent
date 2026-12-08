@@ -35,9 +35,19 @@ _Aún no establecido._
 - ¿Son eficaces las terapias con vesículas extracelulares para la artrosis de rodilla en ensayos clínicos amplios y bien diseñados?
 - ¿Producen las terapias con PRP o con células madre mesenquimales efectos estructurales consistentes sobre el cartílago o un beneficio a largo plazo? Se necesitan ensayos controlados aleatorizados estandarizados con un seguimiento más largo.
 
-## Cambios recientes
+## Evolución de la confianza
 
-- 2026-07-11: Nuevo (confianza 0,50 → 0,60)
-- 2026-07-11: Contradicción (confianza 0,60 → 0,48)
-- 2026-12-08: Refuerzo (confianza 0,48 → 0,56)
-- 2026-12-08: Refuerzo (confianza 0,56 → 0,64)
+```mermaid
+xychart-beta
+    title "Confianza — Mesenchymal Stem Cells"
+    x-axis ["v1", "v2", "v3", "v4", "v5"]
+    y-axis "Confianza" 0 --> 1
+    line [0.50, 0.60, 0.48, 0.56, 0.64]
+```
+
+| Versión | Fecha | Cambio | Estudio | Confianza |
+|---|---|---|---|---|
+| v2 | 2026-07-11 | Nuevo | [[Estudios/10.1016_j.arthro.2020.05.037\|Potencial regenerativo de las células madre mesenquimales para el tratamiento de la artrosis de rodilla y los defectos condrales: revisión sistemática y metaanálisis]] (Metaanálisis, 2021) | 0,50 → 0,60 |
+| v3 | 2026-07-11 | Contradicción | [[Estudios/10.1016_j.joca.2024.05.005\|Células madre mesenquimales para el dolor crónico de rodilla secundario a artrosis: revisión sistemática y metaanálisis de ensayos aleatorizados]] (Metaanálisis, 2024) | 0,60 → 0,48 |
+| v4 | 2026-12-08 | Refuerzo | [[Estudios/10.3389_fmed.2026.1956249\|Terapias regenerativas para la artrosis de rodilla: revisión sistemática y metaanálisis del plasma rico en plaquetas y las células estromales mesenquimales, con síntesis narrativa de las vesículas extracelulares.]] (Metaanálisis, 2026) | 0,48 → 0,56 |
+| v5 | 2026-12-08 | Refuerzo | [[Estudios/10.3390_medsci14070753\|Resultados clínicos y estructurales de las terapias con plasma rico en plaquetas y con células estromales mesenquimales para la artrosis de rodilla: revisión sistemática.]] (Revisión sistemática, 2026) | 0,56 → 0,64 |

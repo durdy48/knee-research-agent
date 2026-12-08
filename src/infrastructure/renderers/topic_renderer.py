@@ -70,7 +70,36 @@ def render_topic_en(topic: ClinicalTopic) -> str:
     return "\n".join(x for x in lines if x is not None)
 
 
-def render_topic_es(topic: ClinicalTopic, catalog=None, wikilinks: bool = True) -> str:
+def render_timeline_es(topic_name: str, deltas: list, catalog=None, wikilinks: bool = True) -> list:
+    """Evidence Timeline: a Mermaid line chart of confidence per version + a table of steps.
+
+    ``deltas`` are the topic's Knowledge Deltas (Ledger dicts) in order.
+    """
+    if not deltas:
+        return []
+    first = deltas[0].get("confidence_before")
+    points = [("v1" if deltas[0].get("from_version") in (None, 1) else f"v{deltas[0].get('from_version')}",
+               first if first is not None else 0.5)]
+    for d in deltas:
+        points.append((f"v{d.get('to_version')}", d.get("confidence_after")))
+    xs = ", ".join(f'"{x}"' for x, _ in points)
+    ys = ", ".join(f"{float(y):.2f}" for _, y in points)
+    title = topic_name.replace('"', "'")
+    lines = ["## Evolución de la confianza", "", "```mermaid", "xychart-beta",
+             f'    title "Confianza — {title}"', f"    x-axis [{xs}]",
+             '    y-axis "Confianza" 0 --> 1', f"    line [{ys}]", "```", "",
+             "| Versión | Fecha | Cambio | Estudio | Confianza |", "|---|---|---|---|---|"]
+    for d in deltas:
+        evs = d.get("evidence") or []
+        study = "; ".join(catalog.format_es(e, wikilink=wikilinks) if catalog is not None else e for e in evs) \
+            or "— (ajuste de método)"
+        study = study.replace("|", "\\|")  # a wikilink's pipe would split an Obsidian table cell
+        lines.append(f"| v{d.get('to_version')} | {d.get('date')} | {es(IMPACT_ES, d.get('impact'))} | {study} | "
+                     f"{num(d.get('confidence_before'))} → {num(d.get('confidence_after'))} |")
+    return lines + [""]
+
+
+def render_topic_es(topic: ClinicalTopic, catalog=None, wikilinks: bool = True, deltas: list = None) -> str:
     """Spanish Obsidian view. Section structure per the Clinical Topic template (Spanish);
     data is carried over from the canonical topic. ``catalog`` (an EvidenceCatalog) turns
     each evidence id into the study's title, design, year and link. Free-text prose from the
@@ -123,10 +152,15 @@ def render_topic_es(topic: ClinicalTopic, catalog=None, wikilinks: bool = True) 
         "",
         *([f"- {tr(q)}" for q in topic.open_questions] or ["_Ninguna en seguimiento._"]),
         "",
-        "## Cambios recientes",
-        "",
-        *([f"- {e.date}: {es(IMPACT_ES, e.impact)} (confianza {num(e.confidence_before)} → {num(e.confidence_after)})"
-           for e in topic.events] or ["_Sin cambios todavía._"]),
-        "",
     ]
+    if deltas:
+        lines += render_timeline_es(topic.name, deltas, catalog, wikilinks)
+    else:
+        lines += [
+            "## Cambios recientes",
+            "",
+            *([f"- {e.date}: {es(IMPACT_ES, e.impact)} (confianza {num(e.confidence_before)} → {num(e.confidence_after)})"
+               for e in topic.events] or ["_Sin cambios todavía._"]),
+            "",
+        ]
     return "\n".join(lines)
