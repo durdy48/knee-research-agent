@@ -1,8 +1,10 @@
 <!--
 WORKFLOW — the concrete, executable form of `monthly-research.md` for an AI agent (e.g. the
-scheduled Claude task "Kra monthly run", set to "Only on this computer" so it runs on the Mac in the project
-folder, with the user's sandbox allow-list for PubMed and ClinicalTrials.gov — the cloud/VM
-mode blocks those hosts). It sequences KRA commands and the agent's own
+local scheduled task "kra-monthly" in the Claude Desktop Code tab:
+folder ~/personal/knee-research-agent, no worktree, cron `0 8 1 * *`; it uses the user's
+sandbox allow-list for PubMed and ClinicalTrials.gov — Cowork/cloud tasks block those
+hosts. If the Mac sleeps through the 1st, Desktop starts one catch-up run on wake, within
+seven days, provided the app is open). It sequences KRA commands and the agent's own
 engine work (translation, review). Follows ADR-0001 and CLAUDE.md. Versioned on purpose:
 change the monthly behaviour here, not in the scheduler.
 -->
