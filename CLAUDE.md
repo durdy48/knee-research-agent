@@ -1,8 +1,10 @@
 # CLAUDE.md — Operating Manual for AI Agents
 
-**Version:** 1.1.0
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+**Version:** 1.2.0
 **Status:** Stable
-**Last Updated:** 2026-07-11
+**Last Updated:** 2026-12-08
 
 > This file tells any AI agent (Claude Code and others) **how to work inside the Knee
 > Research Agent (KRA) project**. It is not documentation for humans — it is the
@@ -38,7 +40,8 @@ If anything in this manual conflicts with `ADR-0001`, **ADR-0001 wins**.
 
 ## 2. Golden rules — never break these
 
-Derived directly from `ADR-0001`:
+Eight actionable rules derived from the **ten principles** of `ADR-0001` (the ADR is the
+full statement; these are the ones you apply in every change):
 
 1. **Knowledge is the product.** Papers are inputs; consolidated knowledge is the
    output. Do not just collect or summarise papers.
@@ -69,7 +72,8 @@ Derived directly from `ADR-0001`:
 | Documentation (`docs/`) | English |
 | Literature queries (PubMed, etc.) | English |
 | Canonical consolidated knowledge (`knowledge/en/`) | English |
-| Patient-facing view (`obsidian/`) and executive reports | Spanish |
+| Topic Queries and Discovery Batches (`sources/`) | English |
+| Patient-facing view (`obsidian/`), reports and the discovery digest (`reports/`) | Spanish |
 
 Rule of thumb: everything technical or agent-facing is in **English** — including the
 **canonical** knowledge base in `knowledge/en/` (the source of truth). The patient-facing
@@ -121,18 +125,18 @@ knee-research-agent/
 ├── benchmark/            ← Gold Standard dataset (gold_standard/dataset.json, human-curated)
 ├── papers/               ← Paper Registry (registry.json)
 ├── reviews/              ← produced Paper Reviews (+ claims)
-├── runs/                 ← run records; runs/manual/ holds manual review packages & answers
-├── knowledge/            ← consolidated knowledge: en/topics/<id>/ (canonical, English) + ledger.jsonl
-├── obsidian/             ← Spanish, human-facing view of the knowledge base (a view, not the source)
+├── runs/                 ← ResearchRun records (YYYY-MM/RUN-NNNN/); runs/manual/ = manual review packages & answers
+├── knowledge/            ← consolidated knowledge: en/topics/<TOPIC-ID>/ (canonical, English) + ledger.jsonl
+├── obsidian/             ← Spanish, human-facing view (Temas/, Informes/YYYY-MM/) — a view, not the source
+├── sources/              ← abstracts/ (human-provided text), topic_queries.json, discovery/YYYY-MM/
+├── reports/              ← monthly Spanish reports: YYYY-MM.md, -insights.md, -descubrimientos.md
+├── patient/              ← Patient Profile (profile.json is LOCAL-ONLY and untracked — never commit it)
 ├── templates/            ← Living Topic / Report / Review / Insight templates
-├── agents/               ← agent role specs and workflow coordinations (English)
-├── prompts/              ← agent prompts (English)
-└── workflows/            ← research-cycle workflow descriptions
+└── agents/               ← agent role specs and workflow coordinations (English)
 ```
 
-Folders created only when later sprints reach them: `patient/` (Patient Profile, Persona,
-Personal Goals), `reports/` (monthly executive reports), `scripts/` (automation). Do not
-assume a folder exists — check first.
+`prompts/`, `workflows/` and `scripts/` are referenced by older docs but do not exist yet.
+Do not assume a folder exists — check first.
 
 ---
 
@@ -157,16 +161,49 @@ Hard rules for the codebase:
   (AI Provider) port. The core stays ignorant of any specific model or SDK. To add a
   model, add a provider — do not thread a vendor through the core.
 - **No vendor coupling in the domain** (Golden Rule 6).
+- **Every location comes from `src/core/storage/paths.py`** (rooted at `KRA_ROOT`); never
+  hard-code a path elsewhere.
+
+### The data flow (spans many files)
+
+```
+sources/topic_queries.json ─ kra discover ─▶ sources/discovery/YYYY-MM/ (Discovery Batch, Candidate Papers + Clinical Trials)
+                                              └─▶ reports/YYYY-MM-descubrimientos.md (+ translations.es.json)
+Gold Standard / manual reviews (runs/manual/reviews/) ─▶ AIReviewer provider ─▶ PaperReview
+   ─▶ Quality Gates (application/quality_gates) ─▶ Consolidation Engine (core/consolidation)
+   ─▶ KnowledgeStore: knowledge/en/topics/<ID>/current.json (+ current.md, history/) + knowledge/ledger.jsonl
+   ─▶ renderers ─▶ obsidian/Temas/*.md · reports/YYYY-MM.md (Executive Report, from the Ledger)
+   ─▶ Personal Insight Engine (core/insight, reads patient/profile.json) ─▶ reports/YYYY-MM-insights.md
+```
+
+`kra run research` (`application/research_run.py`) orchestrates consolidation → report →
+insight per area and records `runs/YYYY-MM/RUN-NNNN/`. `kra discover` is not yet a phase
+of it. Clinical areas are the Gold Standard `areas`; `area_to_topic_id()` maps them to
+`TOPIC-…` ids.
 
 ---
 
 ## 7. How to run and verify
 
-- **Tests** — every suite is a standalone script: `python3 src/tests/<name>.py`. They must
-  all stay green; a change that breaks a suite is not done. Set `KRA_ROOT` to point tests
-  at a specific repo root when needed.
-- **CLI** — `./kra <command>`: `ingest`, `review`, `consolidate`, `report`, `insight`,
-  `list`, `run paper`, `benchmark`, `review-package`.
+- **Python interpreter** — the system `python3` usually lacks `pydantic`. `./kra` and
+  `make` pick the first interpreter that has it (`KRA_PYTHON`, then `pyenv which python`,
+  then PATH). Run single suites with that one, e.g.
+  `$(pyenv which python) src/tests/test_discovery.py`.
+- **Tests** — `make test` runs every suite (each is a standalone script in `src/tests/`).
+  They must all stay green; a change that breaks a suite is not done. Suites that write
+  files set a temporary `KRA_ROOT` **and pop `KRA_OBSIDIAN_DIR`** — do the same in any new
+  suite, or it will write into the user's real Obsidian vault.
+- **Environment** — `KRA_ROOT` (repo root override), `KRA_OBSIDIAN_DIR` (Obsidian view
+  target, set on the user's machine to a real vault), `KRA_PYTHON`, `KRA_ANTHROPIC_API_KEY`
+  (only for `--model claude`).
+- **CLI** — `./kra <command>`. Current pipeline: `discover` (needs network),
+  `run research`, `consolidate-topic`, `report-month`, `insights-month`, `obsidian-sync`,
+  `stats`; benchmark: `benchmark --model stub|fake|manual|claude`, `review-package`; legacy
+  MVP: `ingest`, `review`, `consolidate`, `report`, `insight`, `list`, `run paper`.
+  `make help` lists the shortcuts.
+- **Network** — only `kra discover` (PubMed, ClinicalTrials.gov) and `--model claude` go
+  online. Tests are offline: adapters take an injected fetcher. If the interpreter has no
+  `ssl` module, HTTPS falls back to the system `curl`.
 - **Definition of Done** — a workflow is only finished when it satisfies
   `docs/DEFINITION_OF_DONE.md`. Include a verification step (tests, a benchmark run, or a
   fact-check) in every non-trivial change.
@@ -215,6 +252,15 @@ gap.
   - **Insight** — a personalised interpretation for the patient.
 - Preserve history (**Knowledge Integrity**): when consensus changes, record the change
   and keep an **Evidence Snapshot**; do not silently overwrite the past.
+- **Literature Discovery collects only.** Candidate Papers and Clinical Trials in a
+  Discovery Batch are leads, not Evidence: they reach a Topic only through review →
+  Quality Gates → consolidation. A Clinical Trial is never Evidence until its results are
+  published as a Paper.
+- **Spanish Translations** (`sources/discovery/YYYY-MM/translations.es.json`) must be
+  faithful: no summarising, adding or reinterpreting; keep numbers, drug and device names.
+  Leave a slot empty rather than guess — the view then shows the English original.
+- **Privacy:** the Patient Profile never leaves the machine — never put anything from
+  `patient/` into a source query, a commit or a request to an outside service.
 
 ---
 
@@ -238,8 +284,10 @@ structure (Spanish):
 
 ## 11. Executive Report / Monthly Review
 
-Reports live in `reports/` as immutable, dated files (`reports/YYYY-MM.md`, Spanish).
-Each report answers, for the patient:
+Reports live in `reports/` as immutable, dated files (`reports/YYYY-MM.md`, Spanish),
+generated by `kra report-month` from the Knowledge Ledger (plus the month's Discovery Batch
+for recruiting trials). Do not generate a month's report before that month is over unless
+asked. Each report answers, for the patient:
 
 - What meaningful advances appeared?
 - Which treatments look most promising?
@@ -270,8 +318,13 @@ Always separate **fact** (Data/Knowledge) from **personal interpretation** (Insi
 
 - Domain/design docs: `UPPER_SNAKE_CASE.md` in `docs/` (e.g. `SPECIFICATION.md`).
 - ADRs: `docs/adr/ADR-NNNN-short-title.md`, four-digit sequential number.
-- Clinical Topics: `knowledge/<canonical-topic-name>.md` (e.g. `PRP.md`).
-- Reports: `reports/YYYY-MM.md`.
+- Clinical Topics: `knowledge/en/topics/TOPIC-<AREA>/` with `current.json` (source of
+  truth), `current.md` and `history/`; Spanish view `obsidian/Temas/TOPIC-<AREA>.md`.
+- Knowledge Deltas: `KD-YYYY-NNNNN` (in `knowledge/ledger.jsonl`); runs: `RUN-NNNN` under
+  `runs/YYYY-MM/`; Discovery Batches: `DISC-YYYY-MM`; Candidate Papers: `PMID-<pmid>`;
+  Clinical Trials: their NCT id.
+- Reports: `reports/YYYY-MM.md` (Executive Report), `YYYY-MM-insights.md` (Personal
+  Insight), `YYYY-MM-descubrimientos.md` (Literature Discovery digest).
 - Prompts: `prompts/<area>/<name>.md`.
 - Gold entries: `GOLD-<AREA>-NNN`; test suites: `src/tests/test_<area>.py`.
 
