@@ -1,12 +1,15 @@
 {
   "study_type": "Randomized Controlled Trial",
   "evidence_level": 4,
-  "primary_findings": "In 120 patients with knee OA undergoing arthroscopic debridement, adjunct sodium hyaluronate gave better VAS and WOMAC at 4 weeks, while adjunct PRP gave significantly better ROM, VAS and WOMAC at 24 and 48 weeks and better MOCART at 48 weeks; between-group pain differences (0.5-1 VAS point) were below the MCID.",
+  "primary_findings": "In a participant-blinded (single-blind) RCT of 120 patients with K-L grade II-III knee OA and mechanical symptoms undergoing arthroscopic debridement (5 weekly injections of 5 mL leukocyte-poor PRP vs 2 mL sodium hyaluronate), adjunct HA gave better VAS and WOMAC at 4 weeks, PRP gave better ROM from 12 weeks and better ROM, VAS and WOMAC at 24 and 48 weeks (P<0.001), and better MOCART 2.0 at 48 weeks; between-group VAS differences (0.5-1 point) were below the minimal clinically important difference (MCID), and all between-group comparisons were exploratory with no multiplicity adjustment.",
   "main_limitations": [
-    "Single-hospital RCT (120 patients); blinding not described in the abstract.",
-    "PRP and HA given as adjuncts to arthroscopic debridement, so results may not transfer to injection-only treatment.",
-    "Between-group pain differences below the minimal clinically important difference per the authors.",
-    "Abstract-only review."
+    "Single-centre RCT with a modest sample (60 patients per group).",
+    "Participant-blinded only: surgeons/physicians giving the injections were not blinded (5 mL PRP vs 2 mL HA differ visibly), and per the authors' limitations the MRI readers and outcome assessors were not formally double-blinded (the Methods, however, describe the MOCART radiologists as blinded).",
+    "No placebo (e.g. normal saline) or sham injection arm, so improvements cannot be separated from placebo effects and natural course.",
+    "Between-group VAS differences (0.5-1 point) were below the minimal clinically important difference (MCID) per the authors.",
+    "Multiple outcomes at multiple time points without adjustment for multiple testing; between-group findings are exploratory per the authors.",
+    "PRP and HA given as adjuncts to arthroscopic debridement in patients with mechanical symptoms; results reflect combination regimens and do not transfer to injection-only treatment.",
+    "Largely subjective outcomes (VAS, WOMAC); follow-up limited to 48 weeks."
   ],
   "contradicts_existing": null,
   "reinforces_existing": "PRP superior to HA in WOMAC and VAS at mid-term follow-up (here at 24 and 48 weeks, as an adjunct to arthroscopic debridement; differences below MCID).",
@@ -19,27 +22,32 @@
   "claims": [
     {
       "text": "As an adjunct to arthroscopic debridement in knee OA, PRP gave better pain, WOMAC and range of motion than sodium hyaluronate at 24 and 48 weeks, though pain differences were below the MCID.",
-      "supporting_data": "RCT, 60 vs 60: PRP significantly superior in ROM, VAS and WOMAC at 24 and 48 weeks (P<0.001); between-group VAS differences 0.5-1 point, below the MCID per the authors.",
+      "supporting_data": "RCT, 60 vs 60, all 120 completed 48 weeks (ITT). Medians PRP vs HA: ROM 130.00 vs 115.00 deg at 24 weeks and 130.00 vs 110.00 deg at 48 weeks (P<0.001); VAS 1.00 vs 2.00 at 24 weeks and 1.00 vs 2.00 at 48 weeks (P<0.001); WOMAC 10.00 vs 26.00 at 24 weeks and 5.50 vs 28.00 at 48 weeks (P<0.001); ROM also better at 12 weeks (125.00 vs 120.00 deg, P=0.009). Authors: VAS differences 0.5-1 point, statistically significant but below the MCID; comparisons exploratory, no multiplicity adjustment.",
       "evidence_level": 4,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
       "text": "As an adjunct to arthroscopic debridement, sodium hyaluronate gave better short-term pain and WOMAC scores than PRP at 4 weeks.",
-      "supporting_data": "At 4 weeks VAS and WOMAC favoured the HA group (P<0.05); no ROM difference; no VAS/WOMAC difference at 12 weeks.",
+      "supporting_data": "At 4 weeks, medians PRP vs HA: VAS 3.00 vs 2.00 (P=0.014), WOMAC 35.00 vs 29.00 (P=0.041), ROM 120.00 vs 120.00 deg (P=0.928). At 12 weeks no VAS (2.00 vs 1.50, P=0.093) or WOMAC (19.00 vs 21.00, P=0.150) difference.",
       "evidence_level": 4,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
       "text": "Adjunct PRP was associated with better MRI MOCART scores than sodium hyaluronate at 48 weeks after arthroscopic debridement.",
-      "supporting_data": "MOCART at 48 weeks significantly improved in the PRP group compared with the HA group (P<0.05).",
+      "supporting_data": "MOCART 2.0 total: PRP 49.62 at baseline to 56.80 at 48 weeks (P<0.05 vs baseline); HA 50.00 to 50.57 (P=0.07, not significant). Authors report PRP superior to HA in total and itemized MOCART scores at 48 weeks (P<0.05) except repaired tissue surface integrity.",
       "evidence_level": 4,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
       "text": "Complication rates did not differ between adjunct PRP and sodium hyaluronate after arthroscopic debridement.",
-      "supporting_data": "No statistically significant difference in incidence of complications between groups (P>0.05).",
+      "supporting_data": "Complications 6/60 (10.00%) PRP vs 8/60 (13.33%) HA (dizziness, redness, pain, itching, fever; no infections), P=1.000.",
       "evidence_level": 4,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     }
-  ]
+  ],
+  "ai_review_notes": "Full text (PMC13792903) confirmed all 4 claims; supporting data now cite medians and exact P values. Design: participant-blinded (single-blind) RCT, ChiCTR2300070418, K-L II-III with mechanical symptoms, 5 weekly injections after debridement; leukocyte-poor PRP, mean platelet concentration 1,712.05 +/- 185.16 x10^9/L. Note internal inconsistency: Methods state blinded MOCART radiologists, Limitations state MRI readers/outcome assessors were not formally double-blinded. HA-group scores worsened after 12 weeks, driving the late between-group differences. Evidence level 4 unchanged.",
+  "full_text_checked": {
+    "date": "2026-12-08",
+    "source": "PMC13792903"
+  }
 }

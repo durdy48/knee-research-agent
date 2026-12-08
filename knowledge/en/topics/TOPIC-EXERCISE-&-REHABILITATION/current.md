@@ -1,8 +1,8 @@
 # Exercise & Rehabilitation
 
 **Topic:** TOPIC-EXERCISE-&-REHABILITATION  
-**Version:** v4  
-**Confidence:** 0.76 (high)  
+**Version:** v5  
+**Confidence:** 0.73 (moderate)  
 **Last updated:** 2026-12-08
 
 ## Consensus
@@ -34,3 +34,4 @@ _None yet._
 - 2026-07-11: New (confidence 0.5 -> 0.6)
 - 2026-12-08: Reinforcement (confidence 0.6 -> 0.68)
 - 2026-12-08: Reinforcement (confidence 0.68 -> 0.76)
+- 2026-12-08: Recalibration (confidence 0.76 -> 0.7276)

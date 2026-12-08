@@ -3,10 +3,15 @@
   "evidence_level": 5,
   "primary_findings": "Across 28 human studies (2,515 participants), pooled PRP did not significantly reduce knee OA pain or improve function or quality of life, whereas MSC therapy significantly reduced pain and improved quality of life but not function; EV evidence was limited and heterogeneous.",
   "main_limitations": [
-    "Heterogeneous comparators (placebo/saline, HA, corticosteroids, other biologics, procedural controls)",
-    "Some PRP studies and all three EV studies could not be pooled and were synthesized narratively",
-    "Abstract does not report heterogeneity values or risk-of-bias results",
-    "Abstract only reviewed"
+    "Heterogeneous comparators (placebo/saline, HA, corticosteroids, other biologics, procedural controls); authors state the PRP pooled estimate should not be interpreted as a single universal treatment effect",
+    "Very high statistical heterogeneity in PRP analyses (pain I2 = 95.26%; function I2 = 96.92%) and substantial for MSC function (I2 = 74.47%)",
+    "PRP pain conclusion sensitive to single studies: omitting Shaji et al. or Saraf et al. made the pooled effect statistically significant; MSC function significance sensitive to Pers et al.",
+    "Some pooled trials evaluated combination or procedural interventions (e.g., MSC + PRGF, MSC + HA, UCB-MSC implantation vs microfracture), limiting attribution to a single biologic component",
+    "RoB 2 among 27 RCTs: 9 low risk (33.3%), 13 some concerns (48.1%), 5 high risk (18.5%), mainly from lack of masking or absence of a placebo control group",
+    "Short follow-up in most studies (6 months in 18, 12 months in 11); long-term efficacy and safety insufficiently characterized",
+    "Some PRP studies and all three EV studies could not be pooled and were synthesized narratively; EV evidence includes a single-patient report",
+    "17 reports could not be retrieved; publication-bias tests may have had limited power; few studies contributed to quality-of-life, structural, safety and EV findings",
+    "Adverse-event pooling limited to 6 studies; PRP adverse-event RR 1.629 (95% CI 0.397-6.682) is imprecise"
   ],
   "contradicts_existing": "Does intra-articular PRP reduce knee OA pain versus control? This meta-analysis found no statistically significant pooled pain reduction with PRP (SMD -0.45; 95% CI -0.98 to 0.08), conflicting with the consolidated claim that PRP reduces pain compared with control.",
   "reinforces_existing": null,
@@ -20,27 +25,27 @@
   "claims": [
     {
       "text": "Pooled PRP was not associated with a statistically significant reduction in pain in osteoarthritis.",
-      "supporting_data": "PRP pain SMD = -0.45; 95% CI -0.98 to 0.08; p = 0.09.",
+      "supporting_data": "Random-effects meta-analysis of 15 RCTs versus mixed active and inactive controls (prespecified 6- or 12-month time point): PRP pain SMD = -0.45; 95% CI -0.98 to 0.08; p = 0.09; I2 = 95.26%, tau2 = 1.01. Leave-one-out pooled SMDs ranged from -0.552 to -0.292; omitting Shaji et al. (SMD -0.549; 95% CI -1.068 to -0.030; p = 0.038) or Saraf et al. (SMD -0.552; p = 0.037) gave a statistically significant pooled effect. Leukocyte-poor PRP subgroup (6 studies): SMD -0.094 (95% CI -0.257 to 0.069), I2 = 8.29%. Egger p = 0.055; Begg p = 0.488.",
       "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
       "text": "Pooled PRP did not significantly improve function or quality of life in osteoarthritis.",
-      "supporting_data": "PRP function SMD = -0.16; 95% CI -0.81 to 0.49; p = 0.63; quality of life SMD = 0.13; 95% CI -0.06 to 0.32.",
+      "supporting_data": "Function: 15 RCTs, PRP SMD = -0.16; 95% CI -0.81 to 0.49; p = 0.63; I2 = 96.92%, tau2 = 1.57; all leave-one-out estimates non-significant (SMD -0.368 to 0.017). Quality of life: PRP SMD = 0.13; 95% CI -0.06 to 0.32 (MSC vs PRP subgroup difference p = 0.49).",
       "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
       "text": "MSC therapy was associated with a statistically significant reduction in pain and improvement in quality of life in osteoarthritis.",
-      "supporting_data": "MSC pain SMD = -0.387; 95% CI -0.634 to -0.140; p = 0.002; quality of life SMD = 0.23; 95% CI 0.02-0.44.",
+      "supporting_data": "Pain: 7 RCTs, MSC SMD = -0.387; 95% CI -0.634 to -0.140; p = 0.0021; I2 = 41.5%; no significant subgroup difference by MSC source (p = 0.58) or follow-up (p = 0.15). Quality of life: MSC SMD = 0.23; 95% CI 0.02-0.44. Pooled MSC trials include combination/procedural comparisons (UCB-MSC implantation vs microfracture for cartilage defects; BM-MSC + PRGF vs PRGF; hUC-MSC + HA vs HA).",
       "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
       "text": "MSC therapy did not demonstrate a statistically significant improvement in functional outcomes.",
-      "supporting_data": "MSC function SMD = -0.349; 95% CI -0.726 to 0.029; p = 0.070.",
+      "supporting_data": "Function: 7 RCTs, MSC SMD = -0.349; 95% CI -0.726 to 0.029; p = 0.070; I2 = 74.47%. Leave-one-out: omitting Pers et al. gave a statistically significant estimate (SMD -0.441; 95% CI -0.851 to -0.031; p = 0.035).",
       "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     }
   ],
   "by_area": {
@@ -52,5 +57,11 @@
       "reinforces_existing": "Supports the consolidated claim that intra-articular MSC therapy improves knee OA pain in pooled analyses: MSC pain SMD -0.387 (95% CI -0.634 to -0.140; p = 0.002); function not significant.",
       "contradicts_existing": null
     }
+  },
+  "ai_review_notes": "Full text (PMC13775842) confirms all four claims with the exact abstract numbers (MSC pain p reported as 0.0021 in Results). Added heterogeneity, leave-one-out sensitivity and RoB 2 details. Evidence level unchanged (systematic review and meta-analysis of RCTs for PRP/MSC). Trigger wording for blinding/placebo/pilot was deliberately not used because those issues concern a subset of included trials, not this meta-analysis's design.",
+  "full_text_flag": "The PRP null pain result pools clinically different active and inactive comparators (including PRGF and microfragmented adipose tissue), the authors warn it is not a single universal effect, and omitting either Shaji et al. or Saraf et al. makes it statistically significant, so its contradiction of 'PRP reduces pain versus control' is less clear-cut than the abstract suggests.",
+  "full_text_checked": {
+    "date": "2026-12-08",
+    "source": "PMC13775842"
   }
 }

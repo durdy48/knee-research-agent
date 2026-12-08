@@ -29,6 +29,9 @@ obsidian/Informes/*/Insight-*.md
 reports/*-consulta.md
 obsidian/Informes/*/Consulta-*.md
 
+# Open full texts cached for confirmation (licences vary — never redistributed)
+sources/fulltext/
+
 # Generated benchmark artefacts (keep the curated reviews, drop generated packages)
 runs/manual/packages/
 

@@ -2,8 +2,8 @@
   "topic_id": "TOPIC-EXERCISE-&-REHABILITATION",
   "name": "Exercise & Rehabilitation",
   "status": "Living Topic",
-  "version": 4,
-  "confidence": 0.76,
+  "version": 5,
+  "confidence": 0.7276,
   "research_confidence": null,
   "consensus": "",
   "executive_summary": "",
@@ -32,6 +32,7 @@
       "papers_added": 1,
       "confidence_before": 0.5,
       "confidence_after": 0.6,
+      "weight": null,
       "summary": "New from 1 review(s)"
     },
     {
@@ -41,6 +42,7 @@
       "papers_added": 1,
       "confidence_before": 0.6,
       "confidence_after": 0.68,
+      "weight": null,
       "summary": "Reinforcement from 1 review(s)"
     },
     {
@@ -50,7 +52,18 @@
       "papers_added": 1,
       "confidence_before": 0.68,
       "confidence_after": 0.76,
+      "weight": null,
       "summary": "Reinforcement from 1 review(s)"
+    },
+    {
+      "topic_id": "TOPIC-EXERCISE-&-REHABILITATION",
+      "date": "2026-12-08",
+      "impact": "Recalibration",
+      "papers_added": 0,
+      "confidence_before": 0.76,
+      "confidence_after": 0.7276,
+      "weight": null,
+      "summary": "CONFIDENCE_MODEL v0.2 replayed over 3 evidence event(s): New 10.1002/14651858.CD004376.pub3 w=1.0; Reinforcement 10.7717/peerj.21900 w=1.0; Reinforcement 10.3389/fspor.2026.1993431 w=0.595"
     }
   ],
   "last_updated": "2026-12-08"

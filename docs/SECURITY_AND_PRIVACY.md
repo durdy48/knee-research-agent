@@ -49,6 +49,11 @@ knowledge derived from public literature and contains no personal data.
     the English **Topic Queries** in `sources/topic_queries.json` and a generic client name
     (`kra-literature-collector`, no e-mail). Nothing from the Patient Profile is ever part of
     a query; any personal ranking happens locally.
+  - **`kra fulltext`** asks PubMed Central (same NCBI E-utilities host) for the open full text
+    of reviewed papers; texts are cached in `sources/fulltext/` (gitignored, never
+    redistributed — licences vary).
+  - **`kra watch` / Phase 0** fetches the trials you follow from ClinicalTrials.gov; the list
+    of trials you follow stays in `patient/watched_trials.json` (gitignored).
   - The Anthropic API **when you explicitly run the `claude` provider** — and that sends
     *paper text for review*, never your personal profile.
 - No analytics, telemetry or background network calls.

@@ -52,6 +52,14 @@ def write_study_notes(out_dir: Path = None) -> List[Path]:
             topics.append(t)
     names = {t.topic_id: AREA_ES.get(t.name, t.name) for t in topics}
 
+    from application.use_cases.full_text import _discovered_reviews
+
+    raw_by_label = {}
+    for it in _discovered_reviews().values():
+        for k in (it["paper"].doi, it["paper"].pmid):
+            if k:
+                raw_by_label[str(k).lower()] = it["data"]
+
     written: List[Path] = []
     labels = list(dict.fromkeys(e for t in topics for e in t.supporting_evidence + t.contradicting_evidence))
     for label in labels:
@@ -69,6 +77,13 @@ def write_study_notes(out_dir: Path = None) -> List[Path]:
         L.append(f"- **Diseño:** {kind}" + (f" · **Año:** {ref.year}" if ref and ref.year else ""))
         if ref and ref.url:
             L.append(f"- **Enlace:** [{label}]({ref.url})")
+        raw = raw_by_label.get(str(label).lower())
+        if raw is not None:
+            ftc = raw.get("full_text_checked")
+            L.append(f"- **Texto completo:** ✔ afirmaciones confirmadas con el texto completo ({ftc.get('source')}, "
+                     f"{ftc.get('date')})" if ftc else "- **Texto completo:** revisado solo a partir del resumen")
+            if raw.get("full_text_flag"):
+                L.append(f"- ⚠️ **Al leer el texto completo:** {catalog.es(raw['full_text_flag'])}")
         if review is not None:
             w, why = evidence_weight(review)
             L.append(f"- **Peso de calidad en KRA:** {num(w)} ({'; '.join(reason_es(r) for r in why)})")

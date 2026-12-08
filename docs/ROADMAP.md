@@ -189,7 +189,10 @@ KRA had no input, not that it needed more features.
 - [x] **8. Watch specific trials** — `kra watch NCT…` (personal list, gitignored); checked in
   Phase 0; status / results posted / completion date / enrollment changes shown in the
   insight ("Ensayos que sigues") and the local note `Ensayos vigilados.md`.
-- [ ] **9. Full text when open access** (Europe PMC) to confirm abstract-only claims.
+- [x] **9. Full text when open access** — `kra fulltext`: PubMed Central (NCBI; Europe PMC
+  proved unreliable) → local cache → confirmation packages; the engine confirms each claim
+  with exact figures, never changes the stance (flags instead → Aprobaciones). Study notes
+  show whether a study was confirmed with the full text.
 
 ## Sprint 9 — Scale & compare, only if the metrics ask for it
 

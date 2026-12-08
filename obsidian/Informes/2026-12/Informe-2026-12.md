@@ -4,15 +4,16 @@ _Generado por KRA a partir del Knowledge Ledger (fuente de verdad: `knowledge/en
 
 ## Resumen ejecutivo
 
-En 2026-12 se actualizaron **6 temas** con **11 cambios de conocimiento** (Knowledge Deltas), sobre **6 estudios**. Se mantienen **4 controversia(s) abierta(s)**, que el sistema preserva en lugar de resolver prematuramente. Cada cambio es trazable a su evidencia y a la regla de confianza aplicada.
+En 2026-12 se actualizaron **6 temas** con **13 cambios de conocimiento** (Knowledge Deltas), sobre **6 estudios**. Se mantienen **4 controversia(s) abierta(s)**, que el sistema preserva en lugar de resolver prematuramente. Cada cambio es trazable a su evidencia y a la regla de confianza aplicada.
 
 ## Cambios por tema
 
-### Ejercicio y rehabilitación (v4)
+### Ejercicio y rehabilitación (v5)
 - **Refuerzo** — la nueva evidencia refuerza lo que ya se sabía (confianza 0,60 → 0,68)
   - Estudio: *Metaanálisis en red de la eficacia de diferentes terapias de ejercicio en pacientes con artrosis de rodilla.* (Metaanálisis, 2026) · [10.7717/peerj.21900](https://doi.org/10.7717/peerj.21900)
 - **Refuerzo** — la nueva evidencia refuerza lo que ya se sabía (confianza 0,68 → 0,76)
   - Estudio: *Efectos del ejercicio basado en ciclismo sobre los dominios del KOOS en adultos con artrosis de rodilla: revisión sistemática y metaanálisis.* (Metaanálisis, 2026) · [10.3389/fspor.2026.1993431](https://doi.org/10.3389/fspor.2026.1993431)
+- **Recalibración** — se recalcula la confianza con el modelo de calidad v0.2 (sin evidencia nueva) (confianza 0,76 → 0,73)
 
 ### Células madre mesenquimales (v5)
 - **Refuerzo** — la nueva evidencia refuerza lo que ya se sabía (confianza 0,48 → 0,56)
@@ -20,7 +21,7 @@ En 2026-12 se actualizaron **6 temas** con **11 cambios de conocimiento** (Knowl
 - **Refuerzo** — la nueva evidencia refuerza lo que ya se sabía (confianza 0,56 → 0,64)
   - Estudio: *Resultados clínicos y estructurales de las terapias con plasma rico en plaquetas y con células estromales mesenquimales para la artrosis de rodilla: revisión sistemática.* (Revisión sistemática, 2026) · [10.3390/medsci14070753](https://doi.org/10.3390/medsci14070753)
 
-### PRP (plasma rico en plaquetas) (v9)
+### PRP (plasma rico en plaquetas) (v10)
 - **Contradicción** — la nueva evidencia cuestiona lo que se sabía; baja la confianza (confianza 0,64 → 0,52)
   - Estudio: *Terapias regenerativas para la artrosis de rodilla: revisión sistemática y metaanálisis del plasma rico en plaquetas y las células estromales mesenquimales, con síntesis narrativa de las vesículas extracelulares.* (Metaanálisis, 2026) · [10.3389/fmed.2026.1956249](https://doi.org/10.3389/fmed.2026.1956249)
   - Controversia: emergente (crece la evidencia en contra)
@@ -29,6 +30,7 @@ En 2026-12 se actualizaron **6 temas** con **11 cambios de conocimiento** (Knowl
 - **Refuerzo** — la nueva evidencia refuerza lo que ya se sabía (confianza 0,60 → 0,68)
   - Estudio: *Efecto del plasma rico en plaquetas combinado con ejercicio de fortalecimiento supervisado sobre el dolor en la artrosis de rodilla: ensayo controlado aleatorizado con evaluador ciego.* (Ensayo controlado aleatorizado, 2026) · [10.1177/1759720X261507743](https://doi.org/10.1177/1759720X261507743)
 - **Recalibración** — se recalcula la confianza con el modelo de calidad v0.2 (sin evidencia nueva) (confianza 0,68 → 0,64)
+- **Recalibración** — se recalcula la confianza con el modelo de calidad v0.2 (sin evidencia nueva) (confianza 0,64 → 0,64)
 
 ### Regeneración del cartílago (v4)
 - **Recalibración** — se recalcula la confianza con el modelo de calidad v0.2 (sin evidencia nueva) (confianza 0,48 → 0,51)
@@ -95,7 +97,6 @@ Entre 2026-11-08 y 2026-12-08 KRA encontró **57 ensayos** reclutando o a punto 
 ## Métricas de la ejecución
 
 - Temas actualizados: 6
-- Knowledge Deltas: 11
+- Knowledge Deltas: 13
 - Estudios implicados: 6
-- Ejecución: RUN-0003 (2026-12-08T18:37:40 → None)
 - Coste: $0.00 · Proveedor: manual

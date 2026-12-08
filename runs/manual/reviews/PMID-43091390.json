@@ -4,9 +4,14 @@
   "primary_findings": "This systematic review of RCTs reports that PRP and mesenchymal stromal/stem cell therapies may improve pain and function in knee OA, but substantial heterogeneity in cell sources, doses, protocols, comparators and follow-up prevents conclusions on superiority, and structural cartilage effects were variable with limited evidence of consistent regeneration.",
   "main_limitations": [
     "Substantial heterogeneity in cell sources, doses, administration protocols, comparators and follow-up.",
-    "No pooled estimates, number of included trials or effect sizes reported in the abstract.",
-    "Structural and long-term evidence described as uncertain.",
-    "Abstract-only review."
+    "Narrative synthesis only: methodological heterogeneity prevented quantitative meta-analysis; no pooled effect sizes, confidence intervals or p-values.",
+    "Small trials: sample sizes 18 to 261 participants, predominantly below 50.",
+    "GRADE certainty moderate for pain and joint function, low for structural outcomes, adverse events and long-term effects; only three studies followed beyond 12 months.",
+    "222 of 429 reports sought for retrieval could not be obtained (possible availability bias).",
+    "Risk-of-bias concerns in evaluator blinding and intention-to-treat analysis; some trials judged high risk for randomization limitations or inadequate blinding; possible selective publication.",
+    "Some cell arms were combined with high tibial osteotomy or PRP, so effects cannot be attributed to the cells alone; several included studies were small early-phase or dose-finding trials.",
+    "No PRP-alone trials are described: PRP appears only as an adjunct or comparator to MSCs, so PRP-specific efficacy is not assessed.",
+    "Follow-up insufficient to exclude rare adverse events."
   ],
   "contradicts_existing": null,
   "reinforces_existing": "Evidence for MSC therapy is limited by substantial heterogeneity in cell source, dose and delivery.",
@@ -19,22 +24,22 @@
   ],
   "claims": [
     {
-      "text": "PRP and mesenchymal stromal/stem cell therapies may improve pain and joint function in knee osteoarthritis, with variable magnitude and duration.",
-      "supporting_data": "Systematic review of RCTs (RoB 2, GRADE): clinical improvements reported across several stem cell-based protocols, magnitude and duration varied; authors conclude PRP and stromal stem cells may improve pain and function. No effect sizes given in abstract.",
+      "text": "Mesenchymal stromal/stem cell-based therapies (alone or combined with PRP) may improve pain and joint function in knee osteoarthritis, with variable magnitude and duration.",
+      "supporting_data": "Narrative synthesis of 15 RCTs (no meta-analysis; samples 18 to 261, predominantly below 50); GRADE moderate certainty for pain and joint function. Kim et al. 2023 phase III double-blind RCT, n = 261, grade 3 knee OA, single IA autologous ADMSC vs placebo: significantly greater VAS and WOMAC improvement at 6 months. Garza et al. 2020, n = 39, SVF high/low dose vs placebo: dose-dependent WOMAC improvement over 12 months. Authors report initial 40 to 60% improvement in pain scores with gradual decline in some trials; single-dose effects decline after 6 to 12 months. No pooled effect sizes, CIs or p-values reported.",
       "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
       "text": "Heterogeneity in cell sources, doses, administration protocols, comparators and follow-up limits comparisons and prevents a standardized MSC/PRP therapeutic approach.",
-      "supporting_data": "Results state substantial heterogeneity limits direct comparisons and prevents definition of a standardized therapeutic approach.",
+      "supporting_data": "Full text: heterogeneity in cell source (AD-MSCs, BM-MSCs, UC-MSCs, placental MSCs, SVF), dose, number of injections, adjuvants, comparators and follow-up; methodological heterogeneity prevented quantitative meta-analysis; GRADE downgraded to moderate for imprecision (samples 18 to 261) and protocol heterogeneity.",
       "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
-      "text": "Evidence that PRP or MSC therapies produce consistent cartilage regeneration in knee osteoarthritis is limited.",
-      "supporting_data": "Structural effects on cartilage were variable, with limited evidence of consistent cartilage regeneration; structural and long-term evidence remains uncertain.",
+      "text": "Evidence that MSC-based therapies (alone or with PRP) produce consistent cartilage regeneration in knee osteoarthritis is limited.",
+      "supporting_data": "GRADE low certainty for structural outcomes, adverse events and long-term effects; only three studies followed beyond 12 months. Garza et al. 2020 (n = 39) and Sajadi et al. 2025 (n = 20) did not detect significant structural changes despite symptomatic improvement; structural gains in Kim et al. (ADMSC as adjunct to high tibial osteotomy, 24 months) cannot be attributed to the cells alone because both groups underwent osteotomy.",
       "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     }
   ],
   "by_area": {
@@ -46,5 +51,11 @@
       "reinforces_existing": "Evidence for MSC therapy is limited by substantial heterogeneity in cell source, dose and delivery.",
       "contradicts_existing": null
     }
+  },
+  "ai_review_notes": "Full text (PMC13805675) is a narrative systematic review of 15 RCTs (GRADE, RoB 2, JBI) with no meta-analysis. Claim 1 corrected: the body describes only MSC/SVF trials; PRP appears solely as an adjunct (Bastos 2018/2020: adding PRP gave no significant additional benefit) or comparator (Lamo-Espinosa 2020: BM-MSC + PRP superior to PRP alone), so the abstract's statement that PRP improves pain and function is not supported by PRP-specific results and was removed from the claim. Claim 3 reworded to MSC-based therapies for the same reason; claim 2 confirmed as stated. Evidence level kept at 5 (systematic review of RCTs) although no pooling was done. Trigger wording for pilot designs was not used because it concerns some included trials, not this review's design.",
+  "full_text_flag": "The full text contains no PRP-alone trials (PRP only as an MSC adjunct with no significant added benefit, or as a comparator), so the abstract's PRP benefit statement is not backed by PRP-specific evidence and the paper should not count as PRP efficacy evidence.",
+  "full_text_checked": {
+    "date": "2026-12-08",
+    "source": "PMC13805675"
   }
 }

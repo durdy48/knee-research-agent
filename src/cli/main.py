@@ -200,6 +200,23 @@ def cmd_recalibrate(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_fulltext(args: argparse.Namespace) -> int:
+    from application.use_cases.full_text import fetch_and_package, flagged
+
+    status = fetch_and_package(only=args.ids or None)
+    if not status:
+        print("No reviewed discovery needs full-text confirmation.")
+    for pid, st in status.items():
+        print(f"  {pid:<16} {st}")
+    n = sum(1 for s in status.values() if s == "package")
+    if n:
+        print(f"{n} confirmation package(s) in runs/manual/packages/fulltext/ — the engine updates each "
+              "review in place (see prompt.md), then ./kra obsidian-sync")
+    for f_ in flagged():
+        print(f"  ! {f_['paper_id']}: full text changes the reading — {f_['flag']}")
+    return 0
+
+
 def cmd_watch(args: argparse.Namespace) -> int:
     from application.use_cases import trial_watch as tw
 
@@ -269,7 +286,9 @@ def cmd_translations(args: argparse.Namespace) -> int:
     from application.use_cases.specialist_sheet import consult_texts
     from infrastructure.repositories.text_translations import TextTranslations, add_pending, view_texts
 
-    texts = list(dict.fromkeys(view_texts() + consult_texts() + proposal_texts()))
+    from application.use_cases.full_text import flagged
+
+    texts = list(dict.fromkeys(view_texts() + consult_texts() + proposal_texts() + [f["flag"] for f in flagged()]))
     added = add_pending(texts)
     tr = TextTranslations()
     missing = [t for t in texts if not tr.has(t)]
@@ -512,6 +531,10 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--strength", default=None, help="free-text note on strength")
     p.add_argument("--notes", default=None, help="free-text notes")
     p.set_defaults(func=cmd_track)
+
+    p = sub.add_parser("fulltext", help="confirm abstract-only reviews with the open full text (PubMed Central)")
+    p.add_argument("ids", nargs="*", help="only these paper ids (e.g. PMID-123)")
+    p.set_defaults(func=cmd_fulltext)
 
     p = sub.add_parser("watch", help="follow specific clinical trials (personal, local): kra watch NCT...")
     p.add_argument("ids", nargs="*", help="NCT ids to watch (or to remove with --remove)")

@@ -2,7 +2,7 @@
 
 > Vista en español (Obsidian). La fuente de verdad es `knowledge/en/`.
 
-**Tema:** TOPIC-PRP · **Versión:** v9 · **Confianza:** 0,64 (moderada)
+**Tema:** TOPIC-PRP · **Versión:** v10 · **Confianza:** 0,64 (moderada)
 
 ## Consenso
 
@@ -47,9 +47,9 @@ _Aún no establecido._
 ```mermaid
 xychart-beta
     title "Confianza — PRP"
-    x-axis ["v1", "v2", "v3", "v4", "v5", "v6", "v7", "v8", "v9"]
+    x-axis ["v1", "v2", "v3", "v4", "v5", "v6", "v7", "v8", "v9", "v10"]
     y-axis "Confianza" 0 --> 1
-    line [0.50, 0.60, 0.68, 0.76, 0.64, 0.52, 0.60, 0.68, 0.64]
+    line [0.50, 0.60, 0.68, 0.76, 0.64, 0.52, 0.60, 0.68, 0.64, 0.64]
 ```
 
 | Versión | Fecha | Cambio | Estudio | Confianza |
@@ -62,3 +62,4 @@ xychart-beta
 | v7 | 2026-12-08 | Refuerzo | [[Estudios/10.3389_fmed.2026.1958505\|Plasma rico en plaquetas intraarticular frente a hialuronato sódico como complementos del desbridamiento artroscópico en pacientes con artrosis de rodilla: ensayo controlado aleatorizado prospectivo.]] (Ensayo controlado aleatorizado, 2026) | 0,52 → 0,60 |
 | v8 | 2026-12-08 | Refuerzo | [[Estudios/10.1177_1759720X261507743\|Efecto del plasma rico en plaquetas combinado con ejercicio de fortalecimiento supervisado sobre el dolor en la artrosis de rodilla: ensayo controlado aleatorizado con evaluador ciego.]] (Ensayo controlado aleatorizado, 2026) | 0,60 → 0,68 |
 | v9 | 2026-12-08 | Recalibración | — (ajuste de método) | 0,68 → 0,64 |
+| v10 | 2026-12-08 | Recalibración | — (ajuste de método) | 0,64 → 0,64 |

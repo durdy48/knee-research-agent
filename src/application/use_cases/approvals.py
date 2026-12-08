@@ -135,8 +135,11 @@ def render_note() -> str:
 
     from infrastructure.repositories.knowledge_store import KnowledgeStore
 
+    from application.use_cases.full_text import flagged
+
     catalog = EvidenceCatalog()
     todo = pending()
+    flags = {f_["paper_id"]: f_["flag"] for f_ in flagged()}
     store = KnowledgeStore()
     tdir = paths.knowledge_en_dir()
     in_topics = set()
@@ -165,7 +168,18 @@ def render_note() -> str:
             L.append(f"- {verb} **{AREA_ES.get(area, area)}**: {catalog.es(stance.split(': ', 1)[1])}")
         if p.review.primary_findings:
             L.append(f"- **Hallazgo:** {catalog.es(p.review.primary_findings)}")
+        if p.paper.paper_id in flags:
+            L.append(f"- ⚠️ **Al leer el texto completo:** {catalog.es(flags[p.paper.paper_id])}")
         L += ["", f"- [ ] Aprobar `{p.paper.paper_id}`", f"- [ ] Rechazar `{p.paper.paper_id}`", ""]
+    decided_now = load_decisions()
+    re_look = [(pid, flag) for pid, flag in flags.items() if pid in decided_now]
+    if re_look:
+        L += ["## Revisar de nuevo: el texto completo cambia la lectura", "",
+              "> Estos estudios ya tienen tu decisión, pero el texto completo matiza su resumen. "
+              "Si cambias de opinión, marca la casilla contraria.", ""]
+        for pid, flag in re_look:
+            L += [f"- `{pid}`: {catalog.es(flag)}", f"  - [ ] Aprobar `{pid}`", f"  - [ ] Rechazar `{pid}`"]
+        L.append("")
     decided = load_decisions()
     if decided:
         L += ["## Decisiones registradas", ""]

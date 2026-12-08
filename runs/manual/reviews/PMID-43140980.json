@@ -1,11 +1,14 @@
 {
   "study_type": "Randomized Controlled Trial",
   "evidence_level": 4,
-  "primary_findings": "In an assessor-blinded RCT of 120 patients with knee OA, adding three weekly intra-articular PRP injections to an 8-week supervised strengthening program reduced pain more than exercise alone (NPRS MD -3.19) and improved WOMAC, knee flexion ROM, muscle strength and TUG, with no serious adverse effects.",
+  "primary_findings": "In an assessor-blinded RCT of 120 adults aged 50-75 with K-L grade 1-3 knee OA (mostly mild), adding three weekly intra-articular PRP injections to an 8-week supervised strengthening program gave lower pain than exercise alone at 8 weeks (NPRS 4.45 vs 7.65; MD -3.19, 95% CI -4.36 to -2.03; p<0.001) and greater improvements in WOMAC, knee flexion ROM and knee flexor/extensor strength; TUG was better post-intervention but without a significant group x time interaction; no serious adverse events. The exercise-only group showed essentially no pain change, and the design (no sham, no PRP-only arm) cannot isolate an independent PRP effect.",
   "main_limitations": [
-    "No placebo injection; participants were not blinded (assessor-blind only).",
-    "Outcomes assessed only at baseline and post-intervention (8 weeks); no longer-term follow-up.",
-    "Abstract-only review."
+    "No placebo or sham injection arm and no PRP-only arm; the authors state the independent contribution of PRP cannot be determined.",
+    "Participants and treating therapists were not blinded (assessor-blind only), risking performance/expectancy bias.",
+    "Outcomes assessed only at baseline and immediately post-intervention (8 weeks); no longer-term follow-up.",
+    "Exercise-only control showed almost no pain change (NPRS 7.67 to 7.65), unusual versus the exercise literature, which inflates the between-group difference.",
+    "Loss to follow-up 4/60 vs 7/60 handled by imputation (ITT); borderline baseline imbalances in sex (p=0.052) and OA severity (p=0.053).",
+    "Single geographic region (Jashore, Bangladesh); no imaging outcomes."
   ],
   "contradicts_existing": null,
   "reinforces_existing": "Intra-articular PRP reduces pain (WOMAC / VAS) compared with control in knee osteoarthritis (here added to exercise vs exercise alone).",
@@ -18,21 +21,27 @@
   "claims": [
     {
       "text": "Adding intra-articular PRP to supervised strengthening exercise reduced knee OA pain more than exercise alone at the end of an 8-week program.",
-      "supporting_data": "RCT, 60 vs 60: group x time interaction p<0.001; NPRS mean difference -3.19 (95% CI -4.36 to -2.03; p<0.001).",
+      "supporting_data": "RCT, 60 vs 60 (ITT; 56 vs 53 completed). NPRS baseline 7.87 +/- 1.89 vs 7.67 +/- 1.44; at 8 weeks 4.45 +/- 3.43 vs 7.65 +/- 2.76; MD -3.19 (95% CI -4.36 to -2.03; p<0.001); group x time interaction p<0.001 (partial eta squared 0.255).",
       "evidence_level": 4,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
-      "text": "Adding intra-articular PRP to supervised strengthening exercise improved WOMAC, knee flexion range of motion, muscle strength and functional mobility versus exercise alone.",
-      "supporting_data": "WOMAC MD -10.13 (p<0.01); knee flexion ROM MD 10.17 degrees (p<0.05); flexion strength MD 9.76 and extensor strength MD 11.47 (p<0.05); TUG MD -1.95 s (p<0.05).",
+      "text": "Adding intra-articular PRP to supervised strengthening exercise improved WOMAC, knee flexion range of motion and knee flexor/extensor strength more than exercise alone at 8 weeks; functional mobility (TUG) was better post-intervention but its group x time interaction was not significant.",
+      "supporting_data": "At 8 weeks: WOMAC 30.40 vs 40.54, MD -10.13 (95% CI -16.56 to -3.71; p<0.01), interaction p<0.001; knee flexion ROM 118.17 vs 108.00 deg, MD 10.17 deg (95% CI 2.24 to 18.09; p<0.05), interaction p<0.001; flexion strength MD 9.76 (95% CI 1.54 to 17.97; p<0.05), interaction p=0.015; extension strength MD 11.47 (95% CI 0.23 to 22.73; p<0.05), interaction p=0.036; TUG 8.91 vs 10.87 s, MD -1.95 s (95% CI -3.48 to -0.43; p<0.05) but group x time interaction p=0.204 (baseline TUG 10.51 vs 11.50 s). Knee extension ROM: no between-group difference (p>0.05).",
       "evidence_level": 4,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
-      "text": "No serious adverse effects were reported with PRP combined with strengthening exercise.",
-      "supporting_data": "No serious adverse effects were reported.",
+      "text": "No serious adverse events were reported with PRP combined with strengthening exercise; mild-to-moderate transient adverse events occurred in both groups.",
+      "supporting_data": "No serious adverse events, hospitalizations or withdrawals due to adverse events; mild-to-moderate transient events in 7/60 (11.7%) PRP+exercise vs 4/60 (6.7%) exercise-only (knee soreness, discomfort, increased pain, temporary swelling, stiffness), all self-limiting.",
       "evidence_level": 4,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     }
-  ]
+  ],
+  "ai_review_notes": "Full text (PMC13834463) confirmed claims 1 and 3 (claim 3 enriched with adverse-event counts). Claim 2 corrected: the abstract's 'greater improvement in functional mobility' is not supported as a group x time effect (TUG interaction p=0.204); only the post-intervention between-group difference was significant. PRP: single spin 1800 rpm 10 min, modified Anitua method including buffy coat, ~8 mL, landmark-guided, weeks 0-2. Exercise-only group showed essentially no pain or WOMAC change, which the authors discuss as atypical. Evidence level 4 unchanged.",
+  "full_text_flag": "Full text shows the exercise-only control had essentially no pain change and the authors state that, with no sham and no PRP-only arm and unblinded participants, the design cannot isolate an independent PRP effect, so its support for 'PRP reduces pain vs control' is weaker than the abstract suggests.",
+  "full_text_checked": {
+    "date": "2026-12-08",
+    "source": "PMC13834463"
+  }
 }

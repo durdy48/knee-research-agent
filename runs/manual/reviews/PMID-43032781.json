@@ -1,45 +1,58 @@
 {
   "study_type": "Meta-analysis",
   "evidence_level": 5,
-  "primary_findings": "A network meta-analysis of 51 RCTs (3,045 participants) with knee OA ranked mind-body exercise as most effective for pain (SMD -1.13) and stiffness (SMD -1.15), mixed exercise highest for knee function (SMD -1.43), and strength training most effective for muscle strength (SMD 0.79).",
+  "primary_findings": "A network meta-analysis of 51 RCTs (3,045 participants; 71.7% female; interventions 4 to 48 weeks) with knee OA found that all exercise modalities reduced pain versus non-exercise controls (education, usual observation or attention control). By SUCRA ranking, mind-body exercise ranked highest for pain (SMD -1.13) and stiffness (SMD -1.15), mixed exercise highest for knee function (SMD -1.43), and strength training highest for muscle strength (SMD 0.79); most head-to-head differences between modalities were not statistically significant (for pain, only mind-body vs strength training was), and GRADE certainty was moderate to low for pain and muscle strength and low to very low for function and stiffness.",
   "main_limitations": [
-    "Network meta-analysis rankings (SUCRA) rely partly on indirect comparisons.",
-    "The comparator for the reported SMDs is not specified in the abstract.",
-    "Authors advise cautious interpretation given uncertainty and limitations of the available evidence.",
-    "Abstract-only review; heterogeneity and risk of bias not reported in the abstract."
+    "Network meta-analysis rankings (SUCRA) rely partly on indirect comparisons; AE vs BFRT, AE vs mixed exercise and BFRT vs mixed exercise were supported solely by indirect comparisons.",
+    "Comparator for the reported SMDs is non-exercise control (educational interventions, usual observation or attention control); most between-modality differences were not statistically significant (for pain, only mind-body vs strength training: SMD -0.45, 95% CI -0.85 to -0.05).",
+    "GRADE certainty was moderate to low for most pain and muscle-strength comparisons and low to very low for most knee-function and stiffness comparisons; CINeMA was not applied.",
+    "Substantial clinical heterogeneity in exercise intensity, frequency, duration (4 to 48 weeks) and programme design.",
+    "Most included studies had short follow-up periods or lacked follow-up data, limiting assessment of long-term effects.",
+    "Women accounted for 71.7% of participants, limiting generalisability to men.",
+    "Pain, stiffness and function were self-reported (WOMAC, KOOS, VAS), susceptible to response bias; cross-cultural questionnaire differences may add measurement heterogeneity.",
+    "The mixed-exercise category was small (104 participants) and heterogeneous, and contributed no muscle-strength data.",
+    "Risk of bias: 41 studies low, 8 moderate, 2 high; 6 studies had loss to follow-up exceeding 20%.",
+    "Authors advise cautious interpretation given uncertainty and limitations of the available evidence."
   ],
   "contradicts_existing": null,
   "reinforces_existing": "Land-based therapeutic exercise reduces knee pain in osteoarthritis (mind-body exercise SMD -1.13 for pain, P<0.001).",
   "open_questions": [
-    "Which exercise modality is optimal for an individual patient remains uncertain; rankings may inform individualized prescription."
+    "Which exercise modality is optimal for an individual patient remains uncertain; rankings may inform individualized prescription.",
+    "Long-term effects of the different exercise modalities are unknown because most trials had short or no follow-up.",
+    "The effect of mixed exercise on muscle strength could not be estimated."
   ],
   "areas": [
     "Exercise & Rehabilitation"
   ],
   "claims": [
     {
-      "text": "Mind-body exercise ranked as the most effective exercise modality for reducing pain in knee osteoarthritis.",
-      "supporting_data": "NMA of 51 RCTs (3,045 participants): SMD -1.13, 95% CI -1.47 to -0.79, P<0.001, SUCRA 83%.",
+      "text": "Mind-body exercise ranked highest (SUCRA) for reducing pain in knee osteoarthritis versus non-exercise controls; it was significantly superior to strength training but not to aerobic exercise, BFRT or mixed exercise.",
+      "supporting_data": "NMA of 51 RCTs (3,045 participants), change scores pre- to post-intervention (4 to 48 weeks), vs no-exercise control: mind-body SMD = -1.13, 95% CI -1.47 to -0.79, P < 0.001, SUCRA 83.0%. All modalities reduced pain vs control (ST SMD -0.68, 95% CI -1.01 to -0.35; AE -0.87, -1.26 to -0.48; BFRT -0.93, -1.66 to -0.19; MEx -1.01, -1.79 to -0.22). League table: mind-body vs ST -0.45 (-0.85, -0.05); vs AE -0.26 (-0.76, 0.24); vs BFRT -0.20 (-0.98, 0.58); vs MEx -0.12 (-0.91, 0.66). GRADE moderate to low for most pain comparisons.",
       "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
-      "text": "Mind-body exercise ranked as the most effective exercise modality for improving joint stiffness in knee osteoarthritis.",
-      "supporting_data": "SMD -1.15, 95% CI -1.59 to -0.70, P<0.001, SUCRA 78.5%.",
+      "text": "Mind-body exercise ranked highest (SUCRA) for improving joint stiffness in knee osteoarthritis versus non-exercise controls, without statistically significant superiority over other exercise modalities (low to very low certainty).",
+      "supporting_data": "Mind-body vs no-exercise control: SMD = -1.15, 95% CI -1.59 to -0.70, P < 0.001, SUCRA 78.5%; only mind-body and strength training (SMD -0.79, 95% CI -1.44 to -0.15) were significant vs control. Mind-body vs ST -0.35 (-1.03, 0.32); vs AE -0.51 (-1.29, 0.26). GRADE low to very low for most stiffness comparisons.",
       "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
-      "text": "Mixed exercise ranked highest for improving knee function in knee osteoarthritis, followed by mind-body exercise.",
-      "supporting_data": "Mixed exercise SMD -1.43, 95% CI -2.31 to -0.55, SUCRA 81.8%; mind-body exercise SMD -1.28, 95% CI -1.64 to -0.93, SUCRA 77.4%.",
+      "text": "Mixed exercise ranked highest (SUCRA) for improving knee function in knee osteoarthritis versus non-exercise controls, followed by mind-body exercise; the difference between them was not statistically significant and certainty was low to very low.",
+      "supporting_data": "Vs no-exercise control: mixed exercise SMD = -1.43, 95% CI -2.31 to -0.55, P < 0.001, SUCRA 81.8%; mind-body SMD = -1.28, 95% CI -1.64 to -0.93, P < 0.001, SUCRA 77.4% (ST -0.91, AE -0.87, both P < 0.001). Mind-body vs mixed exercise 0.14 (-0.72, 1.01). Mixed exercise arms totalled 104 participants. GRADE low to very low for most function comparisons.",
       "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
-      "text": "Strength training ranked as the most effective exercise modality for increasing muscle strength in knee osteoarthritis.",
-      "supporting_data": "SMD 0.79, 95% CI 0.47 to 1.12, P<0.001, SUCRA 79.1%.",
+      "text": "Strength training ranked highest (SUCRA) for increasing muscle strength in knee osteoarthritis versus non-exercise controls, although it was not significantly superior to mind-body exercise, aerobic exercise or BFRT.",
+      "supporting_data": "Strength training vs no-exercise control: SMD = 0.79, 95% CI 0.47 to 1.12, P < 0.001, SUCRA 79.1%; aerobic exercise SMD 0.63 (0.22 to 1.05), P < 0.01; mind-body 0.50 (-0.01, 1.02) and BFRT 0.74 (-0.03, 1.51) not significant; no mixed-exercise data. League table: mind-body vs ST -0.29 (-0.80, 0.22), ST vs AE 0.16 (-0.31, 0.63), ST vs BFRT 0.06 (-0.71, 0.82). GRADE moderate to low for most muscle-strength comparisons.",
       "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     }
-  ]
+  ],
+  "ai_review_notes": "Full text (PMC13762337) confirms all four claims and every number in them exactly. Claim texts were narrowed from 'most effective' to 'ranked highest (SUCRA)' because the league table shows most between-modality differences are not statistically significant (for pain only mind-body vs strength training is), and the comparator (non-exercise control) is now stated. Limitations replaced the abstract-only items with those the full text states (indirect-only comparisons, GRADE ratings, heterogeneity, short follow-up, 71.7% women, self-reported outcomes, small mixed-exercise category, CINeMA not applied). Evidence level unchanged (5: NMA of RCTs). No blinding or sham-comparator limitation was added: the text reports that 36 studies described outcome-assessor blinding and that comparators included attention control.",
+  "full_text_checked": {
+    "date": "2026-12-08",
+    "source": "PMC13762337"
+  }
 }

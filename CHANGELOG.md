@@ -7,6 +7,11 @@ semantic versioning once it leaves the Release Candidate phase.
 ## [Unreleased] — Release Candidate (RC1), hardening
 
 ### Added
+- **Full-text confirmation** (`kra fulltext [ids]`): open full texts from PubMed Central
+  (JATS → readable text incl. tables) cached locally (gitignored), one confirmation package
+  per abstract-only review; the engine confirms claims with exact figures, updates
+  limitations, records `full_text_checked`, and flags (never edits) a changed stance, which
+  `Aprobaciones.md` lists for a second look. Study notes show the full-text status.
 - **Watched trials** (`kra watch NCT… [--note] [--remove] [--check]`): a personal, gitignored
   list (`patient/watched_trials.json`); each ResearchRun (Phase 0) fetches them and records
   changes in status, results posted, primary completion date and enrollment, shown in the

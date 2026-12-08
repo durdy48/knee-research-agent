@@ -59,6 +59,10 @@ If the Obsidian vault is mounted, export `KRA_OBSIDIAN_DIR` to
      null. `areas`: only the topics it really bears on, `[]` if off-topic. `by_area` when it
      supports one topic and contradicts another.
 
+3b. **Confirm with the open full text**: `./kra fulltext`, then for every package in
+   `runs/manual/packages/fulltext/<PAPER_ID>/prompt.md` update that review in place exactly as
+   the prompt says (never change stance/areas; flag instead).
+
 4. **Translate canonical texts**: `./kra translations`, then fill the empty values in
    `knowledge/translations.es.json` (same rules as step 2).
 

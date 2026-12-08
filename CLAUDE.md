@@ -204,7 +204,7 @@ are the Gold Standard `areas`; `area_to_topic_id()` maps them to `TOPIC-…` ids
   `translations` (registers canonical texts lacking a Spanish Translation),
   `recalibrate [--apply]` (replay confidence with the current model), `consulta` (specialist
   visit sheet, personal), `approvals`, `approve|reject <id>… [--all]`, `watch NCT…`
-  (watched trials, personal), `stats`;
+  (watched trials, personal), `fulltext [ids]` (confirm reviews with open full text), `stats`;
   benchmark: `benchmark --model stub|fake|manual|claude`, `review-package`; legacy MVP:
   `ingest`, `review`, `consolidate`, `report`, `insight`, `list`, `run paper`. `make help`
   lists the shortcuts.

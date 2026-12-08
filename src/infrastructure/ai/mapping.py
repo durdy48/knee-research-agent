@@ -18,6 +18,7 @@ from .normalize import normalize_study_type
 REVIEW_KEYS = (
     "study_type", "evidence_level", "primary_findings", "main_limitations",
     "contradicts_existing", "reinforces_existing", "open_questions", "claims", "areas", "by_area",
+    "full_text_checked", "full_text_flag",
 )
 
 

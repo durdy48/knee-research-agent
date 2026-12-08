@@ -1,7 +1,7 @@
 # PRP
 
 **Topic:** TOPIC-PRP  
-**Version:** v9  
+**Version:** v10  
 **Confidence:** 0.64 (moderate)  
 **Last updated:** 2026-12-08
 
@@ -46,3 +46,4 @@ _Not yet established._
 - 2026-12-08: Reinforcement (confidence 0.52 -> 0.6)
 - 2026-12-08: Reinforcement (confidence 0.6 -> 0.68)
 - 2026-12-08: Recalibration (confidence 0.68 -> 0.643)
+- 2026-12-08: Recalibration (confidence 0.643 -> 0.6367)
