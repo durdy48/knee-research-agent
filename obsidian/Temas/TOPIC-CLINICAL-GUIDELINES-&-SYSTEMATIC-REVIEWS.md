@@ -16,7 +16,7 @@ _Sin controversias abiertas._
 
 ### Apoyan lo consolidado
 
-- *Guías de la OARSI para el tratamiento no quirúrgico de la artrosis de rodilla, de cadera y poliarticular* (Guía clínica, 2019) · [10.1016/j.joca.2019.06.011](https://doi.org/10.1016/j.joca.2019.06.011)
+- [[Estudios/10.1016_j.joca.2019.06.011|Guías de la OARSI para el tratamiento no quirúrgico de la artrosis de rodilla, de cadera y poliarticular]] (Guía clínica, 2019)
 
 ### Lo cuestionan
 

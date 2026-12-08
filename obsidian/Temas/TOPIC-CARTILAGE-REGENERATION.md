@@ -14,19 +14,19 @@ _Aún no establecido._
 
 - Estado: **abierta** · 1 estudio(s) a favor, 1 en contra
 - A favor:
-  - *Implante de condrocitos autólogos frente a microfractura en la rodilla: metaanálisis y revisión sistemática* (Metaanálisis, 2020) · [10.1016/j.arthro.2019.08.024](https://doi.org/10.1016/j.arthro.2019.08.024)
+  - [[Estudios/10.1016_j.arthro.2019.08.024|Implante de condrocitos autólogos frente a microfractura en la rodilla: metaanálisis y revisión sistemática]] (Metaanálisis, 2020)
 - En contra:
-  - *Implante de condrocitos autólogos comparado con microfractura en la rodilla. Un ensayo aleatorizado* (Ensayo controlado aleatorizado, 2004) · [10.2106/00004623-200403000-00001](https://doi.org/10.2106/00004623-200403000-00001)
+  - [[Estudios/10.2106_00004623-200403000-00001|Implante de condrocitos autólogos comparado con microfractura en la rodilla. Un ensayo aleatorizado]] (Ensayo controlado aleatorizado, 2004)
 
 ## Estudios
 
 ### Apoyan lo consolidado
 
-- *Implante de condrocitos autólogos frente a microfractura en la rodilla: metaanálisis y revisión sistemática* (Metaanálisis, 2020) · [10.1016/j.arthro.2019.08.024](https://doi.org/10.1016/j.arthro.2019.08.024)
+- [[Estudios/10.1016_j.arthro.2019.08.024|Implante de condrocitos autólogos frente a microfractura en la rodilla: metaanálisis y revisión sistemática]] (Metaanálisis, 2020)
 
 ### Lo cuestionan
 
-- *Implante de condrocitos autólogos comparado con microfractura en la rodilla. Un ensayo aleatorizado* (Ensayo controlado aleatorizado, 2004) · [10.2106/00004623-200403000-00001](https://doi.org/10.2106/00004623-200403000-00001)
+- [[Estudios/10.2106_00004623-200403000-00001|Implante de condrocitos autólogos comparado con microfractura en la rodilla. Un ensayo aleatorizado]] (Ensayo controlado aleatorizado, 2004)
 
 ## Preguntas abiertas
 

@@ -16,8 +16,8 @@ _Sin controversias abiertas._
 
 ### Apoyan lo consolidado
 
-- *Resultados clínicos de los scaffolds meniscales artificiales en la lesión parcial de menisco: revisión sistemática y metaanálisis* (Metaanálisis, 2025) · [10.1186/s43019-025-00293-2](https://doi.org/10.1186/s43019-025-00293-2)
-- *Resultados clínicos similares tras el implante de scaffold meniscal de colágeno o de poliuretano: revisión sistemática* (Revisión sistemática, 2018) · [29340746](https://pubmed.ncbi.nlm.nih.gov/29340746/)
+- [[Estudios/10.1186_s43019-025-00293-2|Resultados clínicos de los scaffolds meniscales artificiales en la lesión parcial de menisco: revisión sistemática y metaanálisis]] (Metaanálisis, 2025)
+- [[Estudios/29340746|Resultados clínicos similares tras el implante de scaffold meniscal de colágeno o de poliuretano: revisión sistemática]] (Revisión sistemática, 2018)
 
 ### Lo cuestionan
 

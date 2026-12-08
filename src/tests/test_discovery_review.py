@@ -142,7 +142,8 @@ def main() -> int:
             "*Paper 1* (Ensayo controlado aleatorizado, 2026) · [10.9/one](https://doi.org/10.9/one)"
         assert catalog.format_es("10.0/unknown") == "`10.0/unknown`"
         view = render_topic_es(KnowledgeStore().load_topic("TOPIC-PRP"), catalog)
-        for s in ["## Estudios", "*Paper 1*", "Refuerzo", "Contradicción", "Estado: **"]:
+        for s in ["## Estudios", "[[Estudios/10.9_one|Paper 1]] (Ensayo controlado aleatorizado, 2026)",
+                  "Refuerzo", "Contradicción", "Estado: **"]:
             assert s in view, f"missing in topic view: {s}"
         report = generate_executive_report("2026-12", out_dir=root / "tmp-report").read_text(encoding="utf-8")
         for s in ["**Refuerzo** — la nueva evidencia refuerza", "  - Estudio: *Paper 1*", "### PRP (plasma rico en plaquetas)"]:
@@ -151,7 +152,7 @@ def main() -> int:
         # The Personal Insight cites the studies behind each change (no profile: neutral).
         from application.use_cases.personal_insights import generate_personal_insights
         ins = generate_personal_insights("2026-12", out_dir=root / "tmp-insight").read_text(encoding="utf-8")
-        for s_ in ["### 1. PRP (plasma rico en plaquetas)", "✅ Lo refuerza: *Paper 1*", "**Lectura prudente:**",
+        for s_ in ["### 1. PRP (plasma rico en plaquetas)", "✅ Lo refuerza: [[Estudios/10.9_one|Paper 1]]", "**Lectura prudente:**",
                    "no diagnostica, no prescribe"]:
             assert s_ in ins, f"missing in insight: {s_}"
 
@@ -159,10 +160,18 @@ def main() -> int:
         from application.use_cases.specialist_sheet import consult_texts, generate_specialist_sheet
         sheet = generate_specialist_sheet(month="2026-12", out_dir=root / "tmp-sheet").read_text(encoding="utf-8")
         for s_ in ["# Hoja para tu consulta", "## 1. PRP (plasma rico en plaquetas)", "### Lo que dicen los estudios más sólidos",
-                   "*Paper 1*", "### Preguntas y puntos para tu especialista", "### Notas de la consulta",
+                   "[[Estudios/10.9_one|Paper 1]]", "### Preguntas y puntos para tu especialista", "### Notas de la consulta",
                    "no diagnostica, no prescribe"]:
             assert s_ in sheet, f"missing in sheet: {s_}"
         assert "From the abstract." in consult_texts()  # findings are registered for translation
+
+        # One Obsidian note per study, linked to its topics and to the Deltas it caused.
+        from application.use_cases.study_notes import write_study_notes
+        notes = {p_.name: p_.read_text(encoding="utf-8") for p_ in write_study_notes()}
+        one = notes["10.9_one.md"]
+        for s_ in ['aliases: ["Paper 1"]', "# Paper 1", "[[TOPIC-PRP|PRP (plasma rico en plaquetas)]] — lo apoya",
+                   "**Refuerzo** (confianza", "**Peso de calidad en KRA:** 0,75 (nivel de evidencia 4)"]:
+            assert s_ in one, f"missing in study note: {s_}"
 
         # Canonical texts: registered as pending, then shown in Spanish once translated.
         from infrastructure.repositories.text_translations import add_pending, view_texts

@@ -14,19 +14,19 @@ _Aún no establecido._
 
 - Estado: **abierta** · 1 estudio(s) a favor, 1 en contra
 - A favor:
-  - *Hacia unos criterios de clasificación de la artrosis temprana de rodilla* (Guía clínica, 2018) · [10.1016/j.semarthrit.2017.08.006](https://doi.org/10.1016/j.semarthrit.2017.08.006)
+  - [[Estudios/10.1016_j.semarthrit.2017.08.006|Hacia unos criterios de clasificación de la artrosis temprana de rodilla]] (Guía clínica, 2018)
 - En contra:
-  - *Revisión de alcance sobre cómo se ha definido la artrosis de rodilla en fase temprana* (Otro tipo de estudio, 2024) · [10.1016/j.joca.2023.10.017](https://doi.org/10.1016/j.joca.2023.10.017)
+  - [[Estudios/10.1016_j.joca.2023.10.017|Revisión de alcance sobre cómo se ha definido la artrosis de rodilla en fase temprana]] (Otro tipo de estudio, 2024)
 
 ## Estudios
 
 ### Apoyan lo consolidado
 
-- *Hacia unos criterios de clasificación de la artrosis temprana de rodilla* (Guía clínica, 2018) · [10.1016/j.semarthrit.2017.08.006](https://doi.org/10.1016/j.semarthrit.2017.08.006)
+- [[Estudios/10.1016_j.semarthrit.2017.08.006|Hacia unos criterios de clasificación de la artrosis temprana de rodilla]] (Guía clínica, 2018)
 
 ### Lo cuestionan
 
-- *Revisión de alcance sobre cómo se ha definido la artrosis de rodilla en fase temprana* (Otro tipo de estudio, 2024) · [10.1016/j.joca.2023.10.017](https://doi.org/10.1016/j.joca.2023.10.017)
+- [[Estudios/10.1016_j.joca.2023.10.017|Revisión de alcance sobre cómo se ha definido la artrosis de rodilla en fase temprana]] (Otro tipo de estudio, 2024)
 
 ## Preguntas abiertas
 

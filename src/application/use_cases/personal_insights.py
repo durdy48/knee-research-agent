@@ -61,7 +61,7 @@ def _render_item(i: int, it, catalog, topic, names) -> List[str]:
                    f"{num(it.confidence_after)}{ver}, con {len(it.evidence)} estudio(s) nuevo(s):")
     out.append("")
     for impact, label in it.evidence:
-        ref = catalog.format_es(label) if catalog is not None else f"`{label}`"
+        ref = catalog.format_es(label, wikilink=True) if catalog is not None else f"`{label}`"
         out.append(f"- {_STANCE_ES.get(impact, impact)}: {ref}")
     if topic is not None and topic.controversies:
         c = topic.controversies[0]

@@ -14,27 +14,27 @@ _Aún no establecido._
 
 - Estado: **emergente (crece la evidencia en contra)** · 3 estudio(s) a favor, 2 en contra
 - A favor:
-  - *Plasma rico en plaquetas frente a ácido hialurónico para la artrosis de rodilla: revisión sistemática y metaanálisis de ensayos controlados aleatorizados* (Metaanálisis, 2021) · [10.1177/0363546520909397](https://doi.org/10.1177/0363546520909397)
-  - *Eficacia del plasma rico en plaquetas en el tratamiento de la artrosis de rodilla: metaanálisis de ensayos controlados aleatorizados* (Metaanálisis, 2017) · [10.1016/j.arthro.2016.09.024](https://doi.org/10.1016/j.arthro.2016.09.024)
-  - *Efectividad del plasma rico en plaquetas en el tratamiento de la artrosis de rodilla: metaanálisis de ensayos clínicos controlados aleatorizados* (Metaanálisis, 2021) · [10.1177/2325967120973284](https://doi.org/10.1177/2325967120973284)
+  - [[Estudios/10.1177_0363546520909397|Plasma rico en plaquetas frente a ácido hialurónico para la artrosis de rodilla: revisión sistemática y metaanálisis de ensayos controlados aleatorizados]] (Metaanálisis, 2021)
+  - [[Estudios/10.1016_j.arthro.2016.09.024|Eficacia del plasma rico en plaquetas en el tratamiento de la artrosis de rodilla: metaanálisis de ensayos controlados aleatorizados]] (Metaanálisis, 2017)
+  - [[Estudios/10.1177_2325967120973284|Efectividad del plasma rico en plaquetas en el tratamiento de la artrosis de rodilla: metaanálisis de ensayos clínicos controlados aleatorizados]] (Metaanálisis, 2021)
 - En contra:
-  - *Efecto de la inyección intraarticular de plasma rico en plaquetas frente a placebo sobre el dolor y el volumen de cartílago tibial medial en pacientes con artrosis de rodilla: el ensayo clínico aleatorizado RESTORE* (Ensayo controlado aleatorizado, 2021) · [10.1001/jama.2021.19415](https://doi.org/10.1001/jama.2021.19415)
-  - *Terapias regenerativas para la artrosis de rodilla: revisión sistemática y metaanálisis del plasma rico en plaquetas y las células estromales mesenquimales, con síntesis narrativa de las vesículas extracelulares.* (Metaanálisis, 2026) · [10.3389/fmed.2026.1956249](https://doi.org/10.3389/fmed.2026.1956249)
+  - [[Estudios/10.1001_jama.2021.19415|Efecto de la inyección intraarticular de plasma rico en plaquetas frente a placebo sobre el dolor y el volumen de cartílago tibial medial en pacientes con artrosis de rodilla: el ensayo clínico aleatorizado RESTORE]] (Ensayo controlado aleatorizado, 2021)
+  - [[Estudios/10.3389_fmed.2026.1956249|Terapias regenerativas para la artrosis de rodilla: revisión sistemática y metaanálisis del plasma rico en plaquetas y las células estromales mesenquimales, con síntesis narrativa de las vesículas extracelulares.]] (Metaanálisis, 2026)
 
 ## Estudios
 
 ### Apoyan lo consolidado
 
-- *Plasma rico en plaquetas frente a ácido hialurónico para la artrosis de rodilla: revisión sistemática y metaanálisis de ensayos controlados aleatorizados* (Metaanálisis, 2021) · [10.1177/0363546520909397](https://doi.org/10.1177/0363546520909397)
-- *Eficacia del plasma rico en plaquetas en el tratamiento de la artrosis de rodilla: metaanálisis de ensayos controlados aleatorizados* (Metaanálisis, 2017) · [10.1016/j.arthro.2016.09.024](https://doi.org/10.1016/j.arthro.2016.09.024)
-- *Efectividad del plasma rico en plaquetas en el tratamiento de la artrosis de rodilla: metaanálisis de ensayos clínicos controlados aleatorizados* (Metaanálisis, 2021) · [10.1177/2325967120973284](https://doi.org/10.1177/2325967120973284)
-- *Plasma rico en plaquetas intraarticular frente a hialuronato sódico como complementos del desbridamiento artroscópico en pacientes con artrosis de rodilla: ensayo controlado aleatorizado prospectivo.* (Ensayo controlado aleatorizado, 2026) · [10.3389/fmed.2026.1958505](https://doi.org/10.3389/fmed.2026.1958505)
-- *Efecto del plasma rico en plaquetas combinado con ejercicio de fortalecimiento supervisado sobre el dolor en la artrosis de rodilla: ensayo controlado aleatorizado con evaluador ciego.* (Ensayo controlado aleatorizado, 2026) · [10.1177/1759720X261507743](https://doi.org/10.1177/1759720X261507743)
+- [[Estudios/10.1177_0363546520909397|Plasma rico en plaquetas frente a ácido hialurónico para la artrosis de rodilla: revisión sistemática y metaanálisis de ensayos controlados aleatorizados]] (Metaanálisis, 2021)
+- [[Estudios/10.1016_j.arthro.2016.09.024|Eficacia del plasma rico en plaquetas en el tratamiento de la artrosis de rodilla: metaanálisis de ensayos controlados aleatorizados]] (Metaanálisis, 2017)
+- [[Estudios/10.1177_2325967120973284|Efectividad del plasma rico en plaquetas en el tratamiento de la artrosis de rodilla: metaanálisis de ensayos clínicos controlados aleatorizados]] (Metaanálisis, 2021)
+- [[Estudios/10.3389_fmed.2026.1958505|Plasma rico en plaquetas intraarticular frente a hialuronato sódico como complementos del desbridamiento artroscópico en pacientes con artrosis de rodilla: ensayo controlado aleatorizado prospectivo.]] (Ensayo controlado aleatorizado, 2026)
+- [[Estudios/10.1177_1759720X261507743|Efecto del plasma rico en plaquetas combinado con ejercicio de fortalecimiento supervisado sobre el dolor en la artrosis de rodilla: ensayo controlado aleatorizado con evaluador ciego.]] (Ensayo controlado aleatorizado, 2026)
 
 ### Lo cuestionan
 
-- *Efecto de la inyección intraarticular de plasma rico en plaquetas frente a placebo sobre el dolor y el volumen de cartílago tibial medial en pacientes con artrosis de rodilla: el ensayo clínico aleatorizado RESTORE* (Ensayo controlado aleatorizado, 2021) · [10.1001/jama.2021.19415](https://doi.org/10.1001/jama.2021.19415)
-- *Terapias regenerativas para la artrosis de rodilla: revisión sistemática y metaanálisis del plasma rico en plaquetas y las células estromales mesenquimales, con síntesis narrativa de las vesículas extracelulares.* (Metaanálisis, 2026) · [10.3389/fmed.2026.1956249](https://doi.org/10.3389/fmed.2026.1956249)
+- [[Estudios/10.1001_jama.2021.19415|Efecto de la inyección intraarticular de plasma rico en plaquetas frente a placebo sobre el dolor y el volumen de cartílago tibial medial en pacientes con artrosis de rodilla: el ensayo clínico aleatorizado RESTORE]] (Ensayo controlado aleatorizado, 2021)
+- [[Estudios/10.3389_fmed.2026.1956249|Terapias regenerativas para la artrosis de rodilla: revisión sistemática y metaanálisis del plasma rico en plaquetas y las células estromales mesenquimales, con síntesis narrativa de las vesículas extracelulares.]] (Metaanálisis, 2026)
 
 ## Preguntas abiertas
 

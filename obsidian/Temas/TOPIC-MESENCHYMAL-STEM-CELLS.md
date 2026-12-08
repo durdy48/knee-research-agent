@@ -14,21 +14,21 @@ _Aún no establecido._
 
 - Estado: **abierta** · 1 estudio(s) a favor, 1 en contra
 - A favor:
-  - *Potencial regenerativo de las células madre mesenquimales para el tratamiento de la artrosis de rodilla y los defectos condrales: revisión sistemática y metaanálisis* (Metaanálisis, 2021) · [10.1016/j.arthro.2020.05.037](https://doi.org/10.1016/j.arthro.2020.05.037)
+  - [[Estudios/10.1016_j.arthro.2020.05.037|Potencial regenerativo de las células madre mesenquimales para el tratamiento de la artrosis de rodilla y los defectos condrales: revisión sistemática y metaanálisis]] (Metaanálisis, 2021)
 - En contra:
-  - *Células madre mesenquimales para el dolor crónico de rodilla secundario a artrosis: revisión sistemática y metaanálisis de ensayos aleatorizados* (Metaanálisis, 2024) · [10.1016/j.joca.2024.05.005](https://doi.org/10.1016/j.joca.2024.05.005)
+  - [[Estudios/10.1016_j.joca.2024.05.005|Células madre mesenquimales para el dolor crónico de rodilla secundario a artrosis: revisión sistemática y metaanálisis de ensayos aleatorizados]] (Metaanálisis, 2024)
 
 ## Estudios
 
 ### Apoyan lo consolidado
 
-- *Potencial regenerativo de las células madre mesenquimales para el tratamiento de la artrosis de rodilla y los defectos condrales: revisión sistemática y metaanálisis* (Metaanálisis, 2021) · [10.1016/j.arthro.2020.05.037](https://doi.org/10.1016/j.arthro.2020.05.037)
-- *Terapias regenerativas para la artrosis de rodilla: revisión sistemática y metaanálisis del plasma rico en plaquetas y las células estromales mesenquimales, con síntesis narrativa de las vesículas extracelulares.* (Metaanálisis, 2026) · [10.3389/fmed.2026.1956249](https://doi.org/10.3389/fmed.2026.1956249)
-- *Resultados clínicos y estructurales de las terapias con plasma rico en plaquetas y con células estromales mesenquimales para la artrosis de rodilla: revisión sistemática.* (Revisión sistemática, 2026) · [10.3390/medsci14070753](https://doi.org/10.3390/medsci14070753)
+- [[Estudios/10.1016_j.arthro.2020.05.037|Potencial regenerativo de las células madre mesenquimales para el tratamiento de la artrosis de rodilla y los defectos condrales: revisión sistemática y metaanálisis]] (Metaanálisis, 2021)
+- [[Estudios/10.3389_fmed.2026.1956249|Terapias regenerativas para la artrosis de rodilla: revisión sistemática y metaanálisis del plasma rico en plaquetas y las células estromales mesenquimales, con síntesis narrativa de las vesículas extracelulares.]] (Metaanálisis, 2026)
+- [[Estudios/10.3390_medsci14070753|Resultados clínicos y estructurales de las terapias con plasma rico en plaquetas y con células estromales mesenquimales para la artrosis de rodilla: revisión sistemática.]] (Revisión sistemática, 2026)
 
 ### Lo cuestionan
 
-- *Células madre mesenquimales para el dolor crónico de rodilla secundario a artrosis: revisión sistemática y metaanálisis de ensayos aleatorizados* (Metaanálisis, 2024) · [10.1016/j.joca.2024.05.005](https://doi.org/10.1016/j.joca.2024.05.005)
+- [[Estudios/10.1016_j.joca.2024.05.005|Células madre mesenquimales para el dolor crónico de rodilla secundario a artrosis: revisión sistemática y metaanálisis de ensayos aleatorizados]] (Metaanálisis, 2024)
 
 ## Preguntas abiertas
 

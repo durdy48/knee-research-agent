@@ -109,7 +109,7 @@ def render_sheet(today: str, topics: List[ClinicalTopic], ctx, reviews: dict, ca
             L.append(f"**{title}**")
             for _, _, label, r in rows:
                 finding = catalog.es(r.primary_findings) if r is not None and r.primary_findings else ""
-                L.append(f"- {catalog.format_es(label)}" + (f"  \n  {finding}" if finding else ""))
+                L.append(f"- {catalog.format_es(label, wikilink=True)}" + (f"  \n  {finding}" if finding else ""))
             L.append("")
         if controversy is not None:
             L += [f"**La controversia:** {catalog.es(controversy.question)}", ""]

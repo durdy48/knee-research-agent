@@ -86,11 +86,19 @@ class EvidenceCatalog:
     def get(self, label: str) -> Optional[EvidenceRef]:
         return self._by_key.get(str(label).lower())
 
-    def format_es(self, label: str) -> str:
-        """Markdown for a Spanish view: title, design, year and link (falls back to the id)."""
+    def format_es(self, label: str, wikilink: bool = False) -> str:
+        """Markdown for a Spanish view: title, design, year and link (falls back to the id).
+
+        ``wikilink`` (Obsidian views only) links the title to the study's own note.
+        """
         ref = self.get(label)
         if ref is None:
             return f"`{label}`"
+        if wikilink:
+            title = (ref.title_es or ref.title).replace("|", "-").replace("[", "(").replace("]", ")")
+            note = str(label).replace("/", "_").replace(":", "_")
+            meta = ", ".join(x for x in (STUDY_TYPE_ES.get(ref.study_type, ref.study_type), str(ref.year or "")) if x)
+            return f"[[Estudios/{note}|{title}]]" + (f" ({meta})" if meta else "")
         meta = ", ".join(x for x in (STUDY_TYPE_ES.get(ref.study_type, ref.study_type), str(ref.year or "")) if x)
         link = f" · [{label}]({ref.url})" if ref.url else f" · `{label}`"
         return f"*{ref.title_es or ref.title}*" + (f" ({meta})" if meta else "") + link

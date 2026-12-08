@@ -54,13 +54,18 @@ def sync_obsidian(month: Optional[str] = None) -> Path:
                 (month_dir / dst_name).write_text(src.read_text(encoding="utf-8"), encoding="utf-8")
                 copied.append(dst_name)
 
-    # 3) The approvals note (reads any ticked box first, then rewrites it).
+    # 3) One note per study, linked from the topics (graph view).
+    from application.use_cases.study_notes import write_study_notes
+
+    write_study_notes()
+
+    # 4) The approvals note (reads any ticked box first, then rewrites it).
     from application.use_cases.approvals import pending, write_note
 
     write_note()
     n_pending = len(pending())
 
-    # 4) An index so the vault folder is navigable.
+    # 5) An index so the vault folder is navigable.
     index = [
         "# Knee Research Agent — Base de conocimiento",
         "",

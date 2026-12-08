@@ -181,7 +181,9 @@ KRA had no input, not that it needed more features.
   scheduled task "Kra monthly run" (day 1, 08:00 Madrid, on the user's Mac) follows: run →
   translate → review → prepare approvals (never approve) → refresh views → test → local commit
   → Spanish summary. `make apply` applies ticked approvals mid-month.
-- [ ] **4. One Obsidian note per study.**
+- [x] **4. One Obsidian note per study** — `Estudios/<id>.md`: Spanish title, design, link,
+  main finding, quality weight and why, the topics it counts in and every Delta it caused;
+  topics, insight and visit sheet link to it (graph view).
 - [ ] **7. Evidence timeline** — confidence over time with the studies as points.
 - [ ] **8. Watch specific trials** — alert on status change / posted results.
 - [ ] **9. Full text when open access** (Europe PMC) to confirm abstract-only claims.

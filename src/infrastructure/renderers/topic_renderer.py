@@ -70,7 +70,7 @@ def render_topic_en(topic: ClinicalTopic) -> str:
     return "\n".join(x for x in lines if x is not None)
 
 
-def render_topic_es(topic: ClinicalTopic, catalog=None) -> str:
+def render_topic_es(topic: ClinicalTopic, catalog=None, wikilinks: bool = True) -> str:
     """Spanish Obsidian view. Section structure per the Clinical Topic template (Spanish);
     data is carried over from the canonical topic. ``catalog`` (an EvidenceCatalog) turns
     each evidence id into the study's title, design, year and link. Free-text prose from the
@@ -79,7 +79,7 @@ def render_topic_es(topic: ClinicalTopic, catalog=None) -> str:
     band = {"high": "alta", "moderate": "moderada", "low": "baja"}[_confidence_band(topic.confidence)]
 
     def ref(label: str) -> str:
-        return catalog.format_es(label) if catalog is not None else label
+        return catalog.format_es(label, wikilink=wikilinks) if catalog is not None else label
 
     def tr(text: str) -> str:
         return catalog.es(text) if catalog is not None else text

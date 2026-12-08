@@ -7,6 +7,10 @@ semantic versioning once it leaves the Release Candidate phase.
 ## [Unreleased] — Release Candidate (RC1), hardening
 
 ### Added
+- **One Obsidian note per study** (`Estudios/<id>.md`, written by `obsidian-sync`): Spanish
+  title (original kept), design, year, link, main finding, quality weight and why, topics it
+  supports or questions, and each Knowledge Delta it caused. Topic views, the insight and
+  the visit sheet link to these notes, so Obsidian's graph connects studies and topics.
 - **Monthly autopilot**: `agents/workflows/monthly-autopilot.md` — the versioned, executable
   monthly flow the scheduled task follows (discover, translate, review, prepare approvals
   without deciding, refresh all views, test, commit locally, summarise). `make apply`.
