@@ -57,13 +57,13 @@
       "pmid": "34812863",
       "year": 2021,
       "study_type": "Randomized Controlled Trial",
-      "evidence_level": 2,
+      "evidence_level": 4,
       "status": "curated",
       "rationale": "Rigorous placebo-controlled RCT (288 patients) that CONTRADICTS the favourable PRP signal. Included deliberately to preserve scientific uncertainty (Golden Rule 2). DOI to be reconfirmed against the full text.",
       "selected_by": "Antonio",
       "gold_claims": [
-        {"text": "Intra-articular PRP was not superior to placebo (saline) injection for knee pain at 12 months in knee osteoarthritis.", "evidence_level": 2},
-        {"text": "Intra-articular PRP did not slow the loss of medial tibial cartilage volume compared with placebo at 12 months.", "evidence_level": 2}
+        {"text": "Intra-articular PRP was not superior to placebo (saline) injection for knee pain at 12 months in knee osteoarthritis.", "evidence_level": 4},
+        {"text": "Intra-articular PRP did not slow the loss of medial tibial cartilage volume compared with placebo at 12 months.", "evidence_level": 4}
       ]
     },
     {
@@ -180,13 +180,13 @@
       "pmid": "14996869",
       "year": 2004,
       "study_type": "Randomized Controlled Trial",
-      "evidence_level": 2,
+      "evidence_level": 4,
       "status": "curated",
       "rationale": "Landmark RCT (Knutsen et al.) directly comparing ACI vs microfracture; included as a nuance — at 2 years microfracture was not inferior. Preserves uncertainty. DOI/PMID to be reconfirmed.",
       "selected_by": "Antonio",
       "gold_claims": [
-        {"text": "In a randomized trial of a single femoral condyle cartilage defect, microfracture showed better SF-36 physical component improvement than autologous chondrocyte implantation at 2 years.", "evidence_level": 2},
-        {"text": "Both autologous chondrocyte implantation and microfracture improved clinical outcomes from baseline at 2 years.", "evidence_level": 2}
+        {"text": "In a randomized trial of a single femoral condyle cartilage defect, microfracture showed better SF-36 physical component improvement than autologous chondrocyte implantation at 2 years.", "evidence_level": 4},
+        {"text": "Both autologous chondrocyte implantation and microfracture improved clinical outcomes from baseline at 2 years.", "evidence_level": 4}
       ]
     },
     {

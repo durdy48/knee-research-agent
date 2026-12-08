@@ -28,14 +28,14 @@
   },
   "GOLD-PRP-003": {
     "study_type": "Randomized Controlled Trial",
-    "evidence_level": 2,
+    "evidence_level": 4,
     "primary_findings": "RESTORE, a placebo-controlled RCT in 288 patients, found intra-articular PRP no better than saline for knee pain or medial tibial cartilage volume at 12 months.",
     "contradicts_existing": "Contradicts the favourable PRP-vs-control meta-analyses: a rigorous RCT found PRP no better than placebo.",
     "main_limitations": ["Single PRP formulation; results may not generalise to all preparations."],
     "open_questions": ["Do specific PRP formulations or patient subgroups still benefit?"],
     "claims": [
-      {"text": "Intra-articular PRP was not superior to placebo saline injection for knee pain at 12 months in knee osteoarthritis.", "supporting_data": "Mean change in pain -2.1 (PRP) vs -1.8 (placebo) on an 11-point scale; not significant.", "evidence_level": 2, "needs_full_text_confirmation": true},
-      {"text": "Intra-articular PRP did not slow the loss of medial tibial cartilage volume compared with placebo at 12 months.", "supporting_data": "No significant between-group difference in medial tibial cartilage volume.", "evidence_level": 2, "needs_full_text_confirmation": true}
+      {"text": "Intra-articular PRP was not superior to placebo saline injection for knee pain at 12 months in knee osteoarthritis.", "supporting_data": "Mean change in pain -2.1 (PRP) vs -1.8 (placebo) on an 11-point scale; not significant.", "evidence_level": 4, "needs_full_text_confirmation": true},
+      {"text": "Intra-articular PRP did not slow the loss of medial tibial cartilage volume compared with placebo at 12 months.", "supporting_data": "No significant between-group difference in medial tibial cartilage volume.", "evidence_level": 4, "needs_full_text_confirmation": true}
     ]
   },
   "GOLD-PRP-004": {
@@ -114,14 +114,14 @@
   },
   "GOLD-CART-002": {
     "study_type": "Randomized Controlled Trial",
-    "evidence_level": 2,
+    "evidence_level": 4,
     "primary_findings": "Randomized trial (Knutsen et al.) comparing ACI with microfracture for a single femoral condyle cartilage defect, with 2-year follow-up.",
     "contradicts_existing": "Nuance against ACI superiority: at 2 years microfracture was not inferior and scored better on SF-36 physical component.",
     "main_limitations": ["Single-defect population; 2-year horizon may miss later divergence."],
     "open_questions": ["Do longer-term outcomes favour ACI as other syntheses suggest?"],
     "claims": [
-      {"text": "In a randomized trial of a single femoral condyle cartilage defect, microfracture showed better SF-36 physical component improvement than autologous chondrocyte implantation at 2 years.", "supporting_data": "SF-36 physical component score favoured microfracture at 2 years.", "evidence_level": 2, "needs_full_text_confirmation": true},
-      {"text": "Both autologous chondrocyte implantation and microfracture improved clinical outcomes from baseline at 2 years.", "supporting_data": "Within-group improvement in both arms.", "evidence_level": 2, "needs_full_text_confirmation": true}
+      {"text": "In a randomized trial of a single femoral condyle cartilage defect, microfracture showed better SF-36 physical component improvement than autologous chondrocyte implantation at 2 years.", "supporting_data": "SF-36 physical component score favoured microfracture at 2 years.", "evidence_level": 4, "needs_full_text_confirmation": true},
+      {"text": "Both autologous chondrocyte implantation and microfracture improved clinical outcomes from baseline at 2 years.", "supporting_data": "Within-group improvement in both arms.", "evidence_level": 4, "needs_full_text_confirmation": true}
     ]
   },
   "GOLD-MEN-001": {
