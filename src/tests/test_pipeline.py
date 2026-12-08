@@ -20,6 +20,8 @@ sys.path.insert(0, str(SRC))
 def main() -> int:
     tmp = Path(tempfile.mkdtemp(prefix="kra-test-"))
     os.environ["KRA_ROOT"] = str(tmp)
+    # Never write into a real Obsidian vault configured in the shell (KRA_OBSIDIAN_DIR).
+    os.environ.pop("KRA_OBSIDIAN_DIR", None)
     # Copy the real templates so scaffolding works in the temp root.
     shutil.copytree(REPO / "templates", tmp / "templates")
 

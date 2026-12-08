@@ -1,19 +1,30 @@
 # KRA — common tasks. Run `make help` to list them.
-.PHONY: help test benchmark run report insights stats
+.PHONY: help test benchmark run discover report insights stats
+
+# Same interpreter choice as the ./kra launcher: KRA_PYTHON, then pyenv, then PATH — the
+# first one that can import pydantic (the system python3 often cannot).
+PYTHON ?= $(shell for p in "$$KRA_PYTHON" "$$(pyenv which python 2>/dev/null)" python3 python; do \
+	[ -n "$$p" ] && "$$p" -c "import pydantic" >/dev/null 2>&1 && { echo "$$p"; break; }; done)
 
 help:
 	@echo "make test       - run every test suite"
 	@echo "make benchmark  - benchmark the manual provider vs the Gold Standard"
+	@echo "make discover   - Literature Discovery: new PubMed papers + recruiting trials (needs network)"
 	@echo "make run        - run the full pipeline (ResearchRun: consolidate + report + insight)"
 	@echo "make report     - regenerate the current month's Executive Report"
 	@echo "make insights   - regenerate the current month's Personal Insight"
 	@echo "make stats      - show the knowledge-base dashboard"
 
+# KRA_OBSIDIAN_DIR is unset so no suite can ever write into a real Obsidian vault.
 test:
-	@for t in src/tests/test_*.py; do python3 "$$t" || exit 1; done
+	@if [ -z "$(PYTHON)" ]; then echo "make: no Python with pydantic found (set KRA_PYTHON)"; exit 1; fi
+	@for t in src/tests/test_*.py; do env -u KRA_OBSIDIAN_DIR "$(PYTHON)" "$$t" || exit 1; done
 
 benchmark:
 	./kra benchmark --model manual
+
+discover:
+	./kra discover
 
 run:
 	./kra run research

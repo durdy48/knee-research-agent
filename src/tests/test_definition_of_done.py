@@ -21,6 +21,8 @@ sys.path.insert(0, str(SRC))
 def main() -> int:
     tmp = Path(tempfile.mkdtemp(prefix="kra-dod-"))
     os.environ["KRA_ROOT"] = str(tmp)
+    # Never write into a real Obsidian vault configured in the shell (KRA_OBSIDIAN_DIR).
+    os.environ.pop("KRA_OBSIDIAN_DIR", None)
 
     from application.workflows.paper_ingestion import PaperIngestionWorkflow
     from core.models import PaperReview

@@ -18,6 +18,8 @@ def main() -> int:
     prev_root = os.environ.get("KRA_ROOT")
     with tempfile.TemporaryDirectory() as d:
         os.environ["KRA_ROOT"] = d
+        # Never write into a real Obsidian vault configured in the shell (KRA_OBSIDIAN_DIR).
+        os.environ.pop("KRA_OBSIDIAN_DIR", None)
         # Import AFTER setting KRA_ROOT so paths resolve to the temp dir.
         from core.models import ClinicalTopic, Controversy, KnowledgeDelta
         from core.models.enums import Impact, ResolutionLevel

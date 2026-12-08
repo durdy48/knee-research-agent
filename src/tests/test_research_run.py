@@ -45,6 +45,8 @@ def main() -> int:
     prev = os.environ.get("KRA_ROOT")
     with tempfile.TemporaryDirectory() as d:
         os.environ["KRA_ROOT"] = d
+        # Never write into a real Obsidian vault configured in the shell (KRA_OBSIDIAN_DIR).
+        os.environ.pop("KRA_OBSIDIAN_DIR", None)
         from application.research_run import ResearchRun
 
         # 1) A run records manifest + metrics + outputs and increments run ids.
