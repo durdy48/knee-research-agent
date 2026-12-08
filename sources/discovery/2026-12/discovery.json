@@ -1,7 +1,7 @@
 {
   "batch_id": "DISC-2026-12",
   "month": "2026-12",
-  "generated": "2026-12-08T17:08:26",
+  "generated": "2026-12-08T20:32:38",
   "window_start": "2026-11-08",
   "window_end": "2026-12-08",
   "sources": [
@@ -1182,7 +1182,9 @@
       "brief_summary": "The goal of this clinical trial is to learn whether a single knee injection of platelet-rich plasma (PRP) combined with hyaluronic acid (HA) works better than PRP alone or HA alone to relieve pain and improve function in physically active adults (athletes) with knee osteoarthritis. The main questions it aims to answer are: * Does PRP combined with HA improve the WOMAC total score at 12 months more than PRP alone? * How do PRP plus HA, PRP alone and HA alone compare regarding pain, function, sports activity, global improvement, satisfaction, use of rescue medication and adverse events over 24 months? Researchers will compare three groups: PRP plus HA, PRP alone and HA alone. The PRP will be leukocyte-poor, prepared fresh, standardized to at least 1,000,000 platelets per microliter and a total dose of at least 5 billion platelets, and fully characterized according to the MIBO checklist and the AAOS/NIH minimum reporting standards. Participants will: * Have a blood sample collected (all groups, so that participants do not know which treatment they receive) * Receive one ultrasound-guided injection in the target knee * Answer questionnaires (WOMAC, KOOS, IKDC, Lysholm, Tegner and pain scale) at baseline and at 3, 6, 12 and 24 months * Report any pain medication used, other treatments and side effects during follow-up",
       "topics": [
         "PRP"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07784907",
@@ -1215,7 +1217,9 @@
       "brief_summary": "This prospective, randomized, open-label, single-centre post-market clinical follow-up (PMCF) study evaluates the clinical performance and safety of a single intra-articular injection of hyaluronic acid (HA) combined with autologous platelet-rich plasma (PRP) compared with a single intra-articular injection of HA alone in adults with symptomatic knee osteoarthritis (Kellgren-Lawrence grade II or III). Knee osteoarthritis is a chronic degenerative joint disease associated with pain, functional limitations, and reduced quality of life. Hyaluronic acid is widely used as viscosupplementation therapy, while platelet-rich plasma provides autologous growth factors that may contribute to the modulation of inflammatory processes and tissue healing. The combination of HA and PRP may provide complementary effects and may offer additional clinical benefit compared with HA alone. A total of 50 participants will be randomized in a 1:1 ratio to receive either a single intra-articular injection of 3.8 mL HA combined with 1 mL autologous PRP or a single intra-articular injection of 4.8 mL HA. Participants will be followed for 18 months. The primary endpoint is the between-group difference in the change in knee pain, measured using the Numeric Rating Scale (NRS), from baseline to Month 6. Secondary outcomes include changes in pain intensity, the Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC), the Knee Injury and Osteoarthritis Outcome Score (KOOS), quality-of-life measures, and safety assessments throughout the follow-up period. Both medical devices are CE-marked and are used for their intended purpose. The study is conducted as a PMCF investigation in accordance with Regulation (EU) 2017/745 (MDR).",
       "topics": [
         "PRP"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07785401",
@@ -1248,7 +1252,9 @@
       "brief_summary": "This prospective, randomized, open-label, single-centre post-market clinical follow-up (PMCF) study evaluates the clinical performance and safety of a single intra-articular injection of hyaluronic acid (HA) combined with autologous platelet-rich plasma (PRP) compared with a single intra-articular injection of HA alone in adults with symptomatic knee osteoarthritis (Kellgren-Lawrence grade II or III). Knee osteoarthritis is a chronic degenerative joint disease associated with pain, functional limitations, and reduced quality of life. Hyaluronic acid is widely used as viscosupplementation therapy, while platelet-rich plasma provides autologous growth factors that may contribute to the modulation of inflammatory processes and tissue healing. The combination of HA and PRP may provide complementary effects and may offer additional clinical benefit compared with HA alone. A total of 50 participants will be randomized in a 1:1 ratio to receive either a single intra-articular injection of 3.8 mL HA combined with 1 mL autologous PRP or a single intra-articular injection of 4.8 mL HA. Participants will be followed for 18 months. The primary endpoint is the between-group difference in change in knee pain measured using the Numeric Rating Scale (NRS) from baseline to Month 6. Secondary outcomes include changes in pain intensity, Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC), Knee injury and Osteoarthritis Outcome Score (KOOS), quality of life measures, and safety assessments throughout the follow-up period. Both medical devices are CE-marked and are used for their intended purpose. The study is conducted as a PMCF investigation in accordance with Regulation (EU) 2017/745 (MDR).",
       "topics": [
         "PRP"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07766330",
@@ -1279,7 +1285,9 @@
       "brief_summary": "The goal of this randomized clinical trial is to learn whether taking ibuprofen, a nonsteroidal anti-inflammatory drug, after a platelet-rich plasma (PRP) injection changes pain relief and knee function in adults with knee osteoarthritis. The main questions it aims to answer are: Does ibuprofen change the improvement in knee pain six months after a PRP injection compared with acetaminophen? Does ibuprofen change knee function or the need for additional pain medicine during follow-up? Researchers will compare PRP followed by ibuprofen with PRP followed by acetaminophen. Participants will receive one ultrasound-guided PRP injection and take the assigned medication every eight hours for five days. They will complete assessments of pain, knee function, additional pain medicine use, and safety. Participants and the physician performing the injection will not know which medication was assigned.",
       "topics": [
         "PRP"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07744789",
@@ -1307,7 +1315,9 @@
       "brief_summary": "This prospective clinical study aims to establish normative values of knee ligament stiffness across different ethnic populations using shear wave elastography (SWE) and to investigate biomechanical alterations associated with knee osteoarthritis (OA). Healthy adults and patients with symptomatic knee OA will undergo standardized SWE examinations of the anterior cruciate ligament (ACL), posterior cruciate ligament (PCL), medial collateral ligament (MCL), and lateral collateral ligament (LCL), together with clinical assessments. For patients who subsequently receive clinically indicated ultrasound-guided injection therapy, follow-up SWE and clinical evaluations will be performed to investigate changes in ligament stiffness after treatment.",
       "topics": [
         "PRP"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07617233",
@@ -1333,7 +1343,9 @@
       "brief_summary": "Intra-articular platelet-rich plasma (PRP) injection is a widely used treatment for knee osteoarthritis, but patients respond to it very differently and there is currently no simple, inexpensive way to predict who will benefit. The neutrophil-to-lymphocyte ratio (NLR) and related indices derived from a routine complete blood count reflect a person's baseline inflammatory state. This prospective single-arm observational cohort study investigates whether the baseline NLR, together with the platelet-to-lymphocyte ratio (PLR), the systemic immune-inflammation index (SII), and the monocyte-to-lymphocyte ratio (MLR), predicts the clinical response to intra-articular PRP in patients with Kellgren-Lawrence grade 2 to 3 knee osteoarthritis. The investigators will enroll 120 patients aged 40 to 60 years, each of whom receives a standardized course of three leukocyte-poor PRP injections one week apart. Patients are followed for 6 months, and the primary clinical outcome is the change in the WOMAC osteoarthritis index at 6 months. Outcome assessors are blinded to patients' blood-count values. If a baseline blood ratio predicts response, it could become a low-cost tool to guide patient selection for PRP.",
       "topics": [
         "PRP"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07580222",
@@ -1359,7 +1371,9 @@
       "topics": [
         "PRP",
         "Early Knee Osteoarthritis"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07339137",
@@ -1392,7 +1406,9 @@
       "brief_summary": "The primary objective of this study is to evaluate and compare the effectiveness of ultrasound-guided combined intra-articular and peri-articular platelet-rich plasma (PRP) injections with intra-articular PRP injections alone in patients with chronic knee osteoarthritis (OA). The study specifically examines the effects of these treatment approaches on pain, physical function, activities of daily living, and structural parameters, including medial collateral ligament (MCL) thickness and distal femoral cartilage thickness. Osteoarthritis is a degenerative joint disease characterized by progressive cartilage erosion, osteophyte formation, and subchondral sclerosis, leading to pain, stiffness, and functional disability. It is the most common form of arthritis and a leading cause of disability worldwide, affecting approximately 300 million individuals. Although the knee is the most frequently involved joint, OA is now recognized as a whole-joint disease, involving not only cartilage degeneration but also pathological changes in subchondral bone, synovium, and surrounding extra-articular structures. Platelet-rich plasma is an autologous concentration of platelets suspended in a small volume of plasma and contains a variety of bioactive growth factors, such as transforming growth factor-beta (TGF-β), platelet-derived growth factor (PDGF), and vascular endothelial growth factor (VEGF). These factors play a crucial role in promoting cell proliferation, angiogenesis, and tissue repair. In knee OA, PRP has been shown to reduce matrix metalloproteinase (MMP) activity, particularly MMP-13, enhance endogenous hyaluronic acid production, and support chondrogenesis. Although intra-articular PRP injections are widely accepted as a safe and effective treatment and have demonstrated superiority over placebo and hyaluronic acid in long-term follow-up studies, most existing research has focused exclusively on intra-articular applications. Knee OA is a multifactorial condition frequently associated with extra-articular pathologies, including ligament laxity, peri-articular edema, and soft tissue inflammation. Limiting treatment to the intra-articular space alone may therefore overlook these important contributors to pain and functional impairment. Emerging evidence suggests that a combined treatment approach targeting both intra-articular and peri-articular structures may provide superior outcomes in terms of pain reduction and functional improvement. This prospective randomized controlled trial will include 42 patients aged 40-65 years with chronic knee OA classified as Kellgren-Lawrence grade 2 or 3. Participants will be randomly assigned to one of three groups: a control group receiving conservative treatment only (exercise therapy and lifestyle modifications), a group receiving conservative treatment plus ultrasound-guided intra-articular PRP injections, and a third group receiving conservative treatment plus combined ultrasound-guided intra-articular and peri-articular PRP injections targeting the MCL and pes anserinus regions. Clinical outcomes will be assessed using validated instruments, including the Visual Analog Scale (VAS), the Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC), and the Short Form-36 (SF-36) Quality of Life Scale. In addition, ultrasonographic measurements of MCL thickness and distal femoral cartilage thickness will be performed to evaluate structural changes. By investigating the additional value of peri-articular PRP injections, this study aims to contribute to the development of more comprehensive and effective injection protocols for the management of chronic knee osteoarthritis.",
       "topics": [
         "PRP"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07329361",
@@ -1422,7 +1438,9 @@
       "brief_summary": "Evaluation of intra-articular injections in knee osteoarthritis using frozen-stored PRP. Compared with intra-articular injections of PRP applied at the time of collection.",
       "topics": [
         "PRP"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07243392",
@@ -1453,7 +1471,9 @@
       "brief_summary": "The novelty of thisstudy lies in its comparative assessment of three latest intra-articular injection therapies including steroid injections, dextrose prolotherapy, and PRP, for knee OA associated impairments, with a focus on long-term efficacy and safety profile. While prior studies may have assessed one or two of these treatments individually therefore this protocol is systematically designed.",
       "topics": [
         "PRP"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07935083",
@@ -1480,7 +1500,9 @@
       "brief_summary": "This is a self-controlled study comparing both knees. A total of 20 participants are planned to be enrolled. Among the first 10 participants, the same patient received 50 million mesenchymal stem cells and 2 ml of hyaluronic acid solution mixture in one knee as the experimental group, while the other knee was treated with 2 ml of hyaluronic acid injection solution as the control group. The first 10 patients did not experience any serious adverse events. After re-enrollment of the next 10 patients, the same patient was given 100 million mesenchymal stem cells and 2 ml of hyaluronic acid sodium mixture to one knee, while the other knee was given 2 ml of hyaluronic acid sodium injection as the experimental group. Compare the therapeutic effects between the two knees and among different doses.",
       "topics": [
         "Mesenchymal Stem Cells"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07901790",
@@ -1512,7 +1534,9 @@
       "brief_summary": "This multicenter, prospective, randomized, active-controlled, single-blind (assessor-blinded) clinical trial aims to evaluate the efficacy and safety of intra-articular injection of autologous adipose-derived mesenchymal stem cells (ADMSCs) compared with active comparator hyaluronic acid (HA) in patients with Kellgren-Lawrence grade II to III knee osteoarthritis. A total of 165 participants across 3 centers (Severance Hospital, Seoul National University Hospital, Inha University Hospital) will be randomly allocated to either the ADMSC group (1.0 x 10\\^8 cells, single injection) or the HA group (Synovian, 3 mL) in a 2:1 ratio and followed for 6 months post-injection.",
       "topics": [
         "Mesenchymal Stem Cells"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07898501",
@@ -1539,7 +1563,9 @@
       "brief_summary": "This prospective, single-center observational study will enroll 20 adults aged 40 to 75 years with Kellgren-Lawrence grade II or III knee osteoarthritis who have already been scheduled for an intra-articular injection of autologous adipose-derived stromal vascular fraction (SVF) as clinical care. The study does not assign treatment, use a control group, or randomize participants. After preparation of the therapeutic SVF, residual adipose tissue will be processed independently with a new disposable kit to obtain research-only SVF. No additional adipose tissue will be harvested for research, and research-only SVF will not be injected. Cellular composition and secretome characteristics of research-only SVF will be measured. Synovial fluid biomarkers will be assessed before injection and at 6 months using the same 12-analyte panel. Patient-reported outcomes and knee radiographs will also be compared between baseline and 6 months. CGBio provides research funding and research-only processing kits without involvement in study conduct, analysis, or publication decisions.",
       "topics": [
         "Mesenchymal Stem Cells"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07881445",
@@ -1570,7 +1596,9 @@
       "brief_summary": "This prospective, randomized study at Severance Hospital compares two subchondral drilling techniques during CARTISTEM implantation for symptomatic medial-compartment knee articular cartilage defects. Sixty participants will be allocated 1:1 to drilling with a 2-mm drill alone or sequential drilling with 4-mm and 2-mm drills. CARTISTEM preparation and implantation will be the same in both groups. High tibial osteotomy may be performed when needed to correct alignment. The primary endpoint is the International Knee Documentation Committee (IKDC) Subjective Knee Evaluation score at 12 months after surgery. The study will assess non-inferiority of the 2-mm technique using a prespecified margin of 10.3 points. Secondary assessments include pain and knee function, MRI cartilage repair and subchondral bone findings, radiographic osteoarthritis and alignment, and second-look arthroscopy in participants undergoing plate removal after high tibial osteotomy.",
       "topics": [
         "Mesenchymal Stem Cells"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07754175",
@@ -1595,7 +1623,9 @@
       "brief_summary": "A Multicenter, Open-Label, Single-Arm Extension Study to Evaluate the Safety and Efficacy of FURESTEM-OA-Kit Inj. in Knee Osteoarthritis Patients Who Received Placebo in the K0701 Phase 2a Trial",
       "topics": [
         "Mesenchymal Stem Cells"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07547735",
@@ -1626,7 +1656,9 @@
       "brief_summary": "In recent years, the incidence rate and disability rate of osteoarthritis have continued to grow, and it has become a common chronic disease of elderly patients, second only to the \"three highs\", and poses a continuous threat to China's medical and health system and public health system. Knee osteoarthritis is the main type of osteoarthritis, ranking 11th in global disability diseases and 38th in disability adjusted life year loss, causing significant economic burden to patients, families, and society. At present, most of the treatment methods for KOA have limited efficacy, only relieving pain symptoms and cannot prevent cartilage damage and other tissue damage in the joints. Due to the limitations of adverse events, there is still no optimal treatment plan for KOA. Most studies believe that autologous mesenchymal stem cell transplantation is a new treatment method with good efficacy and good repair effect for mild to moderate cartilage defects. Given that there is currently no optimal treatment plan for KOA, human umbilical cord mesenchymal stem cell injection has potential development value and is of great significance for the treatment of KOA patients.",
       "topics": [
         "Mesenchymal Stem Cells"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07542808",
@@ -1657,7 +1689,9 @@
       "brief_summary": "StromaForte injection for knee OA",
       "topics": [
         "Mesenchymal Stem Cells"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07487766",
@@ -1687,7 +1721,9 @@
       "brief_summary": "This study aims to study the safety and efficacy of XytriX, an umbilical cord-derived stem cell product, in the treatment of Grade I-IV knee osteoarthritis.",
       "topics": [
         "Mesenchymal Stem Cells"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07339111",
@@ -1717,7 +1753,9 @@
       "brief_summary": "This study will test whether CARTISTEM is safe and works better than debridement (a surgery that cleans out damaged tissue) for people with knee cartilage damage and osteoarthritis. CARTISTEM is a new treatment made of stem cells from donated umbilical cord blood mixed with a gel (hyaluronic acid) that is placed in the damaged area of the knee The main goal is to find out if CARTISTEM® reduces knee pain and improves knee function more than debridement two years after treatment. The study will also use MRI scans to explore whether CARTISTEM® may slow the worsening of osteoarthritis over time.",
       "topics": [
         "Mesenchymal Stem Cells"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07337863",
@@ -1748,7 +1786,9 @@
       "brief_summary": "This study is a randomized, double-blind, multicenter Phase II/III clinical trial designed to evaluate the effectiveness and safety of umbilical cord-derived mesenchymal stem cell (UC-MSC) secretome compared with sodium hyaluronate in patients with knee osteoarthritis. Knee osteoarthritis is a common degenerative joint disease that causes chronic pain and functional limitation. Participants will be randomly assigned to receive intra-articular injections of either UC-MSC-derived secretome or sodium hyaluronate. The study aims to assess improvements in knee pain, physical function, and overall clinical outcomes, as well as to evaluate the safety of the interventions over the study period.",
       "topics": [
         "Mesenchymal Stem Cells"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07909928",
@@ -1778,7 +1818,9 @@
       "brief_summary": "This prospective, single-center pilot study will evaluate biologic augmentation during osteochondral allograft transplantation of the knee using a combination of bone marrow aspirate concentrate (BMAC) and Arthrex AlloSync Pure. Approximately 10 adults undergoing osteochondral allograft transplantation for focal osteochondral defects of the medial or lateral femoral condyle will be enrolled. During surgery, BMAC will be collected from the tibial tubercle and mixed with Arthrex AlloSync Pure. The mixture will be applied to the recipient socket and graft plug before allograft implantation. The primary objective is to assess osteochondral allograft incorporation using magnetic resonance imaging (MRI) at 6 months after surgery. Secondary outcomes include MRI-based graft incorporation at 12 weeks and, when clinically indicated, 12 months; knee function and pain measured using the Knee Injury and Osteoarthritis Outcome Score (KOOS) and Visual Analog Scale (VAS); radiographic graft healing; and postoperative complications and adverse events during one year of follow-up.",
       "topics": [
         "Cartilage Regeneration"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07823504",
@@ -1810,7 +1852,9 @@
       "topics": [
         "Cartilage Regeneration",
         "Meniscus Repair / Scaffold"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07439107",
@@ -1840,7 +1884,9 @@
       "brief_summary": "This is a single-centre, non-randomized, observational, bidirectional (retrospective and prospective) cohort study conducted at the Department of Sports Medicine of Peking University Third Hospital, Beijing. It enrols patients aged 6 to 18 years with magnetic resonance imaging (MRI)-confirmed osteochondritis dissecans (OCD) of the knee, elbow or ankle. The planned first analysis cohort comprises 177 participants: a retrospective cohort of 77 patients treated between January 2016 and 26 October 2025, and a prospective cohort of at least 100 participants enrolled consecutively from 27 October 2025 under an open-ended (rolling) recruitment policy with no fixed recruitment closing date, contingent on continued ethics approval, cohort infrastructure and funding; the registered completion date is maintained as an estimated date and updated as rolling enrolment proceeds. Based on the treatment actually received, participants are classified into a conservative treatment group or a surgical treatment group; the surgical group is further categorized into six standard techniques. All comparisons are stratified by the affected joint. The primary outcomes at 24 months are: (1) the Magnetic Resonance Observation of Cartilage Repair Tissue (MOCART) score based on MRI in surgically treated participants; and (2) MRI-assessed stage regression in conservatively treated participants, using the Hefti staging for the knee, a five-stage T2-weighted MRI staging for the elbow (capitellum), and the Berndt-Harty classification (grades I, IIA, IIB, III and IV) for the ankle. Secondary outcomes are validated joint-specific functional measures (knee: IKDC Subjective Knee Form, Lysholm Knee Score and Tegner Activity Scale; elbow: Mayo Elbow Performance Score and QuickDASH; ankle: Foot and Ankle Outcome Score and AOFAS Ankle-Hindfoot Scale), pain on the visual analogue scale, reoperation and adverse events. All MRIs are independently read by radiologists/orthopaedic clinicians blinded to treatment assignment. Participants are followed for 24 months. The first locked prospective cohort (2030-12-31) forms the confirmatory analysis; participants enrolled after the first data-lock are analysed in prespecified periodic updates.",
       "topics": [
         "Cartilage Regeneration"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07332182",
@@ -1874,7 +1920,9 @@
       "topics": [
         "Cartilage Regeneration",
         "Early Knee Osteoarthritis"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07240649",
@@ -1942,7 +1990,9 @@
       "brief_summary": "This study will evaluate the effectiveness of hyperbaric oxygen therapy (HBOT) on treating emerging indications (i.e., conditions that have shown to potentially benefit from HBOT) using the Multicenter Registry for Hyperbaric Oxygen Treatment. The study team aims to collect ongoing data on how well HBOT treats these emerging indications, and to add these data to the growing HBO Registry. The research team hypothesizes that HBOT will result in improvements of the condition of the various emerging indications.",
       "topics": [
         "Cartilage Regeneration"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07149896",
@@ -1973,7 +2023,9 @@
       "brief_summary": "The goal of this clinical trial is to test whether adding a collagen protein scaffold can improve cartilage repair in elbow joint injuries, compared to standard surgery alone. The study will enroll 90 patients (aged 18-55) with elbow cartilage damage who haven't responded to conservative treatments. The main questions it aims to answer are: * Does the collagen scaffold help regenerate better-quality cartilage (measured by MRI scans at 3 and 6 months)? * Do patients experience better pain relief and elbow function after this combined treatment? Researchers will compare two groups: * Experimental group : Receives microfracture surgery + collagen scaffold implant * Active Comparator group : Receives microfracture surgery alone Participants will: * Undergo arthroscopic surgery (either procedure) * Complete follow-up visits at 1 week, 1 month, 3 months, and 6 months * Have MRI scans and functional assessments * Report pain levels and daily activity limitations through questionnaires",
       "topics": [
         "Cartilage Regeneration"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07094100",
@@ -2003,7 +2055,9 @@
       "brief_summary": "The joint cartilage constructed by combining bone marrow mesenchymal stem cells with three-dimensional materials has achieved the goal of repairing joint cartilage.",
       "topics": [
         "Cartilage Regeneration"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT06921889",
@@ -2030,7 +2084,9 @@
       "brief_summary": "Injury to the knee can damage the lining of the knee's bones, called cartilage. Cartilage injuries cause pain and limit movement, making activities like walking, playing sports, and working difficult. Cartilage cannot repair itself well, so surgery is often needed to repair it. People who have cartilage repair surgery want to return to normal activities after their operation. Doctors and scientists know the operation can reduce pain, but do not fully understand how it affects movement. This research will help us see if knee function gets better after cartilage repair surgery. The results will help doctors and patients understand what to expect from the surgery. It could also uncover common problems after surgery that could be fixed with physiotherapy. This research is important because untreated cartilage injuries can develop into arthritis later in life. Arthritis is a painful lifelong condition that could be prevented by effectively treating the cartilage injury. In this study, adult patients who are waiting to have a type of cartilage repair surgery called 'autologous chondrocyte implantation' (ACI) at one of 7 hospitals will be invited to take part in the study by their surgeon. Patients who decide to take part will be invited to two appointments at their own hospital, where assessments of their knee function will be performed. The tests will assess the knee's movement, and the patient's balance and walking abilities. The first research appointment will take place before the operation, and the second and final appointment will take place 6-months after surgery. The results of this study will help us understand how knee function changes after cartilage repair surgery. The study will take place across 7 ACI centres in England, and is funded by Orthopaedic Research UK and the British Association for Surgery of the Knee.",
       "topics": [
         "Cartilage Regeneration"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT06915363",
@@ -2065,7 +2121,9 @@
       "brief_summary": "The goal of this randomized controlled clinical trial is to demonstrate the safety and effectiveness of the BioPoly® Partial Resurfacing Knee Implant for the treatment of cartilage defects of the distal femur in adult patients with knee pain and symptoms who are candidates for surgical intervention of the knee compared to outcomes for the control group. The primary effectiveness endpoint is Month 24 composite clinical success (CCS) defined by: * no secondary surgical intervention (SSI) and * an improvement from baseline in the Knee injury and Osteoarthritis Outcome Score (KOOS) total score (scaled 0 to 100) of at least 10 points. Researchers will compare the CCS for the investigational device group to a control group receiving the standard of care, either microfracture or debridement). Subjects randomized to the investigational group will receive the BioPoly Knee device and those randomized to the control group will receive the current standard of care, either microfracture or debridement.",
       "topics": [
         "Cartilage Regeneration"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT06915233",
@@ -2096,7 +2154,9 @@
       "brief_summary": "The objective of this study is to demonstrate the superiority of MACI (autologous cultured chondrocytes on porcine collagen membrane) versus Bone Marrow Stimulation in the treatment of patients aged 17 to 65 years with symptomatic articular chondral or osteochondral defects of the talus.",
       "topics": [
         "Cartilage Regeneration"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07959718",
@@ -2128,7 +2188,9 @@
       "brief_summary": "The goal of this clinical trial is to learn whether adding an iliotibial band (ITB) graft to the standard repair of degenerative horizontal cleavage tears of the medial meniscus improves meniscal healing. The main question it aims to answer is: does ITB augmentation increase the rate of meniscal healing on MRI at 12 months compared with isolated meniscal repair? Participants with a degenerative horizontal cleavage tear of the medial meniscus will be randomly assigned during arthroscopy to either isolated arthroscopic meniscal repair or the same repair augmented with a strip of their own iliotibial band placed into the cleavage gap. Participants will attend follow-up visits at 6 weeks and 3, 6 and 12 months, complete knee questionnaires, and have a knee MRI at 12 months.",
       "topics": [
         "Meniscus Repair / Scaffold"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07959705",
@@ -2161,7 +2223,9 @@
       "brief_summary": "Medial meniscus posterior root tears cause loss of hoop tension, meniscal extrusion and rapid progression of knee osteoarthritis. Transtibial pullout repair is the most commonly used treatment, but there is no consensus on whether the tibial tunnel should be drilled from the anteromedial or the anterolateral tibial cortex. The anterolateral (lateral) tunnel may better follow the natural pull direction of the root and reduce the acute suture angle at the tunnel aperture. The aim of this randomized controlled trial is to compare medial and lateral tibial tunnels in terms of change in medial meniscal extrusion on MRI 12 months after surgery, as well as tunnel position, root healing and functional outcomes.",
       "topics": [
         "Meniscus Repair / Scaffold"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07953088",
@@ -2192,7 +2256,9 @@
       "brief_summary": "Arthroscopic medial meniscal repair is a minimally invasive knee surgery that can cause moderate pain after the operation, making early movement and physical therapy difficult. An ultrasound-guided adductor canal block is a targeted nerve block given in the middle of the thigh to numb pain signals from the knee while preserving thigh muscle strength. However, pain relief from a single injection of the local anesthetic bupivacaine alone lasts for a limited time. Ondansetron, a medication commonly used to prevent nausea and vomiting, may help extend the duration of pain relief when mixed with bupivacaine. The purpose of this clinical trial is to find out whether adding ondansetron to bupivacaine in an ultrasound-guided adductor canal block makes postoperative pain relief last longer than bupivacaine alone in adults aged 18 to 40 years having planned arthroscopic medial meniscal repair under spinal anesthesia. Participants will be randomly assigned (like flipping a coin) into one of two equal groups. At the end of surgery, all participants will receive an ultrasound-guided adductor canal block in the operated thigh: * Control Group (Bupivacaine Plus Normal Saline): Receives 16 mL of 0.50% bupivacaine mixed with 4 mL of sterile salt water (normal saline). * Experimental Group (Bupivacaine Plus Ondansetron): Receives 16 mL of 0.50% bupivacaine mixed with 8 mg (4 mL) of ondansetron. Neither the participants nor the researchers assessing postoperative recovery will know which mixture each participant received. All participants will be monitored for 24 hours after surgery to measure how long it takes before they first ask for extra pain medication, as well as their pain scores at rest and during knee movement, total amount of extra pain medicine used, thigh muscle strength, time to first assisted walking, nausea and vomiting, overall satisfaction, and any side effects.",
       "topics": [
         "Meniscus Repair / Scaffold"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07815743",
@@ -2222,7 +2288,9 @@
       "brief_summary": "This prospective, randomized, comparative clinical study will evaluate the clinical and functional outcomes of meniscal repair augmented with intraoperative intralesional leukocyte-poor platelet-rich plasma (LP-PRP) compared with conventional meniscal repair without biological augmentation. A total of 62 participants aged 18 to 40 years undergoing meniscal repair will be assigned to either the LP-PRP group or the control group. Participants will be followed for 6 months after surgery. Clinical outcomes will include knee function assessed using the International Knee Documentation Committee (IKDC) questionnaire, pain intensity assessed using the Visual Analog Scale (VAS), time to return to usual activities, and adverse events or complications. Assessments will be performed preoperatively and during postoperative follow-up at 2 weeks, 1 month, 3 months, and 6 months.",
       "topics": [
         "Meniscus Repair / Scaffold"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07800923",
@@ -2248,7 +2316,9 @@
       "brief_summary": "This study will collect retrospective patient data of Actifit patients (medial and lateral, isolated cases as well as cases with concomitant procedures), including pre-op and any post-op imaging, for 120 retrospective Actifit patients, to account for drop-outs and patients refusing a follow-up visit/follow-up imaging. Each patient without evidence of previous removal of the scaffold, revision to arthroplasty or joint-modifying surgery at the index knee will be contacted by the site, first by phone, to check whether the Actifit device is still in place or not. If no longer in place, patient's situation will be clearly documented, this will preferentially be done via phone or, if necessary, via a prospective visit. If the Actifit is still in place, a prospective follow-up visit will be organised so that patient's current situation can be documented. The prospective follow-up visit may be via an in-person clinic visit (preferred since the visit, provided the patients agrees, includes imaging), telephone or video conference. Any newly occurring events during this prospective visit will also be documented. Of the 120 retrospective patients, we anticipate a group of about 60-100 study participants with the Actifit still in place and being invited to a prospective follow-up visit. Consent will be requested to collect specific questionnaires (IKDC, KOOS, VAS-pain and, in case available at baseline, Lysholm) and, in case the study participant also agrees to this, an X-Ray/MRI will be collected, provided any previous imaging is \\> 365 days old.",
       "topics": [
         "Meniscus Repair / Scaffold"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07709819",
@@ -2277,7 +2347,9 @@
       "brief_summary": "The goal of this clinical trial is to look at how well different surgeries heal over time in patients that have previously undergone arthroscopic knee interventions. These procedures may include cartilage repair or grafting, meniscus repair or trimming, ligament reconstruction, cartilage smoothing, and treatments such as amniotic tissue or platelet rich plasma (PRP). Using a very small camera called a nanoarthroscope, doctors will take a \"second look\" inside the knee after surgery to see how it has healed. These findings will be compared to patient-reported outcomes, such as pain and function scores, as well as images taken during the original surgery. The goal is to determine whether this second look provides useful information that can help guide recovery and future care.",
       "topics": [
         "Meniscus Repair / Scaffold"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07654894",
@@ -2300,7 +2372,9 @@
       "brief_summary": "Meniscal tears are among the most common knee injuries and frequently require arthroscopic surgical treatment when conservative management fails or mechanical symptoms persist. Although surgical techniques have improved clinical outcomes, postoperative recovery is influenced not only by structural pathology but also by psychological factors. Kinesiophobia, defined as an excessive and debilitating fear of movement due to pain or the expectation of reinjury, may negatively affect rehabilitation adherence, functional recovery, and pain perception. This prospective observational study aims to investigate the effect of preoperative kinesiophobia on postoperative clinical outcomes in patients undergoing arthroscopic surgery for meniscal tears. Adult patients diagnosed with a meniscal tear by clinical examination and magnetic resonance imaging and scheduled for arthroscopic surgery will be enrolled. Preoperative demographic and clinical characteristics, pain intensity, functional status, and kinesiophobia levels will be assessed using validated outcome measures. Postoperative evaluations will be performed three months after surgery to determine changes in pain and functional outcomes. The relationship between preoperative kinesiophobia and postoperative clinical success will be analyzed. The findings of this study may help identify patients at risk for suboptimal recovery and support the development of individualized rehabilitation strategies.",
       "topics": [
         "Meniscus Repair / Scaffold"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07580625",
@@ -2333,7 +2407,9 @@
       "brief_summary": "Hundreds of thousands of youth athletes require surgery for knee injuries annually. The incidence of operative knee injuries has skyrocketed, but surgery can be delayed due to late recognition and barriers, such as insurance, language, and difficulty navigating the healthcare system. Delays may have lifelong effects, including arthritis, persistent instability, poor patient reported outcomes, and reoperation. There is little patient-centered research on barriers to orthopaedic care, and none on interventions to reduce disparities in pediatric sports medicine. This study will focus on Hispanic children, a growing population nationally and 38% of the Chicago's children, who are at increased risk of delayed knee surgery and its sequelae compared to white, non-Hispanic patients. The overall objectives are to identify barriers to timely knee surgery in Hispanic athletes and develop an intervention to implement evidence on expedient treatment. The aim of this study is to evaluate feasibility, acceptability, and appropriateness of a culturally-tailored intervention in a pilot study of Hispanic youth soccer leagues. The proposed study will drive creation of a future community trial of a culturally-tailored intervention.",
       "topics": [
         "Meniscus Repair / Scaffold"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07574307",
@@ -2365,7 +2441,9 @@
       "brief_summary": "The effect of kinesiotaping on pain and functionality in isolated meniscus injuries.",
       "topics": [
         "Meniscus Repair / Scaffold"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07976631",
@@ -2395,7 +2473,9 @@
       "brief_summary": "Knee OA (KOA) is a common and progressive degenerative condition of the knee characterized by the progressive degradation of articular cartilage, subchondral bone remodeling, synovial inflammation and periarticular muscle weakness. It is one of the most prevalent causes of chronic pain and physical disability in the world.The prevalence of OA in Pakistan rose from 2.85 million in 1990 to 8.49 million by 2021 - a nearly threefold increase over three decades. Among all joint types, knee OA contributed over 61% of new cases, making it the single largest contributor to OA disability in the country.Clinical signs consist of joint pain, stiffness, loss of range of motion, loss of sensation in the joints, loss of dynamic balance and a high amount of functional disability; all of these affect the quality of life and have a considerable socio-economic impact",
       "topics": [
         "Exercise & Rehabilitation"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07971158",
@@ -2424,7 +2504,9 @@
       "brief_summary": "This randomized controlled trial aims to compare the effects of virtual reality-assisted and conventional kinetic chain exercises on pain, physical function, muscle performance, balance, kinesiophobia, and pain catastrophizing in individuals with knee osteoarthritis. A total of 60 participants aged 40-65 years with mild to moderate knee osteoarthritis (Kellgren-Lawrence grades I-II) will be randomly assigned to two groups: a conventional exercise group and a non-immersive virtual reality-assisted exercise group. Both groups will receive the same standard physiotherapy program and combined open- and closed-kinetic-chain exercises under physiotherapist supervision. The virtual reality group will perform these exercises using an interactive screen-based system that provides real-time visual feedback, while the conventional group will perform the same exercises through traditional physiotherapist-guided instruction. The exercise content, intensity, repetitions, and progression will be matched between groups. Treatment will be provided five days per week for six weeks. Participants will be evaluated before and immediately after the six-week intervention. The primary outcome will be knee osteoarthritis-related symptoms and physical function, assessed using the Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC). Secondary outcomes will include pain intensity, functional mobility, isokinetic knee muscle strength, postural balance, kinesiophobia, and pain catastrophizing. The study aims to determine whether adding non-immersive virtual reality support to a structured kinetic chain exercise program provides additional benefits compared with the same exercises delivered through conventional physiotherapy.",
       "topics": [
         "Exercise & Rehabilitation"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07959965",
@@ -2454,7 +2536,9 @@
       "brief_summary": "This randomized controlled trial aims to investigate the effects of mechanical knee traction combined with conventional physical therapy compared with conventional physical therapy alone on pain, disability, proprioception, balance, and musculoskeletal properties in patients with knee osteoarthritis. Thirty-eight participants aged 45 to 65 years with knee osteoarthritis will be randomly assigned to either an experimental group receiving mechanical knee traction combined with conventional physical therapy or a control group receiving conventional physical therapy alone. Both groups will receive treatment three times per week for four weeks. Outcomes will be assessed at baseline, immediately after the intervention, and at a four-week follow-up to evaluate the additional effects of mechanical knee traction.",
       "topics": [
         "Exercise & Rehabilitation"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07956728",
@@ -2484,7 +2568,9 @@
       "brief_summary": "The goal of this clinical trial is to learn whether adding Mulligan mobilization with movement (MWM), a manual therapy technique, to a progressive conventional exercise program improves outcomes in adults aged 40 to 65 with early-stage (Kellgren-Lawrence grade 1-2) knee osteoarthritis. The main questions it aims to answer are: * Does Mulligan MWM plus exercise reduce knee pain more than exercise alone? * Does it also improve Q angle, knee proprioception (joint position sense), balance, functional performance, WOMAC scores and quality of life (SF-36)? Researchers will compare Mulligan MWM plus progressive conventional exercise with progressive conventional exercise alone. Participants will: * Attend 2 supervised sessions per week for 6 weeks (12 sessions in total) * Perform a home exercise program on the days without supervised sessions * Be assessed at baseline, at month 1 and at month 6",
       "topics": [
         "Exercise & Rehabilitation"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07954375",
@@ -2514,7 +2600,9 @@
       "brief_summary": "This research aims to compare the effects of tele-rehabilitation and in-person physical therapy on pain, range of motion (ROM), and functional disability in patients with knee osteoarthritis (OA). It will evaluate whether remote physiotherapy interventions can provide outcomes comparable to conventional face-to-face treatment. Pain intensity, knee joint mobility, and functional performance will be assessed using appropriate clinical outcome measures. The study will also explore the effectiveness and accessibility of both rehabilitation approaches. The findings may help identify the most suitable treatment approach for managing knee OA. Ultimately, this research aims to provide evidence for improving patient outcomes and quality of life through effective rehabilitation strategies.",
       "topics": [
         "Exercise & Rehabilitation"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07939243",
@@ -2542,7 +2630,9 @@
       "brief_summary": "The goal of this pre-post randomized controlled experimental trial is to examine the effect of fibular head mobilization and manipulation on knee pain, stiffness, and range of motion (ROM) in patients with knee osteoarthritis. The study focuses on 40 participants of both genders, ranging in age from 25 to 65 years. Main Questions * Does fibular head mobilization improve knee pain and range of motion in patients with knee osteoarthritis? * What is the impact of fibular head mobilization on knee stiffness and joint function? Study Design and Comparison Researchers will compare a treatment group receiving a one-shot manipulation of the head of fibula against a comparison/control group (with study procedures also noting randomized allocation approaches). Participant Tasks and Evaluation Participants will: * Be randomly assigned into two equal groups of 20 patients each. * Have their knee range of motion measured using an electronic goniometer. * Have their knee pain measured using a numeric scale. * Have their knee function assessed using a knee joint functional index.",
       "topics": [
         "Exercise & Rehabilitation"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07921563",
@@ -2571,7 +2661,9 @@
       "brief_summary": "Knee Osteoarthritis is one of the most common causes of chronic joint pain. Although clinical guidelines recommend weight loss and regular physical activity as first line treatments this can be difficult for patients to do. This study aims to better understand what makes it harder or easier for patients to participate in weight management or exercise programs and to design a weight and exercise program specifically tailored to older adults managing chronic health issues. Based on input from patients and providers we will design and pilot a virtual exercise and weight management program to help patients with knee osteoarthritis in their home. Participants will be asked to fill out questionnaires about their knee pain and have phone or video check-ins with the study team to monitor progress.",
       "topics": [
         "Exercise & Rehabilitation"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07920120",
@@ -2602,7 +2694,9 @@
       "brief_summary": "Knee osteoarthritis (KOA) is a common musculoskeletal condition associated with pain, impaired physical function, and movement-related fear. Psychological factors, particularly fear of movement (kinesiophobia), may influence movement behavior and limit participation in physical activity and exercise therapy. Immersive virtual reality (VR) provides an opportunity to modify the visual environment and potentially influence how individuals perceive safety and threat during movement. However, it remains unclear how VR-induced perceptions of safety and fear affect gait biomechanics, particularly in individuals with KOA. The aim of this study is to investigate the effects of immersive VR environments designed to promote safety or induce fear on gait biomechanics and psychological responses in individuals with KOA and healthy adults aged 50 years and older. Participants will perform walking tasks under five experimental conditions: walking without VR, walking in a neutral VR environment, walking in a safety-promoting VR environment on low ground, walking in a fear-inducing VR environment, and walking in a safety-promoting VR environment on high ground. During each condition, participants will walk along a straight 6-meter walkway at their preferred comfortable speed. Gait biomechanics will be assessed using an inertial motion capture system and force platforms. The primary outcome will be gait speed. Additional biomechanical parameters and subjective responses, including perceived fear, safety, and VR-related experiences, will also be assessed. The study aims to determine whether VR environments that alter perceived safety and fear influence walking patterns and whether these responses differ between individuals with KOA and healthy adults. It is hypothesized that fear-inducing VR environments will alter gait biomechanics, particularly gait speed, compared with neutral and safety-promoting conditions.",
       "topics": [
         "Exercise & Rehabilitation"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07917559",
@@ -2631,7 +2725,9 @@
       "brief_summary": "Knee osteoarthritis is a common joint condition that causes knee pain, stiffness, muscle weakness, and difficulty performing daily activities such as walking, climbing stairs, and standing up from a chair. Exercise therapy is commonly used to improve muscle strength, reduce pain, and restore physical function. However, some patients may find traditional strengthening exercises difficult because of pain and increased stress on the knee joint. Blood flow restriction (BFR) training is a rehabilitation technique that uses a specialized cuff placed around the upper thigh to partially restrict blood flow during exercise. This technique may help improve muscle strength while using lighter exercise loads. The purpose of this study is to investigate whether adding blood flow restriction training to traditional physical therapy and closed kinetic chain exercises provides additional benefits for patients with knee osteoarthritis. This randomized controlled trial will include 60 male and female participants aged 40 to 60 years with mild to moderate knee osteoarthritis. Participants will be randomly assigned to one of two groups, with 30 participants in each group. The first group will receive traditional physical therapy exercises combined with closed kinetic chain exercises, such as mini-squats, step-ups, step-downs, partial lunges, and wall slides. The second group will receive the same exercise program with the addition of blood flow restriction training. Both groups will participate in supervised treatment sessions twice weekly for eight weeks, for a total of 16 sessions. The researchers will assess knee pain, knee range of motion, quadriceps muscle strength, knee function, mobility and fall risk, quality of life, and patient satisfaction. Assessments will be conducted before treatment, immediately after the eight-week intervention, and one month after completing treatment. The study aims to determine whether adding blood flow restriction training to closed kinetic chain exercises can improve rehabilitation outcomes in individuals with knee osteoarthritis.",
       "topics": [
         "Exercise & Rehabilitation"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07912333",
@@ -2661,7 +2757,9 @@
       "brief_summary": "Total knee arthroplasty (TKA) is a cost effective solution for people with end-stage knee osteoarthritis. Given Hong Kong's large senior population and age as the primary risk factor for osteoarthritis, waiting times for total knee arthroplasty can reach 30 months. To manage this long wait list, patients would be enrolled to a structured exercise program with group and home based exercise. Currently limited options are available for home based exercise adherence monitoring for TKA patients on the wait-list. This study will assess the effect of wearable device with smartphone application to guide home based exercise among these wait-list patients. The main hypothesis is that the use of wearable device will decrease patient's pain level and improve their physical activity level.",
       "topics": [
         "Exercise & Rehabilitation"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07316257",
@@ -2688,7 +2786,9 @@
       "brief_summary": "This work aims at elucidating the role of MRI complementary T2 mapping in assessment of the articular knee cartilage for improving sensitivity of detection of early stage of osteoarthritis",
       "topics": [
         "Early Knee Osteoarthritis"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT07142369",
@@ -2721,7 +2821,9 @@
       "brief_summary": "The purpose of this study is to determine what effects the withdrawal of excess knee joint fluid or the injection of a factor from the blood has on swelling after a sudden anterior cruciate ligament (ACL) rupture of the knee.",
       "topics": [
         "Early Knee Osteoarthritis"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT06532851",
@@ -2752,7 +2854,9 @@
       "brief_summary": "This randomized controlled trial aims to evaluate the efficacy of progressive resistance exercises (PRE) versus aerobic exercises on cartilage morphology and physical function in patients with degenerative meniscus tears. 45 participants, aged 35-55, will be randomly assigned to one of three groups: PRE, aerobic exercise, or control (standard of care physical and medical therapy). The study will utilize MRI T2 mapping to assess changes in cartilage composition and patient-reported and performance-based measures to evaluate clinical outcomes. This pilot study will also determine the feasibility and issues related to recruitment and retention for a larger trial.",
       "topics": [
         "Early Knee Osteoarthritis"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT06388811",
@@ -2779,7 +2883,9 @@
       "brief_summary": "The symptoms of early osteoarthritis (OA) are quite similar to established knee OA, they differ, particularly in frequency, intensity, and severity. For this reason, in 2023, the International Symposium of intra-articular treatment (ISIAT) technical experts panel (TEP-technical experts panel) published for the first time a questionnaire designed to assess and monitor the follow-up and clinical progression of patients affected by early knee OA. Early management of knee OA is recommended by various guidelines because this approach may alter the course and clinical features of the disease, especially when considering disease-modifying agents that may delay disease progression. Therefore, the assessment of early knee OA with a questionnaire may facilitate the follow-up of OA in the early stages of the disease when treatment is likely to be more effective. This approach will allow to reduce disability and improve patients' quality of life. While creating the Early Osteoarthritis Questionnaire (EOAQ), it was aimed to have a complete, short and easy-to-understand questionnaire and to ensure that the respondents could complete the questionnaire easily and in a short time. The EOAQ consists of 11 questions. The questions were divided into two different groups. While the first two questions were related with clinical characteristics, the other nine questions aimed to investigate the results reported by the patient. For each question, there are three responses depending on the number of episodes: Never, rarely (between one and three episodes) and frequently (more than three episodes) within a 6-month period. Turkish validity and reliability study of the EOAQ has not been conducted yet. For the translation of the questionnaire, the guide recommended by Beaton et al. for the cultural adaptation of questionnaires will be used. According to this guideline the original EOAQ will be translated into Turkish by two experts independently of each other, and then a single Turkish version will be created by two experts working together. This Turkish version will then be translated back into English by an expert who can speak both languages at an advanced level. The experts will then evaluate the translation and adapt the questionnaire accordingly. After the completion of the translated form, 110 patients and 110 control group participants who applied to Istanbul University Istanbul Faculty of Medicine, Department of Physical Medicine and Rehabilitation and met the inclusion criteria will be included. The participants will be informed verbally and in writing about the purpose, duration and method of the study and will be asked to sign an \"Informed Voluntary Consent Form\" after their consent is obtained. Participants will fill in the Turkish version of the questionnaire. Along with the questionnaire, knee pain will be questioned with the Numeric Rating Scale (0=no pain, 10=the most severe pain you experience) and disability will be questioned with the WOMAC Questionnaire, whose Turkish validity and reliability study has been conducted. Test-retest method will be applied for reliability analyses; therefore, at least 30 patients among the patients included in the study will complete the questionnaire twice (the second evaluation will be 2 weeks after the first evaluation).",
       "topics": [
         "Early Knee Osteoarthritis"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT06311513",
@@ -2813,7 +2919,9 @@
       "brief_summary": "The goal of this pilot randomized clinical trial is to look into the efficacy of concentrated bone marrow aspirate (cBMA) in improving post traumatic osteoarthritis (PTOA) symptoms in patients undergoing revision anterior cruciate ligament reconstruction surgery. The main questions it aims to answer are whether clinical outcomes, such as pain, are improved in patients who get cBMA with surgery, if there is a change in circulating markers of inflammation and what part of the cellular and molecular composition of cBMA may explain its effects.",
       "topics": [
         "Early Knee Osteoarthritis"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT06195423",
@@ -2845,7 +2953,9 @@
       "brief_summary": "By 2040, 25% of Canadians will have osteoarthritis, a disabling joint condition. Most people think osteoarthritis only affects older adults, but 50% of the 700,000 Canadian youth who hurt their knee playing sports annually will develop osteoarthritis by 40 years of age. These young people with old knees face knee pain and disability for much of their adult lives, interfering with parenting, work, and recreation. Yet, most do not know about osteoarthritis or how to reduce their risk. In this clinical trial, people who have torn the Anterior Cruciate ligament in their knee and had reconstruction surgery 9-36 months previously will be randomized to receive either a 6-month virtual education and exercise therapy program called Stop OsteoARthritis (SOAR) or a minimal intervention control program. Researchers will test if those who received the SOAR program have larger gains in knee health, including pain, symptoms, function, and quality of life at 6, 12, and 24 months. Researchers will also use MRIs (baseline and 24 months) to assess how the SOAR program influences knee cartilage degeneration and its cost-effectiveness.",
       "topics": [
         "Early Knee Osteoarthritis"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT06096259",
@@ -2877,7 +2987,9 @@
       "brief_summary": "This study is being done to find out if metformin is effective at reducing pain by delaying the onset of post-traumatic osteoarthritis (PTOA) after anterior cruciate ligament (ACL) reconstruction. This research study will compare metformin to placebo. The placebo tablet looks exactly like metformin, but contains no metformin. Placebos are used in research studies to see if the results are due to the study drug or due to other reasons. Metformin is approved by the U.S. Food and Drug Administration (FDA) to treat type II diabetes. Notably, it also has anti-inflammatory effects, suggesting it could benefit people who have an ACL injury and are undergoing ACL reconstruction.",
       "topics": [
         "Early Knee Osteoarthritis"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     },
     {
       "nct_id": "NCT05848622",
@@ -2913,9 +3025,25 @@
       "brief_summary": "The purpose of this study is to determine the effects of real-time gait biofeedback delivered over a 6-week period on early markers of FastOA and conduct 6-week and 6-month follow-up assessments in anterior cruciate ligament reconstructed patients.",
       "topics": [
         "Early Knee Osteoarthritis"
-      ]
+      ],
+      "has_results": false,
+      "results_first_posted": ""
     }
   ],
   "already_known": [],
-  "errors": []
+  "errors": [
+    "PubMed [PRP]: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>",
+    "ClinicalTrials.gov [PRP]: GET https://clinicaltrials.gov/api/v2/studies failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>",
+    "PubMed [Mesenchymal Stem Cells]: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>",
+    "ClinicalTrials.gov [Mesenchymal Stem Cells]: GET https://clinicaltrials.gov/api/v2/studies failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>",
+    "PubMed [Cartilage Regeneration]: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>",
+    "ClinicalTrials.gov [Cartilage Regeneration]: GET https://clinicaltrials.gov/api/v2/studies failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>",
+    "PubMed [Meniscus Repair / Scaffold]: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>",
+    "ClinicalTrials.gov [Meniscus Repair / Scaffold]: GET https://clinicaltrials.gov/api/v2/studies failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>",
+    "PubMed [Exercise & Rehabilitation]: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>",
+    "ClinicalTrials.gov [Exercise & Rehabilitation]: GET https://clinicaltrials.gov/api/v2/studies failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>",
+    "PubMed [Early Knee Osteoarthritis]: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>",
+    "ClinicalTrials.gov [Early Knee Osteoarthritis]: GET https://clinicaltrials.gov/api/v2/studies failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>",
+    "PubMed [Clinical Guidelines & Systematic Reviews]: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>"
+  ]
 }

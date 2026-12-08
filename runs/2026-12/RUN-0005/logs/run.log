@@ -1,0 +1,31 @@
+Discovery: 35 paper(s), 57 trial(s), 0 review package(s) pending
+Discovery source error: PubMed [PRP]: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
+Discovery source error: ClinicalTrials.gov [PRP]: GET https://clinicaltrials.gov/api/v2/studies failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
+Discovery source error: PubMed [Mesenchymal Stem Cells]: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
+Discovery source error: ClinicalTrials.gov [Mesenchymal Stem Cells]: GET https://clinicaltrials.gov/api/v2/studies failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
+Discovery source error: PubMed [Cartilage Regeneration]: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
+Discovery source error: ClinicalTrials.gov [Cartilage Regeneration]: GET https://clinicaltrials.gov/api/v2/studies failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
+Discovery source error: PubMed [Meniscus Repair / Scaffold]: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
+Discovery source error: ClinicalTrials.gov [Meniscus Repair / Scaffold]: GET https://clinicaltrials.gov/api/v2/studies failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
+Discovery source error: PubMed [Exercise & Rehabilitation]: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
+Discovery source error: ClinicalTrials.gov [Exercise & Rehabilitation]: GET https://clinicaltrials.gov/api/v2/studies failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
+Discovery source error: PubMed [Early Knee Osteoarthritis]: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
+Discovery source error: ClinicalTrials.gov [Early Knee Osteoarthritis]: GET https://clinicaltrials.gov/api/v2/studies failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
+Discovery source error: PubMed [Clinical Guidelines & Systematic Reviews]: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
+[Cartilage Regeneration] consolidating...
+[Cartilage Regeneration] 0.51->0.51, 0 delta(s), v4
+[Clinical Guidelines & Systematic Reviews] consolidating...
+[Clinical Guidelines & Systematic Reviews] 0.55->0.55, 0 delta(s), v3
+[Early Knee Osteoarthritis] consolidating...
+[Early Knee Osteoarthritis] 0.52->0.52, 0 delta(s), v4
+[Exercise & Rehabilitation] consolidating...
+[Exercise & Rehabilitation] 0.7276->0.7276, 0 delta(s), v5
+[Meniscus Repair / Scaffold] consolidating...
+[Meniscus Repair / Scaffold] 0.68->0.68, 0 delta(s), v3
+[Mesenchymal Stem Cells] consolidating...
+[Mesenchymal Stem Cells] 0.56->0.56, 0 delta(s), v6
+[PRP] consolidating...
+[PRP] 0.601->0.601, 0 delta(s), v11
+Executive report: reports/2026-12.md
+Personal insight: reports/2026-12-insights.md
+Obsidian sync: /sessions/wonderful-awesome-carson73bd4d/mnt/obsidian/obsidian/Personal/knee-research-agent
