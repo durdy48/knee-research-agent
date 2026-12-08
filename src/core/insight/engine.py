@@ -106,6 +106,14 @@ class InsightItem:
     topic: str
     relevance: float
     message: str
+    topic_id: str = ""
+    why: List[str] = field(default_factory=list)          # why it matters to *you* (generic wording)
+    evidence: List[tuple] = field(default_factory=list)   # (impact, evidence label), contradictions first
+    confidence_before: Optional[float] = None
+    confidence_after: Optional[float] = None
+    version_from: Optional[int] = None
+    version_to: Optional[int] = None
+    touches_treatment: bool = False
 
 
 @dataclass
@@ -114,6 +122,7 @@ class PersonalInsightReport:
     state: str            # "green" | "yellow" | "red"
     state_message: str
     items: List[InsightItem] = field(default_factory=list)
+    recalibrations: List[InsightItem] = field(default_factory=list)  # method changes, not evidence
     suggested_actions: List[str] = field(default_factory=list)
     per_profile_confidence: Optional[float] = None  # "Confidence for You" — placeholder
     disclaimer: str = DISCLAIMER
@@ -158,8 +167,19 @@ class PersonalInsightEngine:
         items: List[InsightItem] = []
         red = False
 
+        recalibrations: List[InsightItem] = []
         for t in topics:
-            ds = deltas_by_topic.get(t.topic_id, [])
+            all_ds = deltas_by_topic.get(t.topic_id, [])
+            if not all_ds:
+                continue
+            # A Recalibration is a Confidence Model revision, not evidence: report it apart.
+            ds = [d for d in all_ds if d.get("impact") != "Recalibration"]
+            recal = [d for d in all_ds if d.get("impact") == "Recalibration"]
+            if recal:
+                recalibrations.append(InsightItem(
+                    t.name, 0.0, f"Ajuste del modelo de confianza en {t.name} (sin evidencia nueva).",
+                    topic_id=t.topic_id, confidence_before=recal[0].get("confidence_before"),
+                    confidence_after=recal[-1].get("confidence_after")))
             if not ds:
                 continue
             impacts = {d.get("impact") for d in ds}
@@ -178,7 +198,23 @@ class PersonalInsightEngine:
             else:
                 msg = (f"Nueva evidencia en {t.name} que conviene seguir; todavía no modifica "
                        "el consenso.")
-            items.append(InsightItem(t.name, relevance, msg))
+            on_treatment = _matches(ctx.variables.current_treatments, terms)
+            why: List[str] = []
+            if on_treatment:
+                why.append("afecta a un tratamiento que sigues")
+            if _matches(ctx.patient.diagnoses + ctx.patient.injury_history + ctx.patient.surgeries, terms):
+                why.append("tiene que ver con tu diagnóstico o tus lesiones")
+            if _goal_match(terms, ctx) >= 0.8:
+                why.append("está ligado a tus objetivos")
+            order = {"Contradiction": 0, "New": 1, "Reinforcement": 2}
+            evidence = sorted(((d.get("impact"), ev) for d in ds for ev in d.get("evidence", [])),
+                              key=lambda x: order.get(x[0], 9))
+            items.append(InsightItem(
+                t.name, relevance, msg, topic_id=t.topic_id, why=why, evidence=evidence,
+                confidence_before=ds[0].get("confidence_before"),
+                confidence_after=(all_ds[-1].get("confidence_after")),
+                version_from=all_ds[0].get("from_version"), version_to=all_ds[-1].get("to_version"),
+                touches_treatment=on_treatment))
 
         items.sort(key=lambda i: i.relevance, reverse=True)
 
@@ -200,5 +236,5 @@ class PersonalInsightEngine:
 
         return PersonalInsightReport(
             month=month, state=state, state_message=state_msg,
-            items=items, suggested_actions=actions,
+            items=items, recalibrations=recalibrations, suggested_actions=actions,
         )

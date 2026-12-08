@@ -125,6 +125,13 @@ def main() -> int:
         for s in ["**Refuerzo** — la nueva evidencia refuerza", "  - Estudio: *Paper 1*", "### PRP (plasma rico en plaquetas)"]:
             assert s in report, f"missing in report: {s}"
 
+        # The Personal Insight cites the studies behind each change (no profile: neutral).
+        from application.use_cases.personal_insights import generate_personal_insights
+        ins = generate_personal_insights("2026-12", out_dir=root / "tmp-insight").read_text(encoding="utf-8")
+        for s_ in ["### 1. PRP (plasma rico en plaquetas)", "✅ Lo refuerza: *Paper 1*", "**Lectura prudente:**",
+                   "no diagnostica, no prescribe"]:
+            assert s_ in ins, f"missing in insight: {s_}"
+
         # Canonical texts: registered as pending, then shown in Spanish once translated.
         from infrastructure.repositories.text_translations import add_pending, view_texts
         texts = view_texts()

@@ -164,6 +164,20 @@ KRA had no input, not that it needed more features.
   candidates were worth reviewing) and adjust; personal ranking stays local.
 - [ ] Semantic Scholar / TomeSphere only if PubMed coverage proves insufficient.
 
+## Sprint 10 — Getting the most out of the studies *(2026-12, user-prioritised order)*
+
+- [x] **2. Quality-weighted confidence** — CONFIDENCE_MODEL v0.2 / ADR-0002, `kra recalibrate`.
+- [x] **1. A Personal Insight that cites studies** — per topic: why it matters to you, which
+  studies reinforce or question it (title, design, year, link), the confidence move, a
+  prudent reading and points for the specialist; method recalibrations reported apart.
+- [ ] **3. Specialist visit sheet** — one page per treatment, printable.
+- [ ] **5. Approve changes before consolidating** — human check of the month's proposed deltas.
+- [ ] **6. Monthly autopilot** — discover → translate → review → approve → run → sync → notify.
+- [ ] **4. One Obsidian note per study.**
+- [ ] **7. Evidence timeline** — confidence over time with the studies as points.
+- [ ] **8. Watch specific trials** — alert on status change / posted results.
+- [ ] **9. Full text when open access** (Europe PMC) to confirm abstract-only claims.
+
 ## Sprint 9 — Scale & compare, only if the metrics ask for it
 
 - Expand the Gold Standard to **30–40 papers** *if the benchmark shows a gap*.

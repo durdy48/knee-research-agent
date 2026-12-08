@@ -7,6 +7,10 @@ semantic versioning once it leaves the Release Candidate phase.
 ## [Unreleased] — Release Candidate (RC1), hardening
 
 ### Added
+- **Personal Insight that cites studies**: per topic, why it matters to you (treatment,
+  diagnosis, goals — generic wording, never echoing the profile), each study that reinforces
+  or questions it, the confidence move, a prudent reading and points for the specialist;
+  Recalibrations listed apart as method changes. Study design taken from the review.
 - **Quality-weighted confidence (CONFIDENCE_MODEL v0.2, ADR-0002)**: each step scales by the
   evidence's quality weight (level/classification + pilot, below-MCID and no-placebo
   modifiers); contested topics are capped at 0.75; `kra recalibrate` replays the Ledger and

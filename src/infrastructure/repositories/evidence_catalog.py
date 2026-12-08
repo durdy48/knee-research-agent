@@ -67,11 +67,16 @@ class EvidenceCatalog:
         for batch_file in sorted(root.glob("*/discovery.json")):
             tr_file = batch_file.parent / "translations.es.json"
             tr = json.loads(tr_file.read_text(encoding="utf-8")).get("items", {}) if tr_file.is_file() else {}
+            reviews = paths.runs_dir() / "manual" / "reviews"
             for p in json.loads(batch_file.read_text(encoding="utf-8")).get("papers", []):
+                # The reviewer's study design beats the source's indexing (e.g. a network
+                # meta-analysis indexed only as "Systematic Review").
+                rf = reviews / f"{p.get('paper_id')}.json"
+                reviewed = json.loads(rf.read_text(encoding="utf-8")).get("study_type") if rf.is_file() else None
                 self._add(EvidenceRef(
                     label=p.get("doi") or p.get("pmid") or p.get("paper_id"), title=p.get("title", ""),
                     title_es=((tr.get(p.get("paper_id")) or {}).get("title_es") or "").strip(),
-                    study_type=p.get("study_type") or "", year=p.get("year"),
+                    study_type=normalize_study_type(reviewed) or p.get("study_type") or "", year=p.get("year"),
                     doi=p.get("doi"), pmid=p.get("pmid")))
 
     def es(self, text: str) -> str:
