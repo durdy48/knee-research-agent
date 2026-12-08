@@ -7,6 +7,10 @@ semantic versioning once it leaves the Release Candidate phase.
 ## [Unreleased] — Release Candidate (RC1), hardening
 
 ### Added
+- **Watched trials** (`kra watch NCT… [--note] [--remove] [--check]`): a personal, gitignored
+  list (`patient/watched_trials.json`); each ResearchRun (Phase 0) fetches them and records
+  changes in status, results posted, primary completion date and enrollment, shown in the
+  Personal Insight ("Ensayos que sigues") and the local note `Ensayos vigilados.md`.
 - **Evidence Timeline** in every Obsidian topic: a Mermaid line chart of confidence per
   version and a table of each step (date, change, linked study, confidence), built from the
   Knowledge Ledger; the index shows where each topic started.

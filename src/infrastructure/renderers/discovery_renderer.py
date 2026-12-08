@@ -220,6 +220,8 @@ def render_discovery_es(batch: DiscoveryBatch, translations: Optional[Dict[str, 
           "publiquen resultados.",
           "- Posibles preguntas para tu especialista: *¿alguno de estos ensayos encaja con mi "
           "caso?* · *¿hay algún centro cercano que participe?*",
+          "- Para seguir un ensayo y que KRA te avise si cambia de estado o publica resultados: "
+          "`./kra watch NCT…` (tu lista es privada y no sale de tu ordenador).",
           ""]
     if batch.errors:
         L += ["## Incidencias de las fuentes", ""] + [f"- {e}" for e in batch.errors] + [""]

@@ -196,6 +196,14 @@ def discovery_phase(month: str) -> Dict[str, object]:
 
     batch = discover(month)
     render_discovery_report(month)
+    watched_changes: Dict[str, List[str]] = {}
+    try:  # watched trials (personal list) — never fatal
+        from application.use_cases import trial_watch
+
+        if trial_watch.load()["trials"]:
+            watched_changes = trial_watch.check()
+    except Exception as e:
+        batch.errors.append(f"Watched trials: {e}")
     folder, ids = emit_discovery_packages(month)
     missing, total = pending_translations(month)
     return {
@@ -203,4 +211,5 @@ def discovery_phase(month: str) -> Dict[str, object]:
         "errors": batch.errors, "packages": len(ids),
         "packages_dir": str(folder.relative_to(paths.root())) if ids else None,
         "translations_pending": missing, "translations_total": total,
+        "watched_trial_changes": len(watched_changes),
     }

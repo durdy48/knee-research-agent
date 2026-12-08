@@ -82,6 +82,8 @@ If the Obsidian vault is mounted, export `KRA_OBSIDIAN_DIR` to
   **P proposed changes waiting in Obsidian → Aprobaciones** (one line each: study → topic,
   refuerza/cuestiona).
 - What changed in the topics (from changes approved earlier), or "nada ha cambiado".
+- Watched trials (`./kra watch --check` output / the insight's "Ensayos que sigues"): any
+  status change and, above all, **results posted** — say it can become evidence once reviewed.
 - One line of `./kra stats`; confirm the vault was updated; remind that the visit sheet
   (`Consulta-M`) is ready.
 - End: KRA mejora tu comprensión de la evidencia; no sustituye el criterio de un profesional

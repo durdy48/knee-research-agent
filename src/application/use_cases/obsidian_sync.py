@@ -68,6 +68,11 @@ def sync_obsidian(month: Optional[str] = None) -> Path:
 
     write_study_notes()
 
+    # Watched trials note (personal, local) if the person follows any.
+    from application.use_cases.trial_watch import write_note as write_watch_note
+
+    write_watch_note()
+
     # 4) The approvals note (reads any ticked box first, then rewrites it).
     from application.use_cases.approvals import pending, write_note
 

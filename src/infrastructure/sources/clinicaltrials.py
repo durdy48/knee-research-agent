@@ -51,7 +51,9 @@ def parse_study(study: dict, topic: str) -> Optional[ClinicalTrial]:
         first_posted=(status.get("studyFirstPostDateStruct") or {}).get("date", ""),
         last_updated=(status.get("lastUpdatePostDateStruct") or {}).get("date", ""),
         brief_summary=" ".join((ps.get("descriptionModule", {}).get("briefSummary") or "").split()),
-        topics=[topic],
+        topics=[topic] if topic else [],
+        has_results=bool(study.get("hasResults")),
+        results_first_posted=(status.get("resultsFirstPostDateStruct") or {}).get("date", ""),
     )
 
 
@@ -81,3 +83,9 @@ class ClinicalTrialsGovSearcher(TrialSearcher):
         data = json.loads(self.fetch(API, params))
         trials = [parse_study(s, topic_id) for s in data.get("studies", [])]
         return [t for t in trials if t is not None]
+
+
+def fetch_trial(nct_id: str, fetch: Optional[Fetcher] = None) -> Optional[ClinicalTrial]:
+    """One registered trial by NCT number (any status), or None if the registry has none."""
+    data = json.loads((fetch or http_get)(f"{API}/{nct_id}", {"format": "json"}))
+    return parse_study(data, "") if data else None

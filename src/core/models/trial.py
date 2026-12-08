@@ -33,6 +33,8 @@ class ClinicalTrial(BaseModel):
     last_updated: str = ""
     brief_summary: str = ""
     topics: List[str] = Field(default_factory=list)  # clinical areas that found it
+    has_results: bool = False  # results posted on the registry (it may become Evidence)
+    results_first_posted: str = ""
 
     @property
     def url(self) -> str:

@@ -186,7 +186,9 @@ KRA had no input, not that it needed more features.
   topics, insight and visit sheet link to it (graph view).
 - [x] **7. Evidence Timeline** — each Obsidian topic shows a Mermaid chart of confidence per
   version and a table of every step (date, change, study, confidence), from the Ledger.
-- [ ] **8. Watch specific trials** — alert on status change / posted results.
+- [x] **8. Watch specific trials** — `kra watch NCT…` (personal list, gitignored); checked in
+  Phase 0; status / results posted / completion date / enrollment changes shown in the
+  insight ("Ensayos que sigues") and the local note `Ensayos vigilados.md`.
 - [ ] **9. Full text when open access** (Europe PMC) to confirm abstract-only claims.
 
 ## Sprint 9 — Scale & compare, only if the metrics ask for it

@@ -203,7 +203,8 @@ are the Gold Standard `areas`; `area_to_topic_id()` maps them to `TOPIC-…` ids
   `report-month`, `insights-month`, `obsidian-sync`, `track` (personal measurements, local),
   `translations` (registers canonical texts lacking a Spanish Translation),
   `recalibrate [--apply]` (replay confidence with the current model), `consulta` (specialist
-  visit sheet, personal), `approvals`, `approve|reject <id>… [--all]`, `stats`;
+  visit sheet, personal), `approvals`, `approve|reject <id>… [--all]`, `watch NCT…`
+  (watched trials, personal), `stats`;
   benchmark: `benchmark --model stub|fake|manual|claude`, `review-package`; legacy MVP:
   `ingest`, `review`, `consolidate`, `report`, `insight`, `list`, `run paper`. `make help`
   lists the shortcuts.
@@ -280,8 +281,8 @@ gap.
   reinterpreting; keep numbers, drug and device names. Leave a slot empty rather than guess —
   the view then shows the English original.
 - **Privacy:** the repository is **public** on GitHub. The Patient Profile, `tracking.jsonl`,
-  Personal Insights (`*-insights.md`, `Insight-*.md`) and the visit sheet (`*-consulta.md`,
-  `Consulta-*.md`) are gitignored and never leave the machine — never put anything from
+  Personal Insights (`*-insights.md`, `Insight-*.md`), the visit sheet (`*-consulta.md`,
+  `Consulta-*.md`) and watched trials (`patient/watched_trials.json`) are gitignored and never leave the machine — never put anything from
   `patient/` into a source query, a commit, an example in docs or a request to an outside
   service.
 

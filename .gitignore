@@ -20,6 +20,8 @@ env/
 # Personal medical data — stays on the local machine, never pushed (see docs/SECURITY_AND_PRIVACY.md)
 patient/profile.json
 patient/tracking.jsonl
+patient/watched_trials.json
+obsidian/Ensayos vigilados.md
 # Personal Insights are derived from the profile — keep them local too (the repo is public).
 reports/*-insights.md
 obsidian/Informes/*/Insight-*.md

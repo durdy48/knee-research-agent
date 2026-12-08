@@ -200,6 +200,27 @@ def cmd_recalibrate(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_watch(args: argparse.Namespace) -> int:
+    from application.use_cases import trial_watch as tw
+
+    if args.remove:
+        print(f"No longer watching: {', '.join(tw.remove(args.ids)) or '—'}")
+    elif args.ids:
+        print(f"Now watching: {', '.join(tw.add(args.ids, args.note or '')) or '— (already watched)'}")
+    if args.check or args.ids and not args.remove:
+        changes = tw.check()
+        print(f"Checked {len(tw.load()['trials'])} watched trial(s); changed: {len(changes)}")
+        for nct, chs in changes.items():
+            print(f"  {nct}: {'; '.join(chs)}")
+    note = tw.write_note()
+    for nct, e in sorted(tw.load()["trials"].items()):
+        s = e.get("snapshot") or {}
+        print(f"  {nct}  {s.get('status', '?'):<22} results={'yes' if s.get('has_results') else 'no'}  {s.get('title', '')[:60]}")
+    if note:
+        print(f"Obsidian note: {note}")
+    return 0
+
+
 def cmd_approvals(args: argparse.Namespace) -> int:
     from application.use_cases.approvals import pending, sync_from_note, write_note
 
@@ -491,6 +512,13 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--strength", default=None, help="free-text note on strength")
     p.add_argument("--notes", default=None, help="free-text notes")
     p.set_defaults(func=cmd_track)
+
+    p = sub.add_parser("watch", help="follow specific clinical trials (personal, local): kra watch NCT...")
+    p.add_argument("ids", nargs="*", help="NCT ids to watch (or to remove with --remove)")
+    p.add_argument("--note", default=None, help="why you follow it (stays local)")
+    p.add_argument("--remove", action="store_true")
+    p.add_argument("--check", action="store_true", help="fetch the watched trials now and record changes")
+    p.set_defaults(func=cmd_watch)
 
     p = sub.add_parser("approvals", help="proposed changes awaiting your decision (+ Obsidian note)")
     p.set_defaults(func=cmd_approvals)

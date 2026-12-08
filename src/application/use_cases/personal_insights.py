@@ -114,7 +114,9 @@ def _render_es(rep: PersonalInsightReport, catalog=None, topics: Optional[dict] 
         lines += [f"- {AREA_ES.get(r.topic, r.topic)}: {num(r.confidence_before)} → {num(r.confidence_after)}"
                   for r in rep.recalibrations]
     from application.use_cases.personal_tracking import render_tracking_section
-    lines += [""] + render_tracking_section(rep.month)
+    from application.use_cases.trial_watch import render_section as render_watched
+    lines += [""] + render_watched(since=f"{rep.month}-01")
+    lines += render_tracking_section(rep.month)
     lines += ["## Acciones sugeridas", ""]
     lines += [f"- {a}" for a in rep.suggested_actions]
     lines += [

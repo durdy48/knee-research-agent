@@ -906,6 +906,7 @@ _Ordenadas por diseño del estudio (metaanálisis y revisiones primero). Las est
 - Las publicaciones son **candidatas**: el siguiente paso es revisarlas (Paper Review) para que, si pasan los Quality Gates, actualicen tus temas.
 - Los ensayos muestran **qué se está investigando ahora**; no son evidencia hasta que publiquen resultados.
 - Posibles preguntas para tu especialista: *¿alguno de estos ensayos encaja con mi caso?* · *¿hay algún centro cercano que participe?*
+- Para seguir un ensayo y que KRA te avise si cambia de estado o publica resultados: `./kra watch NCT…` (tu lista es privada y no sale de tu ordenador).
 
 ---
 
