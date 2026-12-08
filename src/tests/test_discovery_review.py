@@ -95,14 +95,37 @@ def main() -> int:
         assert msc.reinforces_existing == "MSC pain benefit" and msc.contradicts_existing is None
         assert _stance_for(base, raw, "PRP") is base
 
-        # 3) Consolidation: gold first, then the validated discovery; gates still apply.
+        # 3) Human approval first: a stance-taking discovery waits until it is approved.
+        from application.use_cases import approvals as ap
+        before = consolidate_topic_knowledge("PRP", when="2026-12-08")
+        assert {"PMID-1", "PMID-3"} <= set(before.awaiting_approval)
+        assert not any(x.get("produced_by") == "manual:discovery" for x in
+                       (json.loads(l) for l in (root / "knowledge" / "ledger.jsonl").read_text().splitlines()))
+        assert [p_.paper.paper_id for p_ in ap.pending()] == ["PMID-1", "PMID-3"]  # off-topic PMID-2 needs none
+        note = ap.write_note()  # the Obsidian note with Aprobar / Rechazar boxes
+        text = note.read_text(encoding="utf-8")
+        assert "- [ ] Aprobar `PMID-1`" in text and "- [ ] Rechazar `PMID-3`" in text
+        # The person ticks the boxes in Obsidian; KRA reads them back (rewriting keeps them).
+        note.write_text(text.replace("- [ ] Aprobar `PMID-1`", "- [x] Aprobar `PMID-1`")
+                            .replace("- [ ] Aprobar `PMID-3`", "- [x] Aprobar `PMID-3`"), encoding="utf-8")
+        ap.write_note()
+        assert ap.is_approved("PMID-1") and ap.is_approved("PMID-3") and ap.pending() == []
+        assert ap.load_decisions()["PMID-1"]["by"] == "obsidian"
+        assert ap.read_note_decisions("- [x] Aprobar `PMID-9`\n- [x] Rechazar `PMID-9`") == {"PMID-9": "rejected"}
+
+        # Consolidation: gold first, then the approved discovery; gates still apply.
         run = consolidate_topic_knowledge("PRP", when="2026-12-08")
-        assert run.changed and "PMID-3" in run.skipped_gate
+        assert run.changed and "PMID-3" in run.skipped_gate and run.awaiting_approval == []
         ledger = [json.loads(x) for x in (root / "knowledge" / "ledger.jsonl").read_text().splitlines()]
         disc = [x for x in ledger if x.get("produced_by") == "manual:discovery"]
         assert len(disc) == 1 and disc[0]["evidence"] == ["10.9/one"], disc
         assert disc[0]["impact"] == "Reinforcement"
         assert not any("PMID-2" in json.dumps(x) for x in ledger)  # off-topic never reaches a topic
+
+        ap.record(["PMID-4"], ap.REJECTED, by="test")
+        (reviews / "PMID-4.json").write_text(json.dumps(_review({"contradicts_existing": "Rejected claim"})))
+        rej = consolidate_topic_knowledge("PRP", when="2026-12-08")
+        assert "PMID-4" in rej.awaiting_approval and not rej.changed
 
         # Idempotent: nothing new on a re-run.
         again = consolidate_topic_knowledge("PRP", when="2026-12-08")
@@ -155,6 +178,19 @@ def main() -> int:
         # 4) The package context now includes the discovered claim (the topic evolved).
         ctx = dr.topic_context(["PRP"])
         assert "[10.9/one]" in ctx and "Open controversies" in ctx
+
+        # A human later rejects already-consolidated evidence: it is withdrawn, history kept.
+        from application.use_cases.recalibrate import recalibrate_topics
+        n_ledger = len((root / "knowledge" / "ledger.jsonl").read_text().splitlines())
+        ap.record(["PMID-1"], ap.REJECTED, by="test", note="on reflection, too weak")
+        res = {r.topic_id: r for r in recalibrate_topics(apply=True, when="2026-12-09")}["TOPIC-PRP"]
+        assert res.changed and res.withdrawn == ["10.9/one"]
+        t_after = KnowledgeStore().load_topic("TOPIC-PRP")
+        assert "10.9/one" not in t_after.supporting_evidence
+        lines = (root / "knowledge" / "ledger.jsonl").read_text().splitlines()
+        assert len(lines) == n_ledger + 1  # earlier Deltas untouched, one new Recalibration
+        assert "withdrawn after human review (10.9/one)" in json.loads(lines[-1])["what_changed"]
+        assert all(not r.changed for r in recalibrate_topics(apply=True))  # idempotent
 
         # 5) ResearchRun Phase 0: recorded when given; a failure never blocks the run.
         from application.research_run import ResearchRun

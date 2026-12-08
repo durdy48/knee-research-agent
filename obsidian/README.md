@@ -12,8 +12,13 @@
 - [[TOPIC-CARTILAGE-REGENERATION]] — Regeneración del cartílago (v4, confianza 0,51)
 - [[TOPIC-PRP]] — PRP (plasma rico en plaquetas) (v9, confianza 0,64)
 
+## Pendiente de tu aprobación
+
+- [[Aprobaciones]] — 6 cambio(s) propuesto(s) por revisar
+
 ## Informes del mes
 
 - [[Informe-2026-12]]
 - [[Insight-2026-12]]
 - [[Descubrimientos-2026-12]]
+- [[Consulta-2026-12]]

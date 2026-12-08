@@ -173,7 +173,10 @@ KRA had no input, not that it needed more features.
 - [x] **3. Specialist visit sheet** — `kra consulta`: per treatment, ordered by what matters to
   you: evidence state and its evolution, strongest studies for/against with their main finding
   in Spanish, recruiting trials, questions, room for notes. Personal → local only.
-- [ ] **5. Approve changes before consolidating** — human check of the month's proposed deltas.
+- [x] **5. Approve changes before consolidating** — `Aprobaciones.md` in Obsidian (tick
+  Aprobar/Rechazar) or `kra approve|reject`; only approved Proposed Changes are consolidated;
+  rejecting consolidated evidence withdraws it via Recalibration. The 6 changes consolidated
+  on 2026-12-08 await the user's retroactive decision.
 - [ ] **6. Monthly autopilot** — discover → translate → review → approve → run → sync → notify.
 - [ ] **4. One Obsidian note per study.**
 - [ ] **7. Evidence timeline** — confidence over time with the studies as points.

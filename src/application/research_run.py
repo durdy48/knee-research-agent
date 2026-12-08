@@ -93,6 +93,14 @@ class ResearchRun:
                 manifest["discovery"] = {"error": repr(e)}
                 self._append(log, f"Discovery skipped: {e!r}")
             self._write(run_dir / "manifest.json", manifest)
+        try:  # read the approvals ticked in Obsidian before consolidating (never fatal)
+            from application.use_cases.approvals import sync_from_note
+
+            ticked = sync_from_note()
+            if ticked:
+                self._append(log, f"Approvals read from Obsidian: {len(ticked)}")
+        except Exception as e:
+            self._append(log, f"Approvals sync skipped: {e!r}")
         try:
             for stage in manifest["stages"]:
                 area = stage["area"]
@@ -106,6 +114,7 @@ class ResearchRun:
                     version=result.version,
                     reviewed=result.reviewed,
                     changed=result.changed,
+                    awaiting_approval=len(getattr(result, "awaiting_approval", []) or []),
                 )
                 self._write(run_dir / "outputs" / f"{_slug(area)}.json", {
                     "area": area, "topic_id": result.topic_id,
@@ -117,6 +126,16 @@ class ResearchRun:
                 self._append(log, f"[{area}] {result.confidence_before}->{result.confidence_after}, "
                                   f"{len(result.ledger_ids)} delta(s), v{result.version}")
                 self._write(run_dir / "manifest.json", manifest)  # checkpoint after each stage
+            # Rejections of already-consolidated evidence / model revisions take effect here.
+            try:
+                from application.use_cases.recalibrate import recalibrate_topics
+
+                recs = [r for r in recalibrate_topics(apply=True) if r.changed]
+                if recs:
+                    manifest["recalibrated"] = [r.topic_id for r in recs]
+                    self._append(log, f"Recalibrated: {', '.join(r.topic_id for r in recs)}")
+            except Exception as e:
+                self._append(log, f"Recalibration skipped: {e!r}")
             # Phase 2: the monthly Executive Report (a view over the Ledger).
             report_fn = self._report_fn
             if report_fn is None:

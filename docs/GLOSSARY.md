@@ -221,6 +221,16 @@ The Research Cycle step in which the Literature Collector queries real sources (
 ClinicalTrials.gov) for new Candidate Papers and Clinical Trials per Clinical Topic. It
 *collects only*: it never reviews, evaluates, consolidates or personalises.
 
+**Proposed Change**
+A reviewed Candidate Paper whose review takes a stance (reinforces / contradicts) on at least
+one Clinical Topic. It reaches the topic only after a human **Approval**.
+
+**Approval**
+A human decision — approved or rejected — on a Proposed Change, taken by ticking a box in the
+`Aprobaciones.md` note of the Obsidian view (or `kra approve|reject`) and recorded in
+`runs/manual/approvals.json`. Rejecting already-consolidated evidence withdraws it through a
+Recalibration; history is kept. An agent never approves on the person's behalf.
+
 **Topic Query**
 The English search definition of a Clinical Topic used by Literature Discovery: a PubMed
 query, ClinicalTrials.gov condition/intervention terms and whether to keep only

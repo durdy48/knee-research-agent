@@ -44,6 +44,7 @@ class ConsolidationRun:
     version: int
     ledger_ids: List[str] = field(default_factory=list)
     skipped_gate: List[str] = field(default_factory=list)
+    awaiting_approval: List[str] = field(default_factory=list)
     changed: bool = False
 
 
@@ -53,6 +54,7 @@ def consolidate_topic_knowledge(
     reviews_dir: Optional[Path] = None,
     produced_by: str = "manual",
     when: Optional[str] = None,
+    require_approval: bool = True,
 ) -> ConsolidationRun:
     gold = load_dataset(name="gold-standard")
     provider = ManualAIProvider(reviews_dir or (paths.runs_dir() / "manual" / "reviews"))
@@ -82,9 +84,15 @@ def consolidate_topic_knowledge(
             run.changed = True
 
     # Reviewed discoveries (Candidate Paper -> manual review) for this area.
+    from application.use_cases.approvals import load_decisions
     from application.use_cases.discovery_review import discovered_reviews_for
 
+    decisions = load_decisions()
     for paper, review in discovered_reviews_for(area, reviews_dir):
+        takes_stance = bool((review.reinforces_existing or "").strip() or (review.contradicts_existing or "").strip())
+        if require_approval and takes_stance and decisions.get(paper.paper_id, {}).get("decision") != "approved":
+            run.awaiting_approval.append(paper.paper_id)  # proposed change: a human decides first
+            continue
         if not check_review(review).passed:
             run.skipped_gate.append(paper.paper_id)
             continue

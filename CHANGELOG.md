@@ -7,6 +7,12 @@ semantic versioning once it leaves the Release Candidate phase.
 ## [Unreleased] — Release Candidate (RC1), hardening
 
 ### Added
+- **Human approval before consolidation**: reviewed discoveries that take a stance are
+  Proposed Changes; `Aprobaciones.md` in the Obsidian view lists them (Spanish: design,
+  quality weight and why, stance per topic, finding) with Aprobar/Rechazar boxes that KRA
+  reads back (`kra approvals`, `kra approve|reject [--all]`). Only approved ones are
+  consolidated; rejecting already-consolidated evidence withdraws it through a Recalibration
+  (`kra run research` applies it). Decisions in `runs/manual/approvals.json`.
 - **Specialist visit sheet** (`kra consulta [--area] [--top N]`): one printable section per
   treatment (evidence state and evolution, strongest studies for/against with their main
   finding in Spanish, recruiting trials, questions, notes). Ordered from the profile, so it

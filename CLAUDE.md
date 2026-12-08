@@ -203,7 +203,7 @@ are the Gold Standard `areas`; `area_to_topic_id()` maps them to `TOPIC-…` ids
   `report-month`, `insights-month`, `obsidian-sync`, `track` (personal measurements, local),
   `translations` (registers canonical texts lacking a Spanish Translation),
   `recalibrate [--apply]` (replay confidence with the current model), `consulta` (specialist
-  visit sheet, personal), `stats`;
+  visit sheet, personal), `approvals`, `approve|reject <id>… [--all]`, `stats`;
   benchmark: `benchmark --model stub|fake|manual|claude`, `review-package`; legacy MVP:
   `ingest`, `review`, `consolidate`, `report`, `insight`, `list`, `run paper`. `make help`
   lists the shortcuts.
@@ -266,6 +266,9 @@ gap.
   and recorded limitations change how far a study moves a topic, so keep levels on the
   GLOSSARY scale (RCT = 4). After changing the model, run `kra recalibrate` (dry run), then
   `--apply` — never edit stored confidences or Ledger entries by hand.
+- **Humans approve Proposed Changes.** A reviewed discovery with a stance is consolidated only
+  after the person ticks Aprobar in `Aprobaciones.md` (or runs `kra approve`). **Never record
+  an approval or rejection on the person's behalf** — prepare the note and stop.
 - **Spanish views cite studies, not ids.** `EvidenceCatalog`
   (`infrastructure/repositories/evidence_catalog.py`) turns a DOI/PMID into title, design,
   year and link for the Obsidian topics and the Executive Report. After a run adds evidence,

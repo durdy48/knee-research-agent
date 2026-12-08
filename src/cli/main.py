@@ -200,6 +200,35 @@ def cmd_recalibrate(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_approvals(args: argparse.Namespace) -> int:
+    from application.use_cases.approvals import pending, sync_from_note, write_note
+
+    ticked = sync_from_note()
+    if ticked:
+        print(f"Read {len(ticked)} decision(s) ticked in Obsidian.")
+    note = write_note()
+    todo = pending()
+    print(f"Proposed changes awaiting your decision: {len(todo)} — note: {note}")
+    for p in todo:
+        print(f"  {p.paper.paper_id:<16} w={p.weight:<6} " + "; ".join(
+            f"{a}: {s.split(':', 1)[0]}" for a, s in p.stances.items()))
+    if todo:
+        print("Tick Aprobar/Rechazar in Obsidian (or: ./kra approve|reject <id> ...), then ./kra run research")
+    return 0
+
+
+def cmd_decide(args: argparse.Namespace) -> int:
+    from application.use_cases.approvals import APPROVED, REJECTED, pending, record
+
+    ids = [p.paper.paper_id for p in pending()] if args.all else args.ids
+    if not ids:
+        print("Nothing to decide.")
+        return 0
+    n = record(ids, APPROVED if args.decision == "approve" else REJECTED, by="cli", note=args.note or "")
+    print(f"{args.decision}d {n} proposal(s): {', '.join(ids)}")
+    return 0
+
+
 def cmd_consulta(args: argparse.Namespace) -> int:
     from application.use_cases.specialist_sheet import consult_texts, generate_specialist_sheet
     from infrastructure.repositories.text_translations import TextTranslations
@@ -215,10 +244,11 @@ def cmd_consulta(args: argparse.Namespace) -> int:
 
 
 def cmd_translations(args: argparse.Namespace) -> int:
+    from application.use_cases.approvals import proposal_texts
     from application.use_cases.specialist_sheet import consult_texts
     from infrastructure.repositories.text_translations import TextTranslations, add_pending, view_texts
 
-    texts = list(dict.fromkeys(view_texts() + consult_texts()))
+    texts = list(dict.fromkeys(view_texts() + consult_texts() + proposal_texts()))
     added = add_pending(texts)
     tr = TextTranslations()
     missing = [t for t in texts if not tr.has(t)]
@@ -461,6 +491,15 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--strength", default=None, help="free-text note on strength")
     p.add_argument("--notes", default=None, help="free-text notes")
     p.set_defaults(func=cmd_track)
+
+    p = sub.add_parser("approvals", help="proposed changes awaiting your decision (+ Obsidian note)")
+    p.set_defaults(func=cmd_approvals)
+    for name in ("approve", "reject"):
+        p = sub.add_parser(name, help=f"{name} proposed changes by paper id (e.g. PMID-123)")
+        p.add_argument("ids", nargs="*")
+        p.add_argument("--all", action="store_true", help=f"{name} every pending proposal")
+        p.add_argument("--note", default=None)
+        p.set_defaults(func=cmd_decide, decision=name)
 
     p = sub.add_parser("consulta", help="printable sheet per treatment for the specialist visit (personal, local)")
     p.add_argument("--month", default=None, help="YYYY-MM label (default: current month)")

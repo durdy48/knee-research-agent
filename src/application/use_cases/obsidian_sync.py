@@ -54,7 +54,13 @@ def sync_obsidian(month: Optional[str] = None) -> Path:
                 (month_dir / dst_name).write_text(src.read_text(encoding="utf-8"), encoding="utf-8")
                 copied.append(dst_name)
 
-    # 3) An index so the vault folder is navigable.
+    # 3) The approvals note (reads any ticked box first, then rewrites it).
+    from application.use_cases.approvals import pending, write_note
+
+    write_note()
+    n_pending = len(pending())
+
+    # 4) An index so the vault folder is navigable.
     index = [
         "# Knee Research Agent — Base de conocimiento",
         "",
@@ -64,6 +70,11 @@ def sync_obsidian(month: Optional[str] = None) -> Path:
         "",
         *[f"- [[{t.topic_id}]] — {AREA_ES.get(t.name, t.name)} (v{t.version}, confianza {num(t.confidence)})"
           for t in topics],
+        "",
+        "## Pendiente de tu aprobación",
+        "",
+        f"- [[Aprobaciones]] — {n_pending} cambio(s) propuesto(s) por revisar" if n_pending
+        else "- [[Aprobaciones]] — nada pendiente",
         "",
         "## Informes del mes",
         "",

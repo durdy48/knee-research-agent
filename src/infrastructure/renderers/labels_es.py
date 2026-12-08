@@ -33,6 +33,23 @@ RESOLUTION_ES = {
 }
 
 
+_REASON_ES = {
+    "pilot/feasibility design": "estudio piloto o de viabilidad",
+    "effect below the minimal clinically important difference": "efecto por debajo de la diferencia mínima clínicamente importante",
+    "no placebo / not blinded": "sin placebo o sin cegamiento",
+    "unknown evidence: neutral weight": "evidencia desconocida: peso neutro",
+}
+
+
+def reason_es(reason: str) -> str:
+    """Spanish wording of a Quality Weight reason (core/confidence.py)."""
+    if reason.startswith("evidence level "):
+        return "nivel de evidencia " + reason.rsplit(" ", 1)[1]
+    if reason.startswith("evidence class "):
+        return "clase de evidencia " + reason[len("evidence class "):]
+    return _REASON_ES.get(reason, reason)
+
+
 def num(value) -> str:
     """A confidence/score for a Spanish view: two decimals, decimal comma ("0,64")."""
     if value is None or value == "":

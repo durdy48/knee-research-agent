@@ -51,8 +51,9 @@ def evidence_weight(review: Optional[PaperReview]) -> Tuple[float, List[str]]:
     """Quality weight in (0, 1] for one review, with the reasons that shaped it."""
     if review is None:
         return 1.0, ["unknown evidence: neutral weight"]
-    if review.evidence_level in LEVEL_WEIGHT:
-        w, reasons = LEVEL_WEIGHT[review.evidence_level], [f"evidence level {review.evidence_level}"]
+    level = int(review.evidence_level) if review.evidence_level is not None else None
+    if level in LEVEL_WEIGHT:
+        w, reasons = LEVEL_WEIGHT[level], [f"evidence level {level}"]
     else:
         cls = str(review.evidence_class or EvidenceClass.unclassified.value)
         w, reasons = CLASS_WEIGHT.get(cls, 0.25), [f"evidence class {cls}"]

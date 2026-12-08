@@ -1,0 +1,85 @@
+{
+  "run_id": "RUN-0003",
+  "month": "2026-12",
+  "phase": 4,
+  "status": "completed",
+  "started": "2026-12-08T18:37:40",
+  "finished": "2026-12-08T18:37:40",
+  "areas": [
+    "Cartilage Regeneration",
+    "Clinical Guidelines & Systematic Reviews",
+    "Early Knee Osteoarthritis",
+    "Exercise & Rehabilitation",
+    "Meniscus Repair / Scaffold",
+    "Mesenchymal Stem Cells",
+    "PRP"
+  ],
+  "stages": [
+    {
+      "area": "Cartilage Regeneration",
+      "status": "completed",
+      "deltas": 0,
+      "version": 4,
+      "reviewed": 8,
+      "changed": false,
+      "awaiting_approval": 0
+    },
+    {
+      "area": "Clinical Guidelines & Systematic Reviews",
+      "status": "completed",
+      "deltas": 0,
+      "version": 3,
+      "reviewed": 1,
+      "changed": false,
+      "awaiting_approval": 0
+    },
+    {
+      "area": "Early Knee Osteoarthritis",
+      "status": "completed",
+      "deltas": 0,
+      "version": 4,
+      "reviewed": 2,
+      "changed": false,
+      "awaiting_approval": 0
+    },
+    {
+      "area": "Exercise & Rehabilitation",
+      "status": "completed",
+      "deltas": 0,
+      "version": 4,
+      "reviewed": 7,
+      "changed": false,
+      "awaiting_approval": 2
+    },
+    {
+      "area": "Meniscus Repair / Scaffold",
+      "status": "completed",
+      "deltas": 0,
+      "version": 3,
+      "reviewed": 6,
+      "changed": false,
+      "awaiting_approval": 0
+    },
+    {
+      "area": "Mesenchymal Stem Cells",
+      "status": "completed",
+      "deltas": 0,
+      "version": 5,
+      "reviewed": 2,
+      "changed": false,
+      "awaiting_approval": 2
+    },
+    {
+      "area": "PRP",
+      "status": "completed",
+      "deltas": 0,
+      "version": 9,
+      "reviewed": 5,
+      "changed": false,
+      "awaiting_approval": 3
+    }
+  ],
+  "report": "reports/2026-12.md",
+  "insight": "reports/2026-12-insights.md",
+  "obsidian": "/Users/antonioduarteruiz/orca/workspaces/knee-research-agent/Mejorar-la-idea-y-evolucionar-el-producto/obsidian"
+}

@@ -37,6 +37,9 @@ Phases are automated one at a time (do not do it all at once):
   with `--no-discover`. The engine (e.g. Claude Code) then writes
   `runs/manual/reviews/PMID-<pmid>.json` and Spanish Translations; the next run consolidates
   them.
+- **Before Phase 1:** the Approvals ticked in Obsidian (`Aprobaciones.md`) are read back;
+  only approved Proposed Changes are consolidated. **After Phase 1:** `recalibrate` applies
+  Confidence Model revisions and withdraws evidence a human rejected (Recalibration Deltas).
 - **Phase 1 (implemented):** Review → Quality Gates → Knowledge Consolidation, persisting the
   Living Topic (`knowledge/en/`), the Knowledge Ledger and the Spanish Obsidian view.
   Evidence comes from the curated Gold Standard and from **reviewed Candidate Papers** of any
