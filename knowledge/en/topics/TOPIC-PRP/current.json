@@ -2,8 +2,8 @@
   "topic_id": "TOPIC-PRP",
   "name": "PRP",
   "status": "Living Topic",
-  "version": 10,
-  "confidence": 0.6367,
+  "version": 11,
+  "confidence": 0.601,
   "research_confidence": null,
   "consensus": "",
   "executive_summary": "",
@@ -13,7 +13,6 @@
     "10.1177/0363546520909397",
     "10.1016/j.arthro.2016.09.024",
     "10.1177/2325967120973284",
-    "10.3389/fmed.2026.1958505",
     "10.1177/1759720X261507743"
   ],
   "contradicting_evidence": [
@@ -137,6 +136,16 @@
       "confidence_after": 0.6367,
       "weight": null,
       "summary": "CONFIDENCE_MODEL v0.2 replayed over 7 evidence event(s): New 10.1177/0363546520909397 w=1.0; Reinforcement 10.1016/j.arthro.2016.09.024 w=1.0; Reinforcement 10.1177/2325967120973284 w=1.0; Contradiction 10.1001/jama.2021.19415 w=0.75; Contradiction 10.3389/fmed.2026.1956249 w=1.0; Reinforcement 10.3389/fmed.2026.1958505 w=0.4462; Reinforcement 10.1177/1759720X261507743 w=0.6375"
+    },
+    {
+      "topic_id": "TOPIC-PRP",
+      "date": "2026-12-08",
+      "impact": "Recalibration",
+      "papers_added": 0,
+      "confidence_before": 0.6367,
+      "confidence_after": 0.601,
+      "weight": null,
+      "summary": "evidence withdrawn after human review: 10.3389/fmed.2026.1958505; CONFIDENCE_MODEL v0.2 replayed over 6 evidence event(s): New 10.1177/0363546520909397 w=1.0; Reinforcement 10.1016/j.arthro.2016.09.024 w=1.0; Reinforcement 10.1177/2325967120973284 w=1.0; Contradiction 10.1001/jama.2021.19415 w=0.75; Contradiction 10.3389/fmed.2026.1956249 w=1.0; Reinforcement 10.1177/1759720X261507743 w=0.6375"
     }
   ],
   "last_updated": "2026-12-08"

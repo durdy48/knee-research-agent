@@ -1,8 +1,8 @@
 # PRP
 
 **Topic:** TOPIC-PRP  
-**Version:** v10  
-**Confidence:** 0.64 (moderate)  
+**Version:** v11  
+**Confidence:** 0.60 (moderate)  
 **Last updated:** 2026-12-08
 
 ## Consensus
@@ -22,7 +22,6 @@ _Not yet established._
 - 10.1177/0363546520909397
 - 10.1016/j.arthro.2016.09.024
 - 10.1177/2325967120973284
-- 10.3389/fmed.2026.1958505
 - 10.1177/1759720X261507743
 
 ## Contradicting evidence
@@ -47,3 +46,4 @@ _Not yet established._
 - 2026-12-08: Reinforcement (confidence 0.6 -> 0.68)
 - 2026-12-08: Recalibration (confidence 0.68 -> 0.643)
 - 2026-12-08: Recalibration (confidence 0.643 -> 0.6367)
+- 2026-12-08: Recalibration (confidence 0.6367 -> 0.601)

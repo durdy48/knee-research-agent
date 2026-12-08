@@ -2,8 +2,8 @@
   "topic_id": "TOPIC-MESENCHYMAL-STEM-CELLS",
   "name": "Mesenchymal Stem Cells",
   "status": "Living Topic",
-  "version": 5,
-  "confidence": 0.64,
+  "version": 6,
+  "confidence": 0.56,
   "research_confidence": null,
   "consensus": "",
   "executive_summary": "",
@@ -11,8 +11,7 @@
   "evidence_timeline": [],
   "supporting_evidence": [
     "10.1016/j.arthro.2020.05.037",
-    "10.3389/fmed.2026.1956249",
-    "10.3390/medsci14070753"
+    "10.3389/fmed.2026.1956249"
   ],
   "contradicting_evidence": [
     "10.1016/j.joca.2024.05.005"
@@ -48,6 +47,7 @@
       "papers_added": 1,
       "confidence_before": 0.5,
       "confidence_after": 0.6,
+      "weight": null,
       "summary": "New from 1 review(s)"
     },
     {
@@ -57,6 +57,7 @@
       "papers_added": 1,
       "confidence_before": 0.6,
       "confidence_after": 0.48,
+      "weight": null,
       "summary": "Contradiction from 1 review(s)"
     },
     {
@@ -66,6 +67,7 @@
       "papers_added": 1,
       "confidence_before": 0.48,
       "confidence_after": 0.56,
+      "weight": null,
       "summary": "Reinforcement from 1 review(s)"
     },
     {
@@ -75,7 +77,18 @@
       "papers_added": 1,
       "confidence_before": 0.56,
       "confidence_after": 0.64,
+      "weight": null,
       "summary": "Reinforcement from 1 review(s)"
+    },
+    {
+      "topic_id": "TOPIC-MESENCHYMAL-STEM-CELLS",
+      "date": "2026-12-08",
+      "impact": "Recalibration",
+      "papers_added": 0,
+      "confidence_before": 0.64,
+      "confidence_after": 0.56,
+      "weight": null,
+      "summary": "evidence withdrawn after human review: 10.3390/medsci14070753; CONFIDENCE_MODEL v0.2 replayed over 3 evidence event(s): New 10.1016/j.arthro.2020.05.037 w=1.0; Contradiction 10.1016/j.joca.2024.05.005 w=1.0; Reinforcement 10.3389/fmed.2026.1956249 w=1.0"
     }
   ],
   "last_updated": "2026-12-08"

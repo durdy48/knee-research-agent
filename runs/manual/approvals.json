@@ -1,0 +1,35 @@
+{
+  "_note": "Human decisions on proposed changes (Candidate Paper reviews with a stance). Only 'approved' ones are consolidated.",
+  "decisions": {
+    "PMID-43032781": {
+      "decision": "approved",
+      "by": "obsidian",
+      "date": "2026-12-08"
+    },
+    "PMID-43047986": {
+      "decision": "approved",
+      "by": "obsidian",
+      "date": "2026-12-08"
+    },
+    "PMID-43080268": {
+      "decision": "rejected",
+      "by": "obsidian",
+      "date": "2026-12-08"
+    },
+    "PMID-43091390": {
+      "decision": "rejected",
+      "by": "obsidian",
+      "date": "2026-12-08"
+    },
+    "PMID-43129057": {
+      "decision": "approved",
+      "by": "obsidian",
+      "date": "2026-12-08"
+    },
+    "PMID-43140980": {
+      "decision": "approved",
+      "by": "obsidian",
+      "date": "2026-12-08"
+    }
+  }
+}

@@ -1,8 +1,8 @@
 # Mesenchymal Stem Cells
 
 **Topic:** TOPIC-MESENCHYMAL-STEM-CELLS  
-**Version:** v5  
-**Confidence:** 0.64 (moderate)  
+**Version:** v6  
+**Confidence:** 0.56 (moderate)  
 **Last updated:** 2026-12-08
 
 ## Consensus
@@ -21,7 +21,6 @@ _Not yet established._
 
 - 10.1016/j.arthro.2020.05.037
 - 10.3389/fmed.2026.1956249
-- 10.3390/medsci14070753
 
 ## Contradicting evidence
 
@@ -38,3 +37,4 @@ _Not yet established._
 - 2026-07-11: Contradiction (confidence 0.6 -> 0.48)
 - 2026-12-08: Reinforcement (confidence 0.48 -> 0.56)
 - 2026-12-08: Reinforcement (confidence 0.56 -> 0.64)
+- 2026-12-08: Recalibration (confidence 0.64 -> 0.56)
