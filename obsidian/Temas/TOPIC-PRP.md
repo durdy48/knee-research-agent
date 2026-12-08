@@ -2,7 +2,7 @@
 
 > Vista en español (Obsidian). La fuente de verdad es `knowledge/en/`.
 
-**Tema:** TOPIC-PRP · **Versión:** v8 · **Confianza:** 0.68 (moderada)
+**Tema:** TOPIC-PRP · **Versión:** v9 · **Confianza:** 0,64 (moderada)
 
 ## Consenso
 
@@ -44,10 +44,11 @@ _Aún no establecido._
 
 ## Cambios recientes
 
-- 2026-07-11: Nuevo (confianza 0.5 → 0.6)
-- 2026-07-11: Refuerzo (confianza 0.6 → 0.68)
-- 2026-07-11: Refuerzo (confianza 0.68 → 0.76)
-- 2026-07-11: Contradicción (confianza 0.76 → 0.64)
-- 2026-12-08: Contradicción (confianza 0.64 → 0.52)
-- 2026-12-08: Refuerzo (confianza 0.52 → 0.6)
-- 2026-12-08: Refuerzo (confianza 0.6 → 0.68)
+- 2026-07-11: Nuevo (confianza 0,50 → 0,60)
+- 2026-07-11: Refuerzo (confianza 0,60 → 0,68)
+- 2026-07-11: Refuerzo (confianza 0,68 → 0,76)
+- 2026-07-11: Contradicción (confianza 0,76 → 0,64)
+- 2026-12-08: Contradicción (confianza 0,64 → 0,52)
+- 2026-12-08: Refuerzo (confianza 0,52 → 0,60)
+- 2026-12-08: Refuerzo (confianza 0,60 → 0,68)
+- 2026-12-08: Recalibración (confianza 0,68 → 0,64)

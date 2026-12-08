@@ -2,7 +2,7 @@
 
 > Vista en español (Obsidian). La fuente de verdad es `knowledge/en/`.
 
-**Tema:** TOPIC-EXERCISE-&-REHABILITATION · **Versión:** v4 · **Confianza:** 0.76 (alta)
+**Tema:** TOPIC-EXERCISE-&-REHABILITATION · **Versión:** v4 · **Confianza:** 0,76 (alta)
 
 ## Consenso
 
@@ -32,6 +32,6 @@ _Ninguno._
 
 ## Cambios recientes
 
-- 2026-07-11: Nuevo (confianza 0.5 → 0.6)
-- 2026-12-08: Refuerzo (confianza 0.6 → 0.68)
-- 2026-12-08: Refuerzo (confianza 0.68 → 0.76)
+- 2026-07-11: Nuevo (confianza 0,50 → 0,60)
+- 2026-12-08: Refuerzo (confianza 0,60 → 0,68)
+- 2026-12-08: Refuerzo (confianza 0,68 → 0,76)

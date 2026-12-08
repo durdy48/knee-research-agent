@@ -1,9 +1,9 @@
 # Early Knee Osteoarthritis
 
 **Topic:** TOPIC-EARLY-KNEE-OSTEOARTHRITIS  
-**Version:** v3  
-**Confidence:** 0.48 (moderate)  
-**Last updated:** 2026-07-11
+**Version:** v4  
+**Confidence:** 0.52 (moderate)  
+**Last updated:** 2026-12-08
 
 ## Consensus
 
@@ -33,3 +33,4 @@ _None tracked._
 
 - 2026-07-11: New (confidence 0.5 -> 0.6)
 - 2026-07-11: Contradiction (confidence 0.6 -> 0.48)
+- 2026-12-08: Recalibration (confidence 0.48 -> 0.52)

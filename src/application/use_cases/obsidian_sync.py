@@ -11,6 +11,8 @@ from pathlib import Path
 from typing import List, Optional
 
 from core.storage import paths
+from infrastructure.renderers.discovery_renderer import AREA_ES
+from infrastructure.renderers.labels_es import num
 from infrastructure.renderers.topic_renderer import render_topic_es
 from infrastructure.repositories.knowledge_store import KnowledgeStore
 
@@ -59,7 +61,8 @@ def sync_obsidian(month: Optional[str] = None) -> Path:
         "",
         "## Temas (Living Topics)",
         "",
-        *[f"- [[{t.topic_id}]] — {t.name} (v{t.version}, confianza {t.confidence:.2f})" for t in topics],
+        *[f"- [[{t.topic_id}]] — {AREA_ES.get(t.name, t.name)} (v{t.version}, confianza {num(t.confidence)})"
+          for t in topics],
         "",
         "## Informes del mes",
         "",

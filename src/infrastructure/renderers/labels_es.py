@@ -33,5 +33,12 @@ RESOLUTION_ES = {
 }
 
 
+def num(value) -> str:
+    """A confidence/score for a Spanish view: two decimals, decimal comma ("0,64")."""
+    if value is None or value == "":
+        return "—"
+    return f"{float(value):.2f}".replace(".", ",")
+
+
 def es(table: dict, value) -> str:
     return table.get(str(value), str(value))

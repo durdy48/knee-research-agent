@@ -88,7 +88,7 @@ def generate_executive_report(month: str, *, run_dir: Optional[Path] = None,
         by_topic.setdefault(d["topic_id"], []).append(d)
 
     from infrastructure.renderers.discovery_renderer import AREA_ES
-    from infrastructure.renderers.labels_es import IMPACT_ES, IMPACT_MEANING_ES, RESOLUTION_ES, es
+    from infrastructure.renderers.labels_es import IMPACT_ES, IMPACT_MEANING_ES, RESOLUTION_ES, es, num
     from infrastructure.repositories.evidence_catalog import EvidenceCatalog
 
     catalog = EvidenceCatalog()
@@ -125,7 +125,7 @@ def generate_executive_report(month: str, *, run_dir: Optional[Path] = None,
             cb, ca = d.get("confidence_before"), d.get("confidence_after")
             impact = d.get("impact")
             lines.append(f"- **{es(IMPACT_ES, impact)}** — {IMPACT_MEANING_ES.get(impact, d.get('what_changed'))} "
-                         f"(confianza {cb} → {ca})")
+                         f"(confianza {num(cb)} → {num(ca)})")
             for ev in d.get("evidence", []):
                 lines.append(f"  - Estudio: {catalog.format_es(ev)}")
             for ch in d.get("controversy_changes", []):

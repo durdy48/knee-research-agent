@@ -2,8 +2,8 @@
   "topic_id": "TOPIC-EARLY-KNEE-OSTEOARTHRITIS",
   "name": "Early Knee Osteoarthritis",
   "status": "Living Topic",
-  "version": 3,
-  "confidence": 0.48,
+  "version": 4,
+  "confidence": 0.52,
   "research_confidence": null,
   "consensus": "",
   "executive_summary": "",
@@ -43,6 +43,7 @@
       "papers_added": 1,
       "confidence_before": 0.5,
       "confidence_after": 0.6,
+      "weight": null,
       "summary": "New from 1 review(s)"
     },
     {
@@ -52,8 +53,19 @@
       "papers_added": 1,
       "confidence_before": 0.6,
       "confidence_after": 0.48,
+      "weight": null,
       "summary": "Contradiction from 1 review(s)"
+    },
+    {
+      "topic_id": "TOPIC-EARLY-KNEE-OSTEOARTHRITIS",
+      "date": "2026-12-08",
+      "impact": "Recalibration",
+      "papers_added": 0,
+      "confidence_before": 0.48,
+      "confidence_after": 0.52,
+      "weight": null,
+      "summary": "CONFIDENCE_MODEL v0.2 replayed over 2 evidence event(s): New 10.1016/j.semarthrit.2017.08.006 w=0.5; Contradiction 10.1016/j.joca.2023.10.017 w=0.25"
     }
   ],
-  "last_updated": "2026-07-11"
+  "last_updated": "2026-12-08"
 }

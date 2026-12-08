@@ -1,9 +1,9 @@
 # Clinical Guidelines & Systematic Reviews
 
 **Topic:** TOPIC-CLINICAL-GUIDELINES-&-SYSTEMATIC-REVIEWS  
-**Version:** v2  
-**Confidence:** 0.60 (moderate)  
-**Last updated:** 2026-07-11
+**Version:** v3  
+**Confidence:** 0.55 (moderate)  
+**Last updated:** 2026-12-08
 
 ## Consensus
 
@@ -28,3 +28,4 @@ _None tracked._
 ## Recent changes
 
 - 2026-07-11: New (confidence 0.5 -> 0.6)
+- 2026-12-08: Recalibration (confidence 0.6 -> 0.55)

@@ -2,8 +2,8 @@
   "topic_id": "TOPIC-CLINICAL-GUIDELINES-&-SYSTEMATIC-REVIEWS",
   "name": "Clinical Guidelines & Systematic Reviews",
   "status": "Living Topic",
-  "version": 2,
-  "confidence": 0.6,
+  "version": 3,
+  "confidence": 0.55,
   "research_confidence": null,
   "consensus": "",
   "executive_summary": "",
@@ -26,8 +26,19 @@
       "papers_added": 1,
       "confidence_before": 0.5,
       "confidence_after": 0.6,
+      "weight": null,
       "summary": "New from 1 review(s)"
+    },
+    {
+      "topic_id": "TOPIC-CLINICAL-GUIDELINES-&-SYSTEMATIC-REVIEWS",
+      "date": "2026-12-08",
+      "impact": "Recalibration",
+      "papers_added": 0,
+      "confidence_before": 0.6,
+      "confidence_after": 0.55,
+      "weight": null,
+      "summary": "CONFIDENCE_MODEL v0.2 replayed over 1 evidence event(s): New 10.1016/j.joca.2019.06.011 w=0.5"
     }
   ],
-  "last_updated": "2026-07-11"
+  "last_updated": "2026-12-08"
 }

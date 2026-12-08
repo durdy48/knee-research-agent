@@ -2,7 +2,7 @@
 
 > Vista en español (Obsidian). La fuente de verdad es `knowledge/en/`.
 
-**Tema:** TOPIC-MENISCUS-REPAIR-SCAFFOLD · **Versión:** v3 · **Confianza:** 0.68 (moderada)
+**Tema:** TOPIC-MENISCUS-REPAIR-SCAFFOLD · **Versión:** v3 · **Confianza:** 0,68 (moderada)
 
 ## Consenso
 
@@ -29,5 +29,5 @@ _Ninguna en seguimiento._
 
 ## Cambios recientes
 
-- 2026-07-11: Nuevo (confianza 0.5 → 0.6)
-- 2026-07-11: Refuerzo (confianza 0.6 → 0.68)
+- 2026-07-11: Nuevo (confianza 0,50 → 0,60)
+- 2026-07-11: Refuerzo (confianza 0,60 → 0,68)

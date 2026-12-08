@@ -2,7 +2,7 @@
 
 > Vista en español (Obsidian). La fuente de verdad es `knowledge/en/`.
 
-**Tema:** TOPIC-CLINICAL-GUIDELINES-&-SYSTEMATIC-REVIEWS · **Versión:** v2 · **Confianza:** 0.60 (moderada)
+**Tema:** TOPIC-CLINICAL-GUIDELINES-&-SYSTEMATIC-REVIEWS · **Versión:** v3 · **Confianza:** 0,55 (moderada)
 
 ## Consenso
 
@@ -28,4 +28,5 @@ _Ninguna en seguimiento._
 
 ## Cambios recientes
 
-- 2026-07-11: Nuevo (confianza 0.5 → 0.6)
+- 2026-07-11: Nuevo (confianza 0,50 → 0,60)
+- 2026-12-08: Recalibración (confianza 0,60 → 0,55)

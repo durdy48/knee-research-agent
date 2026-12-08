@@ -2,8 +2,8 @@
   "topic_id": "TOPIC-PRP",
   "name": "PRP",
   "status": "Living Topic",
-  "version": 8,
-  "confidence": 0.68,
+  "version": 9,
+  "confidence": 0.643,
   "research_confidence": null,
   "consensus": "",
   "executive_summary": "",
@@ -55,6 +55,7 @@
       "papers_added": 1,
       "confidence_before": 0.5,
       "confidence_after": 0.6,
+      "weight": null,
       "summary": "New from 1 review(s)"
     },
     {
@@ -64,6 +65,7 @@
       "papers_added": 1,
       "confidence_before": 0.6,
       "confidence_after": 0.68,
+      "weight": null,
       "summary": "Reinforcement from 1 review(s)"
     },
     {
@@ -73,6 +75,7 @@
       "papers_added": 1,
       "confidence_before": 0.68,
       "confidence_after": 0.76,
+      "weight": null,
       "summary": "Reinforcement from 1 review(s)"
     },
     {
@@ -82,6 +85,7 @@
       "papers_added": 1,
       "confidence_before": 0.76,
       "confidence_after": 0.64,
+      "weight": null,
       "summary": "Contradiction from 1 review(s)"
     },
     {
@@ -91,6 +95,7 @@
       "papers_added": 1,
       "confidence_before": 0.64,
       "confidence_after": 0.52,
+      "weight": null,
       "summary": "Contradiction from 1 review(s)"
     },
     {
@@ -100,6 +105,7 @@
       "papers_added": 1,
       "confidence_before": 0.52,
       "confidence_after": 0.6,
+      "weight": null,
       "summary": "Reinforcement from 1 review(s)"
     },
     {
@@ -109,7 +115,18 @@
       "papers_added": 1,
       "confidence_before": 0.6,
       "confidence_after": 0.68,
+      "weight": null,
       "summary": "Reinforcement from 1 review(s)"
+    },
+    {
+      "topic_id": "TOPIC-PRP",
+      "date": "2026-12-08",
+      "impact": "Recalibration",
+      "papers_added": 0,
+      "confidence_before": 0.68,
+      "confidence_after": 0.643,
+      "weight": null,
+      "summary": "CONFIDENCE_MODEL v0.2 replayed over 7 evidence event(s): New 10.1177/0363546520909397 w=1.0; Reinforcement 10.1016/j.arthro.2016.09.024 w=1.0; Reinforcement 10.1177/2325967120973284 w=1.0; Contradiction 10.1001/jama.2021.19415 w=0.75; Contradiction 10.3389/fmed.2026.1956249 w=1.0; Reinforcement 10.3389/fmed.2026.1958505 w=0.525; Reinforcement 10.1177/1759720X261507743 w=0.6375"
     }
   ],
   "last_updated": "2026-12-08"

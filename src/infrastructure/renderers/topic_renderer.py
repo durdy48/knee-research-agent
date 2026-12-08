@@ -8,7 +8,7 @@ from __future__ import annotations
 
 from core.models import ClinicalTopic
 
-from .labels_es import IMPACT_ES, RESOLUTION_ES, es
+from .labels_es import IMPACT_ES, RESOLUTION_ES, es, num
 
 
 def _confidence_band(c: float) -> str:
@@ -90,7 +90,7 @@ def render_topic_es(topic: ClinicalTopic, catalog=None) -> str:
         f"> Vista en español (Obsidian). La fuente de verdad es `knowledge/en/`.",
         "",
         f"**Tema:** {topic.topic_id} · **Versión:** v{topic.version} · "
-        f"**Confianza:** {topic.confidence:.2f} ({band})",
+        f"**Confianza:** {num(topic.confidence)} ({band})",
         "",
         "## Consenso",
         "",
@@ -125,7 +125,7 @@ def render_topic_es(topic: ClinicalTopic, catalog=None) -> str:
         "",
         "## Cambios recientes",
         "",
-        *([f"- {e.date}: {es(IMPACT_ES, e.impact)} (confianza {e.confidence_before} → {e.confidence_after})"
+        *([f"- {e.date}: {es(IMPACT_ES, e.impact)} (confianza {num(e.confidence_before)} → {num(e.confidence_after)})"
            for e in topic.events] or ["_Sin cambios todavía._"]),
         "",
     ]

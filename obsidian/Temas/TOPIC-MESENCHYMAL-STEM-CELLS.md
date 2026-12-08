@@ -2,7 +2,7 @@
 
 > Vista en español (Obsidian). La fuente de verdad es `knowledge/en/`.
 
-**Tema:** TOPIC-MESENCHYMAL-STEM-CELLS · **Versión:** v5 · **Confianza:** 0.64 (moderada)
+**Tema:** TOPIC-MESENCHYMAL-STEM-CELLS · **Versión:** v5 · **Confianza:** 0,64 (moderada)
 
 ## Consenso
 
@@ -37,7 +37,7 @@ _Aún no establecido._
 
 ## Cambios recientes
 
-- 2026-07-11: Nuevo (confianza 0.5 → 0.6)
-- 2026-07-11: Contradicción (confianza 0.6 → 0.48)
-- 2026-12-08: Refuerzo (confianza 0.48 → 0.56)
-- 2026-12-08: Refuerzo (confianza 0.56 → 0.64)
+- 2026-07-11: Nuevo (confianza 0,50 → 0,60)
+- 2026-07-11: Contradicción (confianza 0,60 → 0,48)
+- 2026-12-08: Refuerzo (confianza 0,48 → 0,56)
+- 2026-12-08: Refuerzo (confianza 0,56 → 0,64)
