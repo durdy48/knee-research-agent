@@ -51,7 +51,9 @@ def _render_es(rep: PersonalInsightReport) -> str:
             lines.append(f"- {it.message}  _(relevancia {it.relevance})_")
     else:
         lines.append("- No hay cambios en la evidencia que afecten a tu caso este mes.")
-    lines += ["", "## Acciones sugeridas", ""]
+    from application.use_cases.personal_tracking import render_tracking_section
+    lines += [""] + render_tracking_section(rep.month)
+    lines += ["## Acciones sugeridas", ""]
     lines += [f"- {a}" for a in rep.suggested_actions]
     lines += [
         "",
