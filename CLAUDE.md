@@ -274,11 +274,11 @@ gap.
   `knowledge/translations.es.json`) must be faithful: no summarising, adding or
   reinterpreting; keep numbers, drug and device names. Leave a slot empty rather than guess —
   the view then shows the English original.
-- **Privacy:** the repository is **public** on GitHub. The Patient Profile, `tracking.jsonl`
+- **Privacy:** the repository is **public** on GitHub. The Patient Profile, `tracking.jsonl`,
   Personal Insights (`*-insights.md`, `Insight-*.md`) and the visit sheet (`*-consulta.md`,
-  `Consulta-*.md`) are gitignored and never
-  leave the machine — never put anything from `patient/` into a source query, a commit, an
-  example in docs or a request to an outside service.
+  `Consulta-*.md`) are gitignored and never leave the machine — never put anything from
+  `patient/` into a source query, a commit, an example in docs or a request to an outside
+  service.
 
 ---
 
