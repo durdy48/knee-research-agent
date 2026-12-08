@@ -80,6 +80,12 @@ semantic versioning once it leaves the Release Candidate phase.
 - Observability: `kra stats` — a one-glance dashboard of the knowledge base and runs.
 
 ### Fixed
+- **Re-running discovery for a month no longer wipes its batch.** When every source failed
+  (e.g. a scheduled run whose sandbox blocked PubMed and ClinicalTrials.gov), `discover`
+  overwrote `sources/discovery/YYYY-MM/discovery.json` with an empty batch; the reviews and
+  human decisions keyed on its papers dropped out, and the recalibration that followed
+  replayed the topics without quality weights or rejections (PRP 0.60 → 0.71). The batch is
+  now merged with what the month already found.
 - Tests that use a temporary `KRA_ROOT` no longer write into a real Obsidian vault when
   `KRA_OBSIDIAN_DIR` is set in the shell (`test_persistence` wrote `TOPIC-X.md` there).
 - `make test` now uses the same interpreter as `./kra` (one that has `pydantic`) and unsets

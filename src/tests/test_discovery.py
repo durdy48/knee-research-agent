@@ -171,6 +171,13 @@ def main() -> int:
                          trials=ClinicalTrialsGovSearcher(fetch=failing_fetch), today=date(2026, 11, 30))
         assert len(b2.errors) == 4 and not b2.papers and not b2.trials
         assert "Incidencias de las fuentes" in render_discovery_es(b2)
+        # ...and a failing re-run of a month keeps what that month already found.
+        b3 = ld.discover("2026-12", literature=PubMedSearcher(fetch=failing_fetch, pause_s=0),
+                         trials=ClinicalTrialsGovSearcher(fetch=failing_fetch), today=date(2026, 12, 9))
+        assert len(b3.errors) == 4
+        assert {p.pmid for p in b3.papers} == {"111", "333"} and len(b3.trials) == 2
+        assert ld.load_batch("2026-12").papers == b3.papers
+        assert ld.load_translations("2026-12")["NCT001"]["title_es"] == "Ensayo de PRP"
 
         # 7) Unknown areas are rejected clearly.
         try:

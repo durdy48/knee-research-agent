@@ -126,6 +126,18 @@ def discover(month: str, *, days: int = 30, areas: Optional[Iterable[str]] = Non
             except Exception as e:
                 errors.append(f"ClinicalTrials.gov [{area}]: {e}")
 
+    # Re-running a month never loses what it already found: a failing source (no network,
+    # a blocked host) would otherwise overwrite the batch with an empty one, and the reviews
+    # and human decisions keyed on its papers would silently drop out of the knowledge.
+    previous = load_batch(month)
+    if previous is not None:
+        merged: Dict[str, Paper] = {}
+        _merge_papers(previous.papers, merged)
+        _merge_papers(list(papers.values()), merged)
+        papers = merged
+        for t in previous.trials:  # fresh trial data (status) wins; vanished ones are kept
+            found_trials.setdefault(t.nct_id, t)
+
     end = today or date.today()
     batch = DiscoveryBatch(
         batch_id=f"DISC-{month}",
