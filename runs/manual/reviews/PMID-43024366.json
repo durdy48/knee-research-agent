@@ -1,12 +1,17 @@
 {
   "study_type": "Meta-analysis",
   "evidence_level": 5,
-  "primary_findings": "In a network meta-analysis of 36 RCTs (3067 patients after TKA), rehabilitation robots, mobile app-based telerehabilitation and virtual reality improved active knee flexion ROM versus conventional rehabilitation, and VR, intelligent rehabilitation system telerehabilitation and robots improved the HSS knee score; effects on pain were mostly not significant and certainty was low or very low.",
+  "primary_findings": "In a network meta-analysis of 36 RCTs (3067 patients after TKA), rehabilitation robots, mobile app-based telerehabilitation and virtual reality improved active knee flexion ROM versus conventional rehabilitation, and VR, intelligent rehabilitation system telerehabilitation and robots improved the HSS knee score; effects on pain were mostly not significant and certainty was low or very low for most comparisons. Most trials added the digital intervention on top of conventional rehabilitation, and in dose-matched trials pooled effects for most outcomes were close to null or small, so part of the benefit may come from extra treatment dose rather than the technology itself; ROM point estimates were below the minimal clinically important difference (MCID).",
   "main_limitations": [
-    "Certainty of evidence for most comparisons was low or very low (CINeMA).",
-    "Star-shaped network; rankings derived largely from indirect comparisons.",
+    "Certainty of evidence for most comparisons was low or very low (CINeMA); exceptions: ROM CR vs MAT high, CR vs RR and CR vs VR moderate; HSS CR vs VR moderate.",
+    "Star-shaped network with no closed loops; inconsistency could not be tested, rankings derived largely from indirect comparisons, and the transitivity assumption may not fully hold.",
+    "Most trials compared digital intervention + conventional rehabilitation with conventional rehabilitation alone (no placebo or attention control); in dose-matched trials effects were close to null or small, so benefits may reflect extra treatment time, supervision or exercise dose.",
+    "Participants were generally not blinded (authors note blinding is difficult in digital interventions), a risk for subjective outcomes (pain, WOMAC, HSS).",
+    "Active flexion ROM gains (RR MD 8.96, MAT 6.36, VR 5.92 degrees) were below the minimal clinically important difference (MCID) of 9 degrees; clinical significance of pain, ROM and WOMAC effects remains unclear.",
+    "High heterogeneity (I2 73.4% to 87.3%) with wide prediction intervals that crossed no effect; SD of change scores imputed with r=0.5 for almost all studies (only 2 reported it), without sensitivity analysis.",
+    "Broad conventional rehabilitation node and heterogeneous intervention nodes, durations and assessment time points pooled together.",
     "Population is post-total knee arthroplasty, not non-operative knee osteoarthritis.",
-    "Review based on the abstract only."
+    "Safety reported by only 17/36 trials and not pooled."
   ],
   "contradicts_existing": null,
   "reinforces_existing": null,
@@ -18,22 +23,28 @@
   ],
   "claims": [
     {
-      "text": "After total knee arthroplasty, rehabilitation robots, mobile app-based telerehabilitation and virtual reality improved active knee flexion range of motion compared with conventional rehabilitation.",
-      "supporting_data": "NMA vs conventional rehabilitation for active flexion ROM: rehabilitation robot MD 8.96 (95% CI 5.86-12.05), mobile app-based telerehabilitation MD 6.36 (2.81-9.91), virtual reality MD 5.92 (2.94-8.90); certainty mostly low or very low.",
+      "text": "After total knee arthroplasty, rehabilitation robots, mobile app-based telerehabilitation and virtual reality improved active knee flexion range of motion compared with conventional rehabilitation, although the gains were below the minimal clinically important difference.",
+      "supporting_data": "NMA (25 studies reporting ROM) vs conventional rehabilitation for active flexion ROM: rehabilitation robot MD 8.96 (95% CI 5.86-12.05), mobile app-based telerehabilitation MD 6.36 (2.81-9.91), virtual reality MD 5.92 (2.94-8.90); IRT, IVT, TFT and VRT not significant. CINeMA certainty: CR vs MAT high, CR vs RR and CR vs VR moderate. MCID 9 degrees: lower CI limits did not exceed it, clinical significance unclear. Heterogeneity I2 83.2%, 95% PrI -3.74 to 11.68.",
       "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
       "text": "After total knee arthroplasty, virtual reality, intelligent rehabilitation system-based telerehabilitation and rehabilitation robots improved the Hospital for Special Surgery knee score compared with conventional rehabilitation.",
-      "supporting_data": "HSS score vs conventional rehabilitation: VR MD 9.53 (95% CI 5.18-13.88), intelligent rehabilitation system telerehabilitation MD 6.90 (2.35-11.44), rehabilitation robot MD 5.32 (1.61-9.04).",
+      "supporting_data": "NMA (10 studies reporting HSS) vs conventional rehabilitation: VR MD 9.53 (95% CI 5.18-13.88), intelligent rehabilitation system telerehabilitation MD 6.90 (2.35-11.44), rehabilitation robot MD 5.32 (1.61-9.04); no significant differences among digital interventions. CINeMA certainty: CR vs VR moderate, CR vs RR low, others very low. MCID 5.41 points: authors judge the VR effect possibly clinically meaningful. Heterogeneity I2 83.1%, 95% PrI -0.94 to 12.69.",
       "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
       "text": "Evidence that digital health interventions reduce pain after total knee arthroplasty compared with conventional rehabilitation is inconclusive.",
-      "supporting_data": "For pain, rehabilitation robots and mobile app telerehabilitation had relatively high ranking probabilities, but the 95% CIs of most comparisons included 0.",
+      "supporting_data": "NMA (24 studies reporting pain, 0-10 scale) vs conventional rehabilitation: RR MD -0.81 (95% CI -1.73 to 0.11), MAT MD -0.66 (-1.48 to 0.15), VR MD -0.58 (-1.23 to 0.07), all CIs including 0; IRT MD 1.05 (0.31-1.79), i.e. less relief than CR. SUCRA: RR 78.9%, MAT 72.7%, VR 70.0%. MCID 2 points not reached. CINeMA: CR vs IVT low, all others very low. I2 73.4%.",
       "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     }
-  ]
+  ],
+  "ai_review_notes": "Full text (PMC13762687) confirmed all three claims; supporting data enriched with study counts, CINeMA ratings per comparison, heterogeneity and MCID thresholds. Claim 1 qualified: the abstract's 'certainty mostly low or very low' does not apply to ROM (CR vs MAT high, CR vs RR and CR vs VR moderate), but all ROM effects were below the 9-degree MCID per the authors. Claim 2: the authors call the VR HSS effect possibly clinically meaningful because the CI lower limit 'exceeded' the 5.41-point MCID, yet the reported lower limit (5.18) is below 5.41; only the point estimate exceeds it, so this statement was not adopted as a claim. Key nuance absent from the abstract: most trials were supplementation designs (CR + digital vs CR), and in dose-matched trials pooled effects for most outcomes were close to null or small (between-subgroup differences significant for pain P=.009 and ROM P=.003), so benefits may partly come from extra treatment dose. Reporting inconsistencies in the full text: the WOMAC results paragraph duplicates the ROM paragraph (IVT vs CR WOMAC MD -11.00, 95% CI -19.03 to -2.97 is given only in the Discussion), and the VRT TUG CI is printed as -8.65 to 0.95 in Results and -8.65 to -0.95 in the Discussion. Safety: 17/36 trials reported a safety outcome, not pooled; no clear high safety risk but insufficient evidence. Design matches the abstract (NMA of RCTs), evidence level 5 unchanged.",
+  "full_text_flag": "Full text shows that most trials added the digital intervention on top of conventional rehabilitation and that in dose-matched trials the effects were close to null or small (with ROM gains below the MCID), so the benefits may reflect extra rehabilitation dose rather than the digital technology itself.",
+  "full_text_checked": {
+    "date": "2026-12-08",
+    "source": "PMC13762687"
+  }
 }

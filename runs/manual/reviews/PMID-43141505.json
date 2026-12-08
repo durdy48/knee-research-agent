@@ -1,14 +1,17 @@
 {
   "study_type": "Meta-analysis",
   "evidence_level": 3,
-  "primary_findings": "Across eight studies (182 knees) with at least 2-year follow-up, AMIC for isolated patellofemoral cartilage defects was associated with statistically significant improvements in KOOS pain, symptoms, ADL and QOL, with pain, symptoms, ADL, Kujala and VAS pain improvements exceeding MCID thresholds; reported failure rates ranged from 4% to 12.9%.",
+  "primary_findings": "Across eight studies (182 knees; seven case series and one prospective cohort; mean follow-up 24 to 69.6 months) of AMIC with a ChondroGide collagen membrane for isolated ICRS/Outerbridge grade III-IV patellofemoral cartilage defects (mean age 27.9 to 45.1 years), pooled within-patient pre-post changes improved significantly for KOOS pain (MD +36.50), symptoms (+31.00), ADL (+36.56) and QOL (+33.56, very wide CI), Kujala (+16.94), Tegner (+0.67) and pain VAS (-4.17), each pooled from 3-4 studies (48-88 patients); KOOS sports did not improve significantly. Gains exceeded the authors' MCID thresholds, but the authors state this cannot be read as treatment efficacy in uncontrolled pre-post studies and that certainty about the true effect is low. Only two studies reported failure, with different definitions (1/27 clinical failure, 3.7%; 4/31 revisions, 12.9%), so true failure rates cannot be reliably estimated; MRI findings were heterogeneous and did not consistently parallel clinical scores.",
   "main_limitations": [
-    "Predominantly uncontrolled, non-comparative studies.",
-    "Small total sample (182 knees in eight studies).",
-    "MRI findings heterogeneous.",
-    "Short-to-mid-term follow-up (minimum 2 years).",
-    "Review based on the abstract only.",
-    "Systematic review/meta-analysis pooling mostly non-randomised studies: evidence level set to 3 (KRA scale reserves 5 for syntheses of RCTs)."
+    "Uncontrolled, single-arm evidence: seven of eight studies are case series compared with preoperative baseline and there is no randomised or comparative control; the authors state effect sizes are almost certainly inflated (natural history, physical therapy, regression to the mean, Hawthorne effect) and results show association, not efficacy.",
+    "Each pooled outcome draws on only 3-4 studies (48-88 patients) out of 182 knees; IKDC and Lysholm could not be pooled.",
+    "Substantial statistical heterogeneity (KOOS pain I2 = 62%, symptoms 77%, sports 96%, QOL 95%, Kujala 66%) from differing age, defect size (2.0-4.5 cm2), patellar plus trochlear lesions, open vs dry arthroscopic technique, fixation and rehabilitation.",
+    "Publication bias could not be formally assessed (< 10 studies per outcome), so selective reporting favouring positive outcomes is possible.",
+    "Failure definitions differed and most studies did not report reoperations or failures; true failure rates cannot be reliably estimated. Adverse events and return to sport rarely and inconsistently reported.",
+    "MRI outcomes inconsistently reported and often descriptive.",
+    "Short-to-mid-term follow-up only (mean 24 to 69.6 months); long-term durability uncertain. Concomitant procedures not fully reported in some studies.",
+    "Population is focal grade III-IV patellofemoral cartilage defects in relatively young patients, not established knee osteoarthritis.",
+    "Systematic review/meta-analysis pooling non-randomised studies (MINORS fair to good): evidence level set to 3 (KRA scale reserves 5 for syntheses of RCTs)."
   ],
   "contradicts_existing": null,
   "reinforces_existing": null,
@@ -18,16 +21,22 @@
   ],
   "claims": [
     {
-      "text": "AMIC for isolated patellofemoral cartilage defects is associated with clinically meaningful short-to-mid-term improvements in pain, symptoms and activities of daily living.",
-      "supporting_data": "Statistically significant improvements in KOOS pain, symptoms, ADL and QOL; improvements in KOOS pain, symptoms, ADL, Kujala and VAS pain exceeded MCID thresholds (8 studies, 182 knees, >=2-year follow-up); evidence predominantly uncontrolled.",
-      "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "text": "AMIC for isolated patellofemoral cartilage defects is associated with short-to-mid-term pre-post improvements in pain, symptoms and activities of daily living that exceed MCID thresholds, but in uncontrolled studies this shows association rather than treatment efficacy.",
+      "supporting_data": "Pooled pre-post MD (3 studies, 88 patients): KOOS pain +36.50 (95% CI 25.26-47.74; P < 0.00001; I2 = 62%), KOOS symptoms +31.00 (95% CI 16.86-45.14; P < 0.00001; I2 = 77%), KOOS ADL +36.56 (95% CI 31.54-41.58; P < 0.00001; I2 = 22%); Kujala +16.94 (95% CI 7.73-26.16; P = 0.0003; 4 studies, 69 patients); pain VAS -4.17 (95% CI -4.97 to -3.37; P < 0.00001; 3 studies, 48 patients). MCID thresholds used: KOOS pain 9.0, symptoms 10.8, ADL 10.0, Kujala 9.1, VAS 1.5. KOOS QOL +33.56 (95% CI 2.55-64.56; P = 0.03); KOOS sports +32.48 (95% CI -6.28 to 71.24; P = 0.10, not significant). Mean follow-up 24 to 69.6 months; seven of eight studies are uncontrolled case series.",
+      "evidence_level": 3,
+      "needs_full_text_confirmation": false
     },
     {
-      "text": "Reported failure rates after AMIC for patellofemoral cartilage defects range from 4% to 12.9%.",
-      "supporting_data": "Reported failure rates ranged from 4% to 12.9%; MRI findings were heterogeneous.",
-      "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "text": "Only two studies reported failure after AMIC for patellofemoral cartilage defects, with different definitions (3.7% clinical failure; 12.9% revision), so true failure rates cannot be reliably estimated.",
+      "supporting_data": "Migliorini et al.: 1/27 knees (3.7%; tabulated as 4%) clinical failure without revision, defined as persistent pain affecting quality of life and limiting recreational activity. Waltenspul et al.: 4/31 knees (12.9%) surgical revisions at a mean of 21 +/- 14.1 months, failure defined as persistent pain requiring revision or > 25% graft failure. No other included study explicitly reported revisions, reoperations or clinical failures.",
+      "evidence_level": 3,
+      "needs_full_text_confirmation": false
     }
-  ]
+  ],
+  "ai_review_notes": "Full text (PMC13835149) checked. Claim 1 corrected: the pooled KOOS/Kujala/VAS gains come from 3-4 studies (48-88 patients), not all 8 studies/182 knees. The authors state that exceeding an MCID in uncontrolled pre-post studies cannot be read as proof of efficacy, so the claim now says association, not 'clinically meaningful' benefit. KOOS QOL is significant but its CI is very wide; KOOS sports was not significant. Claim 2 corrected: the '4% to 12.9%' range is two studies with different failure definitions (1/27 = 3.7% clinical failure, 4/31 = 12.9% revisions); the authors say true failure rates cannot be reliably estimated. Per-claim evidence_level corrected from 5 to 3 to match the top-level level and the confirmed design (seven case series plus one prospective cohort, no RCTs). Limitations replaced with those the full text states; 'Review based on the abstract only' removed. Population is focal grade III-IV patellofemoral defects (mean age 27.9-45.1), not osteoarthritis.",
+  "full_text_flag": "Full text shows the pooled pain/function gains come from only 3-4 uncontrolled case-series studies (48-88 patients), the authors state exceeding MCID here is not evidence of efficacy and failure rates cannot be reliably estimated, so the paper supports AMIC benefit for patellofemoral defects more weakly than the abstract suggests.",
+  "full_text_checked": {
+    "date": "2026-12-08",
+    "source": "PMC13835149"
+  }
 }

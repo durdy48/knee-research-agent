@@ -1,0 +1,12 @@
+{
+  "run_id": "RUN-0006",
+  "status": "completed",
+  "areas": 7,
+  "topics_updated": 0,
+  "total_deltas": 0,
+  "discovery": {
+    "papers": 35,
+    "trials": 57,
+    "packages": 0
+  }
+}

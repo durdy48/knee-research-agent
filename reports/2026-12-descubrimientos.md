@@ -2,7 +2,7 @@
 
 > **Esto son candidatos, no conocimiento.** Son publicaciones y ensayos recién aparecidos en las fuentes. Ninguno cambia tus temas hasta que se revisa, pasa los Quality Gates y se consolida. KRA no diagnostica ni prescribe: cualquier decisión, con tu especialista.
 
-_Ventana: 2026-11-08 → 2026-12-08 · Fuentes: PubMed (NCBI E-utilities), ClinicalTrials.gov (API v2) · Generado: 2026-12-08T20:32:38_
+_Ventana: 2026-11-08 → 2026-12-08 · Fuentes: PubMed (NCBI E-utilities), ClinicalTrials.gov (API v2) · Generado: 2026-12-08T20:44:20_
 
 ## Resumen
 
@@ -907,22 +907,6 @@ _Ordenadas por diseño del estudio (metaanálisis y revisiones primero). Las est
 - Los ensayos muestran **qué se está investigando ahora**; no son evidencia hasta que publiquen resultados.
 - Posibles preguntas para tu especialista: *¿alguno de estos ensayos encaja con mi caso?* · *¿hay algún centro cercano que participe?*
 - Para seguir un ensayo y que KRA te avise si cambia de estado o publica resultados: `./kra watch NCT…` (tu lista es privada y no sale de tu ordenador).
-
-## Incidencias de las fuentes
-
-- PubMed [PRP]: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
-- ClinicalTrials.gov [PRP]: GET https://clinicaltrials.gov/api/v2/studies failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
-- PubMed [Mesenchymal Stem Cells]: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
-- ClinicalTrials.gov [Mesenchymal Stem Cells]: GET https://clinicaltrials.gov/api/v2/studies failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
-- PubMed [Cartilage Regeneration]: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
-- ClinicalTrials.gov [Cartilage Regeneration]: GET https://clinicaltrials.gov/api/v2/studies failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
-- PubMed [Meniscus Repair / Scaffold]: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
-- ClinicalTrials.gov [Meniscus Repair / Scaffold]: GET https://clinicaltrials.gov/api/v2/studies failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
-- PubMed [Exercise & Rehabilitation]: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
-- ClinicalTrials.gov [Exercise & Rehabilitation]: GET https://clinicaltrials.gov/api/v2/studies failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
-- PubMed [Early Knee Osteoarthritis]: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
-- ClinicalTrials.gov [Early Knee Osteoarthritis]: GET https://clinicaltrials.gov/api/v2/studies failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
-- PubMed [Clinical Guidelines & Systematic Reviews]: GET https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi failed: <urlopen error Tunnel connection failed: 403 host is not on the allow list>
 
 ---
 

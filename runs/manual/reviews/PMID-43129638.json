@@ -1,11 +1,16 @@
 {
   "study_type": "Systematic Review",
   "evidence_level": 3,
-  "primary_findings": "Across 11 publications (701 knees), greater valgus correction after high tibial osteotomy did not consistently improve medial meniscus posterior root healing, whether or not the root was repaired; residual medial mechanical-axis position was associated with nonhealing in one adjusted study.",
+  "primary_findings": "Across 11 publications (701 knees: 340 with root repair, 361 without; potential cohort overlap), one randomised alignment-target comparison and 10 observational analyses, greater valgus correction after high tibial osteotomy did not consistently improve structural medial meniscus posterior root healing (all assessed by second-look arthroscopy). After root repair, no consistent additional healing benefit of greater valgus or Fujisawa-range correction was shown; one small unadjusted, BMI-confounded cohort favoured greater valgus. In unrepaired roots, the only RCT found no healing advantage of Fujisawa-target over neutral correction (16/52 vs 13/46; p = 0.786), while observational findings were mixed. Residual medial mechanical-axis position (WBL ratio < 50%) predicted nonhealing in one adjusted mixed cohort (OR 24.51; 95% CI 1.64-367.37), with a wide CI. Neither greater valgus correction nor structural healing was consistently associated with better short- to midterm function. No meta-analysis; the authors conclude no universal alignment target or cutoff is established.",
   "main_limitations": [
-    "Narrative synthesis because alignment and healing measures differed",
-    "Most nonrandomized studies at high or very high risk of bias; level set to 3 (abstract states Level IV, review of Level II-IV studies)",
-    "Abstract only reviewed"
+    "Narrative synthesis (SWiM) without meta-analysis because alignment definitions (assigned target, achieved position, correction magnitude, post hoc comparison), root management and healing classifications differed.",
+    "Of the 10 nonrandomized analyses (ROBINS-E), seven were at high risk of bias, one at very high risk and two had some concerns; the single RCT (RoB 2) had some concerns. Many analyses were unadjusted.",
+    "The only randomised alignment-target comparison evaluated unrepaired roots; no randomised study compared alignment targets after concomitant repair, and no study formally tested whether root management modified the alignment-healing association (repaired vs unrepaired differences are hypothesis-generating).",
+    "Healing assessed in selected second-look arthroscopy cohorts, often at implant removal, limiting generalisability; achieved alignment is susceptible to confounding by baseline deformity and treatment factors; differing repair techniques (all-inside, transtibial pullout, suture anchor) may confound.",
+    "Possible cohort overlap (two Dong reports; Yanagisawa and Omae), so publications are not fully independent.",
+    "The WBL ratio < 50% association comes from a single study with an imprecise estimate (95% CI 1.64-367.37) and does not establish a generalisable threshold.",
+    "Requiring an explicit alignment-healing analysis may have excluded studies measuring both variables, making the evidence base sensitive to selective analysis and reporting; graft-based root reconstructions excluded; follow-up generally insufficient to assess long-term joint preservation.",
+    "Evidence level set to 3 (authors: Level IV, systematic review of Level II-IV studies; synthesis of mostly nonrandomized studies)."
   ],
   "contradicts_existing": null,
   "reinforces_existing": null,
@@ -18,21 +23,26 @@
   "claims": [
     {
       "text": "After medial meniscus posterior root repair with high tibial osteotomy, greater valgus correction shows no consistent additional healing benefit.",
-      "supporting_data": "After root repair, greater valgus or Fujisawa-range correction showed no consistent additional healing benefit; one small unadjusted cohort favoured greater valgus (11 publications, 340 repaired knees).",
+      "supporting_data": "Repaired roots: Choi et al. complete healing 35% (alignment >= 62%, n = 20) vs 20% (< 62%, n = 20), overall healing distribution not significantly different; Dong et al. Fujisawa (n = 38) vs neutral (n = 44): root width 3.11 vs 3.00 (p = 0.701), stability 2.92 vs 3.05 (p = 0.607), synovial coverage 1.50 vs 1.48 (p = 0.872); Yanagisawa et al. (n = 22) healed vs failed %MA 58.7% vs 62.0% (p = 0.52); Omae et al. (n = 88) %MA 61.8% vs 60.5% (p = 0.389). Only Jing et al. (n = 27, unadjusted, very high risk of bias) favoured greater valgus: WBLR 66.10% vs 57.51% (p = 0.008), with BMI 23.58 vs 29.58 kg/m2 (p = 0.005).",
       "evidence_level": 3,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
       "text": "For unrepaired medial meniscus posterior roots, greater valgus correction did not demonstrate a healing advantage in a randomised target comparison.",
-      "supporting_data": "Among unrepaired roots observational findings were mixed, and the randomised Fujisawa-versus-neutral target comparison did not establish a healing advantage for greater valgus correction.",
+      "supporting_data": "Lin et al. RCT (102 randomised, 98 analysed; RoB 2 some concerns): healing 16/52 (30.8%) with Fujisawa-target (60%-62.5%) vs 13/46 (28.3%) with neutral-target (50%-55%) correction (p = 0.786); final Lysholm (88.7 vs 87.9; p = 0.205) and HSS (84.4 vs 85.6; p = 0.084) did not differ. Observational findings were mixed: Choi et al. (complete healing 16.7% vs 4.5%; p = 0.03) and Dong et al. (root width 3.12 vs 2.49, p = 0.026; stability 3.06 vs 2.49, p = 0.039; synovial coverage p = 0.906) favoured greater valgus, whereas Nha et al. (median WBL 65% vs 65%; p = 0.68) and Lee et al. (p = 0.20) found no association.",
       "evidence_level": 3,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
       "text": "Residual medial mechanical-axis position after high tibial osteotomy may be associated with nonhealing of the medial meniscus posterior root.",
-      "supporting_data": "Weight-bearing-line ratio below 50% was associated with nonhealing in one adjusted study (odds ratio 24.51; 95% CI 1.64-367.37).",
+      "supporting_data": "Lee et al. (n = 57, mixed repaired n = 25 / unrepaired n = 32; multivariable logistic regression; ROBINS-E some concerns): postoperative WBL ratio < 50% independently predicted nonhealing (OR 24.51; 95% CI 1.64-367.37; p = 0.021), whereas WBL ratio > 70% did not (OR 4.72; 95% CI 0.55-40.16; p = 0.156). The authors note the estimate is imprecise, single-study, and does not establish a generalisable threshold.",
       "evidence_level": 3,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     }
-  ]
+  ],
+  "ai_review_notes": "Full text (PMC13825408) confirmed all three claims; supporting_data now cites the study-level results from the Results and Table 2. Claim 1's former supporting_data '(11 publications, 340 repaired knees)' was imprecise: 340 is the repaired-knee total across all 11 publications, including mixed cohorts; it now cites the repaired-root analyses (Choi, Dong, Yanagisawa, Omae, Jing). Claim 3 now states it comes from a single mixed-cohort study with an imprecise estimate. All healing was assessed by second-look arthroscopy. The authors find that avoiding residual varus may matter more than a specific valgus target, and that neither alignment nor structural healing was consistently linked to better short- to midterm function. Limitations replaced with those the full text states; 'Abstract only reviewed' removed. Evidence level 3 unchanged (systematic review of mostly nonrandomized studies, one RCT).",
+  "full_text_checked": {
+    "date": "2026-12-08",
+    "source": "PMC13825408"
+  }
 }

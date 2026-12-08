@@ -1,14 +1,16 @@
 {
   "study_type": "Systematic Review",
   "evidence_level": 3,
-  "primary_findings": "In five studies of 519 professional athletes undergoing ACL reconstruction, concomitant meniscal injuries were highly prevalent (59%-86%) and meniscal repair was favoured; medial repairs showed higher failure and secondary meniscectomy rates than lateral repairs, especially with all-inside techniques, and repair did not appear to compromise return to sport.",
+  "primary_findings": "In a PRISMA systematic review (PubMed only, PROSPERO-registered) of five retrospective studies (519 professional athletes, 18% female, weighted mean age 23.7) undergoing ACL reconstruction, summarised descriptively without meta-analysis, concomitant meniscal injuries were highly prevalent (59%-86%) and meniscal repair was favoured; medial repairs failed more often than lateral repairs (15.4% vs 5.0% in one cohort), especially with all-inside techniques (cumulative all-inside medial failure 42%/53%/63% at 1/2/5 years in another), and in the one study comparing them, return to play was 85.7% after repair vs 53.8% after meniscectomy. The authors regard the conclusions as hypothesis-generating.",
   "main_limitations": [
-    "Only five included studies (519 patients), all non-randomized; the authors cite retrospective designs and heterogeneity.",
-    "Single database searched (PubMed).",
+    "Only five included studies (519 patients), all retrospective (four cohorts, one case series) with no randomized trials; susceptible to selection bias, confounding and incomplete outcome reporting.",
+    "Heterogeneity across populations, surgical techniques, sports and follow-up precluded formal quantitative synthesis (no meta-analysis); findings summarised descriptively and regarded by the authors as hypothesis-generating.",
+    "Single database searched (PubMed), English-language reports only.",
     "Population limited to professional athletes undergoing ACL reconstruction, not knee osteoarthritis.",
-    "Variable rehabilitation protocols across studies.",
-    "Review based on the abstract only.",
-    "Systematic review/meta-analysis pooling mostly non-randomised studies: evidence level set to 3 (KRA scale reserves 5 for syntheses of RCTs)."
+    "Variable rehabilitation protocols across studies; the success of the ACL reconstruction itself, which also drives return to sport, was not a focus of the included studies.",
+    "Key comparisons rest on single studies with small subgroups (e.g. return to play after repair n=9 vs meniscectomy n=15 in one cohort).",
+    "Internal inconsistency in reporting: the screening text says six studies were included while the results analyse five.",
+    "Systematic review of non-randomised studies: evidence level set to 3 (KRA scale reserves 5 for syntheses of RCTs)."
   ],
   "contradicts_existing": null,
   "reinforces_existing": null,
@@ -19,21 +21,26 @@
   "claims": [
     {
       "text": "Concomitant meniscal injuries are highly prevalent in professional athletes undergoing ACL reconstruction.",
-      "supporting_data": "Across cohorts, reported meniscal injury rates ranged from 59% to 86% (5 studies, 519 patients).",
-      "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "supporting_data": "5 studies, 519 patients: meniscal injury rates ranged from 59% to 86% (An et al. 85.2%, n=196; Farinelli et al. 86% soccer vs 68% skiers, n=80; Longstaffe et al. 59%, n=44; Borque et al. medial 91%, lateral 52%, n=170). The authors note these rates overlap with the range reported for the general ACL population (21-64%).",
+      "evidence_level": 3,
+      "needs_full_text_confirmation": false
     },
     {
       "text": "In athletes undergoing ACL reconstruction, medial meniscal repairs showed higher failure and secondary meniscectomy rates than lateral repairs, particularly with all-inside techniques.",
-      "supporting_data": "Medial meniscal tears demonstrated higher failure and secondary meniscectomy rates than lateral tears, especially when repaired with all-inside techniques, whereas inside-out and suture-hook techniques appeared more favorable for medial-sided pathology.",
-      "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "supporting_data": "An et al. (n=196): failure 15.4% medial vs 5.0% lateral; 5-year meniscectomy-free survival 85.6% medial vs 95.5% lateral. Borque et al. (n=170): all-inside medial repairs failed at about 8 times the rate of all-inside lateral repairs (cumulative all-inside medial failure 42%, 53% and 63% at 1, 2 and 5 years), whereas inside-out medial repairs did not differ significantly from all-inside lateral repairs. An et al. suggested suture-hook repair may be preferable for medial ramp lesions (84.6% of medial tears). Retrospective cohorts; descriptive synthesis.",
+      "evidence_level": 3,
+      "needs_full_text_confirmation": false
     },
     {
-      "text": "Meniscal repair at the time of ACL reconstruction did not appear to compromise return to sport in performance athletes.",
-      "supporting_data": "Despite variability in rehabilitation protocols, meniscal repair did not appear to compromise return-to-sport and may support longer athletic career longevity compared with meniscectomy.",
-      "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "text": "Meniscal repair at the time of ACL reconstruction did not appear to compromise return to sport in performance athletes compared with meniscectomy, on limited data.",
+      "supporting_data": "Longstaffe et al. (n=44, minimum 1 year): return to play 85.7% after repair (n=9) vs 53.8% after meniscectomy (n=15); meniscal injury overall was associated with lower return to play (61.5% vs 82.4%) and shorter careers (2.3 vs 3.9 seasons), and repair with longer post-injury careers than meniscectomy. Alvarez-Diaz et al. (n=29, all-inside repair): 86.6% returned to the same level, 33% still competing at 5 years. Rehabilitation protocols varied.",
+      "evidence_level": 3,
+      "needs_full_text_confirmation": false
     }
-  ]
+  ],
+  "ai_review_notes": "Full text (PMC13743889) confirmed all three claims with study-level numbers. Per-claim evidence levels corrected from 5 to 3 to match the top-level level: the full text confirms the five included studies are all retrospective (four cohorts, one case series), with no RCTs and no meta-analysis (heterogeneity precluded quantitative synthesis), so level 5 does not apply; the design itself is as the abstract described. Claim 3 narrowed to 'compared with meniscectomy, on limited data' because the only direct comparison is a single cohort with 9 repairs vs 15 meniscectomies. Limitation about pooling corrected (no meta-analysis was performed). Noted reporting inconsistencies: six vs five included studies, and Alvarez-Diaz described as both cohort and case series.",
+  "full_text_checked": {
+    "date": "2026-12-08",
+    "source": "PMC13743889"
+  }
 }

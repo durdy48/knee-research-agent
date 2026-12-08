@@ -1,12 +1,16 @@
 {
   "study_type": "Randomized Controlled Trial",
   "evidence_level": 4,
-  "primary_findings": "In a randomized crossover study of 40 adults with knee OA, intermittent local vastus medialis vibration during sit-to-stand exercise produced smaller immediate knee joint position sense errors than continuous vibration, which elicited larger hemodynamic responses.",
+  "primary_findings": "In a randomized crossover study of 40 adults with knee OA (both protocols on the same day, 20-min washout), intermittent 30 Hz vastus medialis vibration during a 120-s sit-to-stand exercise produced smaller immediate knee joint position sense errors than continuous vibration at 20°, 40° and 60°, whereas continuous vibration elicited larger prefrontal total hemoglobin and muscle oxygenated/total hemoglobin responses. Knee extensor strength increased from baseline after both protocols without a difference between them, functional mobility (5xSTS, TUG) showed no significant pairwise differences, and no adverse events were reported. The protocols differed in both vibration timing and total vibration-on time (80 s vs 120 s).",
   "main_limitations": [
-    "Crossover design measuring only immediate responses after a single 120-s session",
-    "Small sample (n=40)",
-    "Surrogate outcomes (joint position sense, NIRS hemodynamics); no pain or function outcomes",
-    "Abstract only reviewed"
+    "Single-session crossover measuring only immediate responses; longer-term effects and transfer to daily activities were not evaluated.",
+    "No placebo: no exercise-only or sham condition, so changes from baseline cannot be attributed specifically to vibration.",
+    "Assessor and treating physical therapist were not blinded to protocol (signal analyst blinded to sequence only).",
+    "Protocols differed in both vibration timing and total vibration duration (80 s vs 120 s), so differences cannot be attributed to timing alone.",
+    "Both protocols on the same day with a 20-min washout and no repeated baseline before the second protocol; residual carryover cannot be excluded and period effects were suggested for muscle HbO2, muscle tHb and TUG.",
+    "Small sample (n=40; JPS and NIRS analyses n=35 each) with complete-case analysis and no imputation.",
+    "Surrogate outcomes (joint position sense, NIRS hemodynamics); clinical importance of the JPS differences is uncertain because no validated minimal clinically important difference (MCID) or protocol-specific measurement error was available.",
+    "Laboratory-assembled vibration device; NIRS may include motion artifacts or superficial tissue contributions."
   ],
   "contradicts_existing": null,
   "reinforces_existing": null,
@@ -17,15 +21,20 @@
   "claims": [
     {
       "text": "In knee osteoarthritis, intermittent local muscle vibration during sit-to-stand exercise produces smaller immediate knee joint position sense errors than continuous vibration.",
-      "supporting_data": "JPS errors intermittent vs continuous: 1.96° vs 2.87° at 20°, 2.17° vs 3.20° at 40°, 2.78° vs 4.72° at 60° of flexion; all p ≤ 0.019.",
+      "supporting_data": "Randomized crossover (1:1 sequence, 20/20), JPS analysis n=35, assessed immediately after a single 120-s session. JPS errors intermittent vs continuous: 1.96° vs 2.87° at 20° (p = 0.017), 2.17° vs 3.20° at 40° (p = 0.019), 2.78° vs 4.72° at 60° (p < 0.001), Bonferroni-adjusted; supported by period-adjusted sensitivity analyses (Holm). Versus baseline, errors were lower after intermittent vibration at all angles and after continuous vibration at 40° and 60° but not 20° (p = 1.000). Protocols differed in timing and total vibration-on time (80 s vs 120 s).",
       "evidence_level": 4,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
-      "text": "Continuous local muscle vibration elicits larger prefrontal and muscle hemodynamic responses than intermittent vibration.",
-      "supporting_data": "Prefrontal total hemoglobin 0.23 vs 0.66 μM (p < 0.001), muscle oxygenated hemoglobin 2.32 vs 5.53 μM (p = 0.003), muscle total hemoglobin 2.59 vs 6.13 μM (p = 0.004), intermittent vs continuous.",
+      "text": "Continuous local muscle vibration elicits larger prefrontal total hemoglobin and muscle oxygenated/total hemoglobin responses than intermittent vibration, without a difference in muscle deoxygenated hemoglobin.",
+      "supporting_data": "NIRS, n=35 per analysis, intermittent vs continuous: prefrontal tHb change during JPS testing 0.23 ± 0.43 vs 0.66 ± 0.58 μM (p < 0.001); vastus medialis HbO2 2.32 ± 2.98 vs 5.53 ± 6.02 μM (p = 0.003), tHb 2.59 ± 3.42 vs 6.13 ± 6.66 μM (p = 0.004), HHb 0.25 ± 1.00 vs 0.58 ± 1.66 μM (p = 0.802). Authors: these responses do not demonstrate improved perfusion or neural efficiency.",
       "evidence_level": 4,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     }
-  ]
+  ],
+  "ai_review_notes": "Full text (PMC13808405) confirmed both claims; supporting_data now cites exact values with SDs, per-angle p values and analysed n (35). Claim 2 text refined faithfully: the muscle HHb change did not differ between protocols (p = 0.802), so 'larger muscle hemodynamic responses' applies to HbO2 and tHb only. Added from the full text: strength increased from baseline after both protocols (16.66 ± 4.64 kg to 18.02 ± 5.62 and 17.73 ± 5.01 kg; p = 0.003 and 0.027) with no between-protocol difference (p = 1.000); no significant pairwise 5xSTS or TUG differences; no adverse events. Limitations updated (no exercise-only/sham condition, unblinded assessor and therapist, timing confounded with total vibration duration, same-day crossover without repeated baseline). Randomized crossover design matches the abstract; evidence level 4 unchanged.",
+  "full_text_checked": {
+    "date": "2026-12-08",
+    "source": "PMC13808405"
+  }
 }

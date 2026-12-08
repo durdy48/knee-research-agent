@@ -1,13 +1,15 @@
 {
   "study_type": "Systematic Review",
   "evidence_level": 2,
-  "primary_findings": "Across 17 studies (493 patients) with ICRS grade III-IV knee cartilage defects, minced cartilage implantation was associated with improvements in IKDC, VAS pain and KOOS, MOCART scores from the low 50s to mid-80s, and complication rates of 0-14% at 12 months and 0-8% at 24 months. Comparisons with microfracture were mixed at 12 months, with numerically higher IKDC at >=24 months.",
+  "primary_findings": "Across 17 studies (493 patients) with ICRS grade III-IV knee cartilage defects (2 RCTs, 1 Level II, 5 Level III and 9 Level IV case series), minced cartilage implantation was associated with improvements in IKDC, VAS pain and KOOS, MOCART scores from the low 50s to mid-80s, and complication rates of 0-14% at 12 months and 0-8% at 24 months. Comparisons with microfracture were mixed at 12 months, with numerically higher IKDC at >=24 months; the authors state the evidence is insufficient to establish relative effectiveness versus microfracture, MACI or AMIC, and no study reported the proportion of patients reaching the MCID.",
   "main_limitations": [
-    "Descriptive synthesis of study-level data without pooled estimates.",
-    "Included studies range from Level I to IV; authors rate the review Level IV (mapped here to KRA level 2).",
-    "Short- to midterm follow-up (12 to 60 months).",
-    "Comparisons with microfracture are descriptive and mixed, not statistically pooled.",
-    "Abstract-only review."
+    "Descriptive synthesis of study-level data without pooled estimates (clinical and methodological heterogeneity precluded pooling and subgroup analyses).",
+    "Predominantly nonrandomized studies and case series (2 RCTs, 1 Level II, 5 Level III, 9 Level IV); authors rate the review Level IV (mapped here to KRA level 2). Improvements within uncontrolled cohorts cannot be attributed exclusively to MCI (rehabilitation, concomitant procedures, regression to the mean).",
+    "Short- to midterm follow-up (12 to 60 months); long-term durability unknown.",
+    "No included study reported the proportion of patients achieving the MCID, PASS or SCB, so patient-level clinical significance could not be determined.",
+    "Comparisons with microfracture (4 studies), MACI (2) and AMIC (2) are few, descriptive and mixed, not statistically pooled; no study compared MOCART between MCI and microfracture.",
+    "Substantial heterogeneity in surgical technique (scaffold use 7/17, biologic augmentation 9/17, harvest, fixation); the effect of individual technical components could not be evaluated.",
+    "Complication reporting was inconsistent with variable definitions and many zero-event studies, raising the possibility of underreporting."
   ],
   "contradicts_existing": null,
   "reinforces_existing": null,
@@ -19,22 +21,27 @@
   ],
   "claims": [
     {
-      "text": "Minced cartilage implantation for knee cartilage defects is associated with improvements in knee function and pain at short- to midterm follow-up.",
-      "supporting_data": "17 studies, 493 patients (ICRS III-IV, defects 2.53-4.5 cm2): IKDC improved 21.6-40.8 points at 12 months and 19.7-43.9 at >=24 months; VAS pain improved from 3.5-7.2 preoperatively to 0.6-2.5.",
+      "text": "Minced cartilage implantation for knee cartilage defects is associated with improvements in knee function and pain at short- to midterm follow-up, although patient-level clinical significance (MCID) was not reported by any included study.",
+      "supporting_data": "17 studies, 493 patients (ICRS grade III or greater, mean defects 2.53-4.5 cm2, follow-up 12-60 months). IKDC: 7 studies at 12 months, all improved, mean changes 21.6 to 40.8 points; 6 studies at >=24 months, 19.7 to 43.9 points. VAS pain: 6 studies at ~12 months, reductions 1.3 to 6.1 points; 8 studies at >=24 months, reductions 1.4 to 6.0 points (from 3.5-7.2 preoperatively to 0.6-2.5). KOOS total: 3 studies at ~12 months, +10.9 to +25.7; 4 studies at >=24 months, +12.5 to +26.2. Study-level estimates, not pooled; no study reported MCID, PASS or SCB achievement.",
       "evidence_level": 2,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
-      "text": "Minced cartilage implantation shows low reported complication rates at short-term follow-up.",
-      "supporting_data": "Complication rates ranged from 0% to 14% at 12 months and 0% to 8% at 24 months.",
+      "text": "Minced cartilage implantation shows low reported complication rates at short-term follow-up, but inconsistent reporting means the procedure-specific risk is not established.",
+      "supporting_data": "12/17 studies explicitly reported complications: 0% to 14% at 12 months, 0% to 8% at 24 months, 0% to 14% beyond 24 months (not pooled). Reported complications: graft hypertrophy (n = 7), delayed wound healing (n = 5), surgery-related complications (n = 7); reoperations: graft hypertrophy treatment (n = 4), revision cartilage procedures (n = 3), debridement for infection (n = 2), conversion to mini-endoprosthesis (n = 1). Versus microfracture: Hax et al. 2/30 vs 3/30 (P = .90); 2 studies no events in either group.",
       "evidence_level": 2,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
       "text": "Comparative evidence of minced cartilage implantation versus microfracture is mixed and not pooled.",
-      "supporting_data": "Comparative studies with microfracture displayed mixed findings of functional scores at 12 months and numerically higher IKDC scores at >=24 months; outcomes summarized descriptively without pooled estimates.",
+      "supporting_data": "4 studies compared IKDC for MCI vs microfracture. At 12 months, 3 studies: between-group differences -1.5 to 16.1 points (1 favored MCI, 2 no statistically significant difference). At >=24 months, 3 studies: differences 2.6 to 23.5 points favoring MCI (2 statistically significant, 1 not). Authors: the limited number and heterogeneity of studies preclude conclusions regarding comparative superiority.",
       "evidence_level": 2,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     }
-  ]
+  ],
+  "ai_review_notes": "Full text (PMC13755706) confirmed all three claims. Claim 1 enriched with study counts per timepoint, the body's VAS reduction ranges (1.3-6.1 at ~12 months; 1.4-6.0 at >=24 months) and KOOS totals, and qualified because no included study reported MCID/PASS/SCB achievement (authors: changes are study-level mean improvements, not confirmation of patient-level clinical benefit). Claim 2 enriched with complication/reoperation counts and qualified: authors state the data do not establish the procedure-specific risk of complications or graft failure. Claim 3 enriched with the per-timepoint IKDC differences and significance counts. Included studies: 2 RCTs (low risk of bias), 1 Level II, 5 Level III, 9 Level IV; MINORS 9-12/16 for noncomparative and 19-20/24 for comparative studies. Design matches the abstract (systematic review of Level I-IV studies, no pooling), so evidence level 2 kept unchanged. MCI vs MACI and vs AMIC comparisons (2 studies each) were inconsistent with no consistent advantage.",
+  "full_text_checked": {
+    "date": "2026-12-08",
+    "source": "PMC13755706"
+  }
 }

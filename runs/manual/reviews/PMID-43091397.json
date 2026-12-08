@@ -1,14 +1,17 @@
 {
   "study_type": "Systematic Review",
   "evidence_level": 3,
-  "primary_findings": "Across 15 comparative studies (6 randomized; 630 patients), the evidence that augmenting marrow stimulation improves function over isolated marrow stimulation was inconsistent and augment-specific: collagen I/III membranes may improve patient-reported function and cellular/autologous tissue products may improve pain (low certainty), while effects on structure, reoperation and safety are very uncertain.",
+  "primary_findings": "Across 15 comparative studies (6 randomized, 9 non-randomized; 630 patients; follow-up 12 months to 10 years) synthesized without meta-analysis, the point estimate for function favored augmenting marrow stimulation in most studies with a determinable direction, but this exploratory cross-category signal was not robust and clinically important IKDC differences occurred only in non-randomized cohorts. Effects were augment-specific: type I/III collagen membranes may improve patient-reported function and cellular or autologous tissue products (chiefly adipose-derived) may improve pain and symptoms (low certainty); effects on structure, further surgery and safety are very uncertain.",
   "main_limitations": [
-    "Mixed randomized and non-randomized studies; no meta-analysis (SWiM synthesis by effect direction).",
-    "Low to very low GRADE certainty.",
-    "PROSPERO registration was retrospective.",
-    "Harms inconsistently reported and few reoperation events.",
-    "Review based on the abstract only.",
-    "Systematic review/meta-analysis pooling mostly non-randomised studies: evidence level set to 3 (KRA scale reserves 5 for syntheses of RCTs)."
+    "Mixed randomized (6) and non-randomized (9) comparative studies; no meta-analysis (SWiM synthesis by effect direction with exploratory sign tests that weight studies equally irrespective of size, design or product).",
+    "Low to very low GRADE certainty; no outcome reached moderate or high certainty.",
+    "PROSPERO registration was retrospective (after search and screening had begun); several analytical choices were made after registration.",
+    "Search limited to English-language reports from 2016 onward in PubMed, Scopus and the Cochrane Library (Embase and Google Scholar, although registered, were not searched); pre-2016 randomized trials of a cell-free scaffold were excluded.",
+    "In the randomized trials, IKDC differences (2.4 and 6.5 points) were below the minimal clinically important difference (MCID) of 9.2 points; differences above it came only from non-randomized cohorts at moderate or serious risk of bias.",
+    "Patients were not blinded in four of the six randomized trials; serious confounding in six of nine non-randomized studies; two randomized trials were funded by the device manufacturer; one included trial was a pilot without an a priori power calculation.",
+    "Small samples (per-arm 10 to 52), mostly about two years of follow-up (only one study to ten years); harms inconsistently reported and further surgery analyzed as an endpoint only in two non-independent cohorts.",
+    "Population is focal chondral/osteochondral defects (Outerbridge/ICRS III-IV); osteoarthritis as the treated condition and concomitant realignment osteotomy were excluded, which limits applicability to established knee osteoarthritis.",
+    "Systematic review pooling mostly non-randomised studies: evidence level set to 3 (KRA scale reserves 5 for syntheses of RCTs)."
   ],
   "contradicts_existing": null,
   "reinforces_existing": null,
@@ -21,21 +24,26 @@
   "claims": [
     {
       "text": "Evidence that augmenting marrow stimulation improves function over isolated marrow stimulation for focal knee cartilage defects is inconsistent and not robust.",
-      "supporting_data": "Point estimate for function favored augmentation in 8 of 9 independent evidence sources (p = 0.039) but not when 4 unclassifiable studies were counted as unfavorable (8 of 13; p = 0.58); clinically important IKDC differences occurred only in non-randomized cohorts.",
+      "supporting_data": "Exploratory sign test, counting two non-independent cohorts once: function favored augmentation in 8 of 9 evidence sources with a determinable direction (p = 0.039; proportion 0.89, 95% CI 0.57 to 0.98), but 8 of 13 (p = 0.58) when the 4 unclassifiable studies were counted as unfavorable. Of 8 studies with IKDC means, the between-group difference exceeded the 9.2-point clinically important difference only in 4 non-randomized cohorts and none exceeded the 16.7-point threshold; in the two randomized trials reporting IKDC the differences were 2.4 and 6.5 points. Low certainty (GRADE).",
       "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
       "text": "Type I/III collagen membrane augmentation of marrow stimulation may improve patient-reported function compared with isolated marrow stimulation (low certainty).",
-      "supporting_data": "Authors' conclusion: Type I/III collagen membranes may improve patient-reported function (low certainty).",
+      "supporting_data": "All three type I/III collagen membrane studies favored augmentation on function: one randomized trial on the modified Cincinnati score at five and ten years (Hedges' g 1.53, 95% CI 0.55 to 2.51 glued and 1.21, 0.33 to 2.10 sutured, each vs the same 9 microfracture patients; arms indistinguishable to two years, separating as the microfracture arm declined; manufacturer-funded, high risk of bias from missing data, 37 of 47 analyzed at ten years) and two non-independent patient-preference cohorts (IKDC mean differences 12.6 and 14.4 points; g 0.63, 0.17 to 1.08 and 0.93, 0.20 to 1.66; no baseline scores). MOCART did not differ at ten years (p = 0.879). Authors' GRADE: may improve patient-reported function (low certainty).",
       "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
       "text": "A structural advantage of augmented over isolated marrow stimulation is not consistently supported.",
-      "supporting_data": "A structural advantage was statistically supported in 2 of 10 studies, in one only on a group-by-time interaction; effects on structure are very uncertain.",
+      "supporting_data": "Among 10 studies in the primary synthesis assessing structure, an advantage was statistically supported in 2 (in one only on the group-by-time interaction of a modified MOCART; five-year adjusted p = 0.098), suggested without a statistical test in 1 and not demonstrated in 7. Point estimates favored augmentation in all 5 classifiable evidence sources (sign test p = 0.063), falling to 5 of 9 (p = 1.00) when unclassifiable studies were counted as unfavorable. Structural outcomes across subgroups: very low certainty.",
       "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     }
-  ]
+  ],
+  "ai_review_notes": "Full text (PMC13805710) confirmed all three claims; supporting_data replaced with the exact results (sign tests with CI, per-study Hedges' g, IKDC differences against the 9.2/16.7-point thresholds, structural classification with the adjusted p = 0.098). Main limitations expanded from the full text (search restrictions, unblinded patients in 4 of 6 RCTs, manufacturer funding, pilot trial, randomized IKDC differences below the MCID, exclusion of osteoarthritis as the treated condition). Pain: 9 of 10 evidence sources favored augmentation (p = 0.021). Design (systematic review, 6 of 15 studies randomized) matches the abstract, so evidence_level was left unchanged; note the per-claim evidence_level of 5 is inconsistent with the top-level 3 and with the KRA rule for syntheses of mostly non-randomised studies, but was not changed because the design does not differ from the abstract.",
+  "full_text_checked": {
+    "date": "2026-12-08",
+    "source": "PMC13805710"
+  }
 }

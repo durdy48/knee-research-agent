@@ -1,12 +1,15 @@
 {
   "study_type": "Meta-analysis",
   "evidence_level": 5,
-  "primary_findings": "A meta-analysis of 11 RCTs (709 patients) with non-surgical knee OA found that gamified interventions reduced pain (SMD -0.75) and improved joint function (SMD -1.13), but effects on physical performance, balance and quality of life were heterogeneous and fragile.",
+  "primary_findings": "A PRISMA-reported, PROSPERO-registered systematic review and meta-analysis of 11 RCTs (709 patients) with non-surgical knee OA found that gamified interventions (mostly VR/exergame platforms with explicit game mechanics, 3-12 weeks, mostly vs active exercise controls) reduced pain (8 studies, n=451; SMD -0.75, 95% CI -1.21 to -0.28; GRADE low certainty) and improved WOMAC in the primary model (7 studies, n=395; SMD -1.13, 95% CI -2.11 to -0.15), but the WOMAC effect was not significant after HKSJ adjustment; effects on TUG, balance (BBS) and quality of life were heterogeneous and fragile (very low certainty).",
   "main_limitations": [
-    "Small evidence base (11 RCTs, 709 patients).",
-    "High heterogeneity and statistical fragility; TUG and QoL lost significance in sensitivity analyses.",
-    "Authors consider the joint-function effect uncertain despite a significant pooled estimate.",
-    "Comparator conditions not specified in the abstract; abstract-only review."
+    "Small evidence base (11 RCTs, 709 patients; 3-8 studies per outcome), including one pilot RCT.",
+    "Overall risk of bias high for most included studies; most lacked blinding of participants and personnel (not blinded), risking performance and detection bias.",
+    "Substantial heterogeneity (I2 81.5% pain, 94.6% WOMAC, 81.3% TUG, 87.5% BBS); WOMAC, TUG, QoL and BBS not significant after HKSJ small-sample adjustment.",
+    "GRADE certainty low for pain and very low for WOMAC, TUG, QoL and BBS.",
+    "Publication bias not assessed (fewer than 10 studies per outcome).",
+    "Comparators were mostly active exercise controls, one usual care and one sham control; interventions varied widely in platform, game design and duration (3-12 weeks), and outcomes were taken only at end of intervention (no long-term follow-up).",
+    "Protocol deviation from the PROSPERO registration: originally intended to include post-TKA populations and all VR interventions."
   ],
   "contradicts_existing": null,
   "reinforces_existing": null,
@@ -19,21 +22,26 @@
   "claims": [
     {
       "text": "Gamified interventions reduce pain intensity in non-surgical knee osteoarthritis.",
-      "supporting_data": "Meta-analysis of 11 RCTs (709 patients): SMD -0.75, 95% CI -1.21 to -0.28.",
+      "supporting_data": "8 RCTs (n=451), random-effects (DerSimonian-Laird) at end of intervention: SMD -0.75, 95% CI -1.21 to -0.28, P < 0.001; I2 = 81.5%; leave-one-out SMD -0.87 to -0.61 (all P < 0.05); authors report pain remained significant after HKSJ adjustment; GRADE certainty low (risk of bias, inconsistency).",
       "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
-      "text": "Gamified interventions improved joint function in pooled analysis, but the effect is uncertain due to high heterogeneity.",
-      "supporting_data": "SMD -1.13, 95% CI -2.11 to -0.15; authors judge the joint-function effect uncertain due to high heterogeneity and statistical fragility.",
+      "text": "Gamified interventions improved joint function (WOMAC) in the primary pooled analysis, but the effect is uncertain: very high heterogeneity and loss of significance after small-sample (HKSJ) adjustment.",
+      "supporting_data": "7 RCTs (n=395): SMD -1.13, 95% CI -2.11 to -0.15, P = 0.024; I2 = 94.6% (Subahi study the main source; omitting it reduced I2 to 54.6%); HKSJ-adjusted P = 0.151; GRADE certainty very low.",
       "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
       "text": "Effects of gamified interventions on physical performance, balance and quality of life in knee osteoarthritis are not robust.",
-      "supporting_data": "TUG and QoL lost statistical significance in sensitivity analyses; BBS showed no significant difference in the primary analysis.",
+      "supporting_data": "TUG (4 RCTs, n=282): MD -1.20 s, 95% CI -2.16 to -0.23, P = 0.015, I2 = 81.3%; HKSJ 95% CI -3.57 to 1.18, P = 0.207. QoL (3 RCTs, n=166): SMD 0.44, 95% CI 0.13 to 0.75, I2 = 0%; omitting Lin 2020 SMD 0.27 (-0.16 to 0.69), P = 0.216; HKSJ 95% CI -0.24 to 1.12, P = 0.109. BBS (4 RCTs, n=319): MD 2.33, 95% CI -0.14 to 4.81, P = 0.065, I2 = 87.5%; HKSJ 95% CI -1.69 to 6.35, P = 0.162. GRADE certainty very low for all three.",
       "evidence_level": 5,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     }
-  ]
+  ],
+  "ai_review_notes": "Full text (PMC13823574) confirmed all three claims; supporting_data enriched with study counts, n, I2, HKSJ-adjusted results and GRADE ratings. Claim 2 text made more precise: the 'uncertain' WOMAC effect is specifically non-significant after HKSJ adjustment (P = 0.151). For TUG the abstract's 'lost significance in sensitivity analyses' refers to the HKSJ adjustment; for QoL to both leave-one-out and HKSJ. Interventions were mostly VR/exergame platforms delivering explicit game mechanics; comparators mostly active exercise (one usual care, one sham). Design confirmed as a meta-analysis of RCTs; evidence level 5 unchanged, although GRADE certainty is low (pain) to very low (other outcomes) and most included trials were at high risk of bias.",
+  "full_text_checked": {
+    "date": "2026-12-08",
+    "source": "PMC13823574"
+  }
 }

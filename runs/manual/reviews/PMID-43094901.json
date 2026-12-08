@@ -1,13 +1,16 @@
 {
   "study_type": "Randomized Controlled Trial",
   "evidence_level": 4,
-  "primary_findings": "In a three-arm open-label RCT (94 randomized) with knee OA, radial pressure wave therapy applied to the two most painful points, the medial joint line or both joint lines, all combined with exercise, produced similar improvements in pain and WOMAC with no group-by-time interaction and no significant four-month differences.",
+  "primary_findings": "In a single-centre, open-label, three-arm RCT (94 randomized adults aged 50-80 with knee OA; 82 with post-baseline data, 71 assessed at four months), three weekly radial pressure wave therapy sessions (2,000 impulses, 2.0 bar, 10 Hz) applied to the two most painful points, the medial joint line, or both medial and lateral joint lines, all combined with the same supervised and home exercise program, produced similar improvements in pain (NRS) and WOMAC: the protocol-specified ANOVA (70 complete cases) showed time effects but no group-by-time interaction, and exploratory four-month MMRM contrasts showed no significant differences after Holm adjustment. The authors state the estimates do not establish equivalence or a preferred application site, and improvements cannot be attributed specifically to RPWT.",
   "main_limitations": [
-    "Single-centre, open-label design.",
-    "Attrition: 94 randomized, 71 assessed at four months; findings sensitive to assumptions about missing outcomes.",
-    "All arms received RPWT plus exercise, so improvements cannot be attributed specifically to RPWT; no sham or exercise-only arm.",
-    "MMRM contrasts were exploratory post hoc; results do not establish equivalence.",
-    "Abstract-only review."
+    "Single-centre, open-label design: participants and treating physicians were not blinded, and two of the three outcome assessors also delivered treatment.",
+    "No placebo or sham arm and no exercise-only arm: all arms received RPWT plus exercise, so improvements cannot be attributed specifically to RPWT.",
+    "Attrition: 94 randomized, 82 with post-baseline data, 71 assessed at four months (23/94 missing); a scenario of systematic between-group differences in missing outcomes made the combined joint-line pain contrast significant toward worse outcomes (1.85 points, 95% CI 0.46 to 3.25; Holm p = 0.040).",
+    "Protocol-specified ANOVA restricted to 70 complete cases; MMRM and imputation analyses were exploratory post hoc, specified after earlier results were available.",
+    "Sample size planned for a 2.0-point pain difference with a two-mean approximation; it does not establish power for the three-arm design, no equivalence or non-inferiority margin was specified, and nonsignificant results do not establish equivalence.",
+    "Strategies differed in both treated location and local impulse distribution, and painful points were not mapped relative to the joint lines, so a pure location effect cannot be isolated.",
+    "No blocking or stratification; baseline imbalances in sex, symptom duration and radiographic severity.",
+    "Short follow-up (four months); home-exercise adherence not measured; older, predominantly female population (68.1% women)."
   ],
   "contradicts_existing": null,
   "reinforces_existing": null,
@@ -20,15 +23,20 @@
   "claims": [
     {
       "text": "Joint-line application of radial pressure wave therapy did not show superiority over pain-site-guided application for knee OA pain or WOMAC at four months.",
-      "supporting_data": "Four-month MMRM differences vs pain-site-guided: medial -0.01 NRS (95% CI -1.33 to 1.31) and -0.52 WOMAC (-10.78 to 9.74); combined 1.01 NRS (-0.32 to 2.35) and 7.07 WOMAC (-3.35 to 17.49); none significant after Holm adjustment; no group-by-time interaction in ANOVA.",
+      "supporting_data": "RCT, 33/31/30 randomized; four-month MMRM (n = 82; 26/23/22 assessed at month 4) adjusted differences vs pain-site-guided: medial joint line -0.01 NRS (95% CI -1.33 to 1.31; Holm p = 1.000) and -0.52 WOMAC (-10.78 to 9.74; Holm p = 1.000); medial + lateral joint lines 1.01 NRS (-0.32 to 2.35; Holm p = 0.543) and 7.07 WOMAC (-3.35 to 17.49; Holm p = 0.543). Protocol-specified ANOVA (70 complete cases): group-by-time interaction pain F = 0.42, p = 0.796; WOMAC F = 0.46, Huynh-Feldt p = 0.753. Imputation of all 94 randomized gave similar estimates (Holm p 1.000 and 0.553). Authors: results do not establish equivalence; combined joint-line intervals remain compatible with a clinically relevant disadvantage.",
       "evidence_level": 4,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     },
     {
       "text": "Radial pressure wave therapy was associated with transient application pain in about one in five patients, with no other adverse events recorded.",
-      "supporting_data": "Six participants per group (18.2%-20.0%) reported application pain, three per group with concurrent erythema; pain did not persist.",
+      "supporting_data": "Six participants per arm reported pain during RPWT application (18.2%, 19.4% and 20.0% of 33, 31 and 30 randomized, all of whom received at least one session); in three of the six per arm it was accompanied by erythema at the application site. The pain resolved at the end of the application and did not persist; no other adverse events, serious events or event-related withdrawals were recorded. Pain intensity was not scored and erythema duration was not recorded.",
       "evidence_level": 4,
-      "needs_full_text_confirmation": true
+      "needs_full_text_confirmation": false
     }
-  ]
+  ],
+  "ai_review_notes": "Full text (PMC13796421) confirmed both claims; supporting_data enriched with Holm-adjusted p values, the protocol-specified ANOVA interaction tests and arm-level adverse-event percentages. Design confirmed as an open-label three-arm RCT comparing three active RPWT application strategies within a common exercise program, with no sham or exercise-only arm; evidence level 4 unchanged. Limitations updated from the full text (assessor/provider overlap, post hoc reanalysis, missing-data sensitivity, location vs impulse-distribution confounding, baseline imbalances). The trial addresses where to apply RPWT, not whether RPWT adds benefit over exercise.",
+  "full_text_checked": {
+    "date": "2026-12-08",
+    "source": "PMC13796421"
+  }
 }
