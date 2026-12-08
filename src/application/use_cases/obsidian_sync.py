@@ -31,8 +31,11 @@ def sync_obsidian(month: Optional[str] = None) -> Path:
     tdir = paths.knowledge_en_dir()
     topic_ids: List[str] = [p.name for p in tdir.iterdir() if p.is_dir()] if tdir.is_dir() else []
     topics = [t for t in (store.load_topic(t) for t in topic_ids) if t is not None]
+    from infrastructure.repositories.evidence_catalog import EvidenceCatalog
+
+    catalog = EvidenceCatalog()
     for t in topics:
-        paths.obsidian_topic_file(t.topic_id).write_text(render_topic_es(t), encoding="utf-8")
+        paths.obsidian_topic_file(t.topic_id).write_text(render_topic_es(t, catalog), encoding="utf-8")
 
     # 2) The month's reports (Executive Report + Personal Insight), if they exist.
     reports = paths.root() / "reports"

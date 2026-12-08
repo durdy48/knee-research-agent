@@ -11,6 +11,8 @@ from typing import Dict, List, Optional
 
 from core.models import ClinicalTrial, DiscoveryBatch, Paper, classify_evidence
 
+from .labels_es import STUDY_TYPE_ES
+
 AREA_ES = {
     "PRP": "PRP (plasma rico en plaquetas)",
     "Mesenchymal Stem Cells": "Células madre mesenquimales",
@@ -36,13 +38,6 @@ PHASE_ES = {
 TYPE_ES = {"INTERVENTIONAL": "Intervencional", "OBSERVATIONAL": "Observacional",
            "EXPANDED_ACCESS": "Acceso expandido"}
 
-STUDY_TYPE_ES = {
-    "Meta-analysis": "Metaanálisis", "Systematic Review": "Revisión sistemática",
-    "Randomized Controlled Trial": "Ensayo controlado aleatorizado",
-    "Cohort Study": "Estudio de cohortes", "Case-Control Study": "Estudio de casos y controles",
-    "Case Series": "Serie de casos", "Clinical Guideline": "Guía clínica",
-    "Expert Opinion": "Opinión de expertos", "Other": "Otro tipo de estudio",
-}
 
 INTERVENTION_TYPE_ES = {
     "(DRUG)": "(fármaco)", "(BIOLOGICAL)": "(biológico)", "(DEVICE)": "(dispositivo)",

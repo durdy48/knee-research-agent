@@ -23,6 +23,13 @@ from core.storage import paths
 from infrastructure.renderers.topic_renderer import render_topic_en, render_topic_es
 
 
+
+def _catalog():
+    from infrastructure.repositories.evidence_catalog import EvidenceCatalog
+
+    return EvidenceCatalog()
+
+
 class KnowledgeStore:
     def __init__(self) -> None:
         self.en_dir = paths.knowledge_en_dir()
@@ -59,7 +66,7 @@ class KnowledgeStore:
         # Spanish Obsidian view (a view, not the source of truth), under Temas/.
         obsidian_topic = paths.obsidian_topic_file(topic.topic_id)
         obsidian_topic.parent.mkdir(parents=True, exist_ok=True)
-        obsidian_topic.write_text(render_topic_es(topic), encoding="utf-8")
+        obsidian_topic.write_text(render_topic_es(topic, _catalog()), encoding="utf-8")
         return cur_md
 
     # -- ledger ------------------------------------------------------------------

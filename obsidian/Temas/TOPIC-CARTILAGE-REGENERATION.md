@@ -10,10 +10,23 @@ _Aún no establecido._
 
 ## Controversias
 
-### Nuance against ACI superiority: at 2 years microfracture was not inferior and scored better on SF-36 physical component.
-- Nivel de resolución: **open**
-- A favor: 10.1016/j.arthro.2019.08.024
-- En contra: 10.2106/00004623-200403000-00001
+### Matiz frente a la superioridad del implante de condrocitos autólogos (ACI): a los 2 años la microfractura no fue inferior y puntuó mejor en el componente físico del SF-36.
+
+- Estado: **abierta** · 1 estudio(s) a favor, 1 en contra
+- A favor:
+  - *Implante de condrocitos autólogos frente a microfractura en la rodilla: metaanálisis y revisión sistemática* (Metaanálisis, 2020) · [10.1016/j.arthro.2019.08.024](https://doi.org/10.1016/j.arthro.2019.08.024)
+- En contra:
+  - *Implante de condrocitos autólogos comparado con microfractura en la rodilla. Un ensayo aleatorizado* (Ensayo controlado aleatorizado, 2004) · [10.2106/00004623-200403000-00001](https://doi.org/10.2106/00004623-200403000-00001)
+
+## Estudios
+
+### Apoyan lo consolidado
+
+- *Implante de condrocitos autólogos frente a microfractura en la rodilla: metaanálisis y revisión sistemática* (Metaanálisis, 2020) · [10.1016/j.arthro.2019.08.024](https://doi.org/10.1016/j.arthro.2019.08.024)
+
+### Lo cuestionan
+
+- *Implante de condrocitos autólogos comparado con microfractura en la rodilla. Un ensayo aleatorizado* (Ensayo controlado aleatorizado, 2004) · [10.2106/00004623-200403000-00001](https://doi.org/10.2106/00004623-200403000-00001)
 
 ## Preguntas abiertas
 
@@ -21,5 +34,5 @@ _Ninguna en seguimiento._
 
 ## Cambios recientes
 
-- 2026-07-11: New (confianza 0.5 -> 0.6)
-- 2026-07-11: Contradiction (confianza 0.6 -> 0.48)
+- 2026-07-11: Nuevo (confianza 0.5 → 0.6)
+- 2026-07-11: Contradicción (confianza 0.6 → 0.48)

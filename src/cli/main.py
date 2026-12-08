@@ -184,6 +184,21 @@ def cmd_discover(args: argparse.Namespace) -> int:
     return 1 if total_failure else 0
 
 
+def cmd_translations(args: argparse.Namespace) -> int:
+    from infrastructure.repositories.text_translations import TextTranslations, add_pending, view_texts
+
+    texts = view_texts()
+    added = add_pending(texts)
+    tr = TextTranslations()
+    missing = [t for t in texts if not tr.has(t)]
+    print(f"Canonical texts shown in Spanish views: {len(texts)} — translated: {len(texts) - len(missing)}, "
+          f"pending: {len(missing)} ({added} newly registered)")
+    if missing:
+        print("Fill them in knowledge/translations.es.json (e.g. ask Claude Code), then: "
+              "./kra obsidian-sync && ./kra report-month")
+    return 0
+
+
 def cmd_stats(args: argparse.Namespace) -> int:
     from application.use_cases.stats import format_stats, gather_stats
 
@@ -415,6 +430,9 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--strength", default=None, help="free-text note on strength")
     p.add_argument("--notes", default=None, help="free-text notes")
     p.set_defaults(func=cmd_track)
+
+    p = sub.add_parser("translations", help="register canonical texts that still need a Spanish Translation")
+    p.set_defaults(func=cmd_translations)
 
     p = sub.add_parser("stats", help="show a one-glance dashboard of the knowledge base and runs")
     p.set_defaults(func=cmd_stats)

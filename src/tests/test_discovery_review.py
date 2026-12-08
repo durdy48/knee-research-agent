@@ -108,6 +108,34 @@ def main() -> int:
         again = consolidate_topic_knowledge("PRP", when="2026-12-08")
         assert not again.changed and again.ledger_ids == []
 
+        # Spanish views show the study behind each id (title, design, year, link), in Spanish.
+        from application.use_cases.executive_report import generate_executive_report
+        from infrastructure.renderers.topic_renderer import render_topic_es
+        from infrastructure.repositories.evidence_catalog import EvidenceCatalog
+        from infrastructure.repositories.knowledge_store import KnowledgeStore
+
+        catalog = EvidenceCatalog()
+        assert catalog.format_es("10.9/one") == \
+            "*Paper 1* (Ensayo controlado aleatorizado, 2026) · [10.9/one](https://doi.org/10.9/one)"
+        assert catalog.format_es("10.0/unknown") == "`10.0/unknown`"
+        view = render_topic_es(KnowledgeStore().load_topic("TOPIC-PRP"), catalog)
+        for s in ["## Estudios", "*Paper 1*", "Refuerzo", "Contradicción", "Estado: **"]:
+            assert s in view, f"missing in topic view: {s}"
+        report = generate_executive_report("2026-12", out_dir=root / "tmp-report").read_text(encoding="utf-8")
+        for s in ["**Refuerzo** — la nueva evidencia refuerza", "  - Estudio: *Paper 1*", "### PRP (plasma rico en plaquetas)"]:
+            assert s in report, f"missing in report: {s}"
+
+        # Canonical texts: registered as pending, then shown in Spanish once translated.
+        from infrastructure.repositories.text_translations import add_pending, view_texts
+        texts = view_texts()
+        q = KnowledgeStore().load_topic("TOPIC-PRP").controversies[0].question
+        assert q in texts and add_pending(texts) == len(texts) and add_pending(texts) == 0
+        tf = root / "knowledge" / "translations.es.json"
+        data = json.loads(tf.read_text(encoding="utf-8"))
+        data["items"][q] = "Pregunta en español"
+        tf.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+        assert "### Pregunta en español" in render_topic_es(KnowledgeStore().load_topic("TOPIC-PRP"), EvidenceCatalog())
+
         # 4) The package context now includes the discovered claim (the topic evolved).
         ctx = dr.topic_context(["PRP"])
         assert "[10.9/one]" in ctx and "Open controversies" in ctx

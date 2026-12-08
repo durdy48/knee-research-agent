@@ -234,9 +234,11 @@ never modified.
 
 **Spanish Translation**
 A faithful Spanish rendering of a source's title or summary for the patient-facing view,
-produced by an engine (e.g. Claude Code) and stored beside the English original
-(`translations.es.json`). It never replaces, summarises or reinterprets the original; when
-missing, the view falls back to the original text and flags it as untranslated.
+produced by an engine (e.g. Claude Code) and stored beside the English original: per
+Discovery Batch (`sources/discovery/YYYY-MM/translations.es.json`) for discovered titles and
+trial summaries, and `knowledge/translations.es.json` for canonical texts the views show
+(study titles, controversy questions, open questions). It never replaces, summarises or
+reinterprets the original; when missing, the view falls back to the original text.
 
 **Evidence Extraction**
 The step that reads papers and extracts structured evidence.

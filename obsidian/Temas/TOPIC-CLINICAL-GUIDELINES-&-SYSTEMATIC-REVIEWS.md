@@ -12,10 +12,20 @@ _Aún no establecido._
 
 _Sin controversias abiertas._
 
+## Estudios
+
+### Apoyan lo consolidado
+
+- *Guías de la OARSI para el tratamiento no quirúrgico de la artrosis de rodilla, de cadera y poliarticular* (Guía clínica, 2019) · [10.1016/j.joca.2019.06.011](https://doi.org/10.1016/j.joca.2019.06.011)
+
+### Lo cuestionan
+
+_Ninguno._
+
 ## Preguntas abiertas
 
 _Ninguna en seguimiento._
 
 ## Cambios recientes
 
-- 2026-07-11: New (confianza 0.5 -> 0.6)
+- 2026-07-11: Nuevo (confianza 0.5 → 0.6)

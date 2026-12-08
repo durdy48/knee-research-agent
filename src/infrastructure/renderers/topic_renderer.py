@@ -8,6 +8,8 @@ from __future__ import annotations
 
 from core.models import ClinicalTopic
 
+from .labels_es import IMPACT_ES, RESOLUTION_ES, es
+
 
 def _confidence_band(c: float) -> str:
     if c >= 0.75:
@@ -68,11 +70,20 @@ def render_topic_en(topic: ClinicalTopic) -> str:
     return "\n".join(x for x in lines if x is not None)
 
 
-def render_topic_es(topic: ClinicalTopic) -> str:
+def render_topic_es(topic: ClinicalTopic, catalog=None) -> str:
     """Spanish Obsidian view. Section structure per the Clinical Topic template (Spanish);
-    data is carried over from the canonical topic. Full translation/enrichment of the prose
-    is a later step (it must never change the scientific conclusion)."""
+    data is carried over from the canonical topic. ``catalog`` (an EvidenceCatalog) turns
+    each evidence id into the study's title, design, year and link. Free-text prose from the
+    canonical topic (consensus, controversy questions) stays in its original language until a
+    Spanish Translation exists — it must never change the scientific conclusion."""
     band = {"high": "alta", "moderate": "moderada", "low": "baja"}[_confidence_band(topic.confidence)]
+
+    def ref(label: str) -> str:
+        return catalog.format_es(label) if catalog is not None else label
+
+    def tr(text: str) -> str:
+        return catalog.es(text) if catalog is not None else text
+
     lines = [
         f"# {topic.name}",
         "",
@@ -90,23 +101,31 @@ def render_topic_es(topic: ClinicalTopic) -> str:
     ]
     if topic.controversies:
         for c in topic.controversies:
-            lines += [
-                f"### {c.question}",
-                f"- Nivel de resolución: **{c.resolution_level}**",
-                f"- A favor: {', '.join(c.supporting_studies) or '—'}",
-                f"- En contra: {', '.join(c.contradicting_studies) or '—'}",
-                "",
-            ]
+            lines += [f"### {tr(c.question)}", "",
+                      f"- Estado: **{es(RESOLUTION_ES, c.resolution_level)}** · "
+                      f"{len(c.supporting_studies)} estudio(s) a favor, {len(c.contradicting_studies)} en contra",
+                      "- A favor:", *[f"  - {ref(s)}" for s in c.supporting_studies],
+                      "- En contra:", *[f"  - {ref(s)}" for s in c.contradicting_studies], ""]
     else:
         lines += ["_Sin controversias abiertas._", ""]
     lines += [
+        "## Estudios",
+        "",
+        "### Apoyan lo consolidado",
+        "",
+        *([f"- {ref(s)}" for s in topic.supporting_evidence] or ["_Ninguno todavía._"]),
+        "",
+        "### Lo cuestionan",
+        "",
+        *([f"- {ref(s)}" for s in topic.contradicting_evidence] or ["_Ninguno._"]),
+        "",
         "## Preguntas abiertas",
         "",
-        *([f"- {q}" for q in topic.open_questions] or ["_Ninguna en seguimiento._"]),
+        *([f"- {tr(q)}" for q in topic.open_questions] or ["_Ninguna en seguimiento._"]),
         "",
         "## Cambios recientes",
         "",
-        *([f"- {e.date}: {e.impact} (confianza {e.confidence_before} -> {e.confidence_after})"
+        *([f"- {e.date}: {es(IMPACT_ES, e.impact)} (confianza {e.confidence_before} → {e.confidence_after})"
            for e in topic.events] or ["_Sin cambios todavía._"]),
         "",
     ]

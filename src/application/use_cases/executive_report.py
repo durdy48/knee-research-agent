@@ -9,6 +9,7 @@ has a Discovery Batch (`kra discover`). Deterministic — same inputs, same repo
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 from typing import Dict, List, Optional
 
@@ -86,6 +87,11 @@ def generate_executive_report(month: str, *, run_dir: Optional[Path] = None,
     for d in deltas:
         by_topic.setdefault(d["topic_id"], []).append(d)
 
+    from infrastructure.renderers.discovery_renderer import AREA_ES
+    from infrastructure.renderers.labels_es import IMPACT_ES, IMPACT_MEANING_ES, RESOLUTION_ES, es
+    from infrastructure.repositories.evidence_catalog import EvidenceCatalog
+
+    catalog = EvidenceCatalog()
     topics = {tid: store.load_topic(tid) for tid in by_topic}
     n_topics = len(by_topic)
     n_deltas = len(deltas)
@@ -112,22 +118,29 @@ def generate_executive_report(month: str, *, run_dir: Optional[Path] = None,
     lines += ["## Cambios por tema", ""]
     for tid, ds in by_topic.items():
         t = topics.get(tid)
-        name = t.name if t else tid
+        name = AREA_ES.get(t.name, t.name) if t else tid
         ver = f" (v{t.version})" if t else ""
         lines.append(f"### {name}{ver}")
         for d in ds:
             cb, ca = d.get("confidence_before"), d.get("confidence_after")
-            lines.append(f"- **{d.get('impact')}** — {d.get('what_changed')} "
-                         f"(confianza {cb} → {ca}); evidencia: {', '.join(d.get('evidence', [])) or '—'}")
+            impact = d.get("impact")
+            lines.append(f"- **{es(IMPACT_ES, impact)}** — {IMPACT_MEANING_ES.get(impact, d.get('what_changed'))} "
+                         f"(confianza {cb} → {ca})")
+            for ev in d.get("evidence", []):
+                lines.append(f"  - Estudio: {catalog.format_es(ev)}")
+            for ch in d.get("controversy_changes", []):
+                m = re.search(r"-> (\w+)", ch)
+                state = es(RESOLUTION_ES, m.group(1)) if m else "abierta"
+                lines.append(f"  - Controversia: {state}")
         lines.append("")
 
     # 3. Controversias abiertas
     lines += ["## Controversias abiertas", ""]
     if controversies:
         for tid, c in controversies:
-            name = topics[tid].name if topics.get(tid) else tid
-            lines += [f"### {name}: {c.question}",
-                      f"- Nivel de resolución: **{c.resolution_level}**",
+            name = AREA_ES.get(topics[tid].name, topics[tid].name) if topics.get(tid) else tid
+            lines += [f"### {name}: {catalog.es(c.question)}",
+                      f"- Estado: **{es(RESOLUTION_ES, c.resolution_level)}**",
                       f"- A favor: {len(c.supporting_studies)} · En contra: {len(c.contradicting_studies)}",
                       ""]
     else:
@@ -140,8 +153,10 @@ def generate_executive_report(month: str, *, run_dir: Optional[Path] = None,
         area = id_to_area.get(tid)
         if area:
             open_qs += [q for q in _open_questions_for(area, provider, gold) if q not in open_qs]
+        t = topics.get(tid)  # questions raised by reviewed discoveries live on the topic
+        open_qs += [q for q in (t.open_questions if t else []) if q not in open_qs]
     if open_qs:
-        lines += [f"- {q}" for q in open_qs] + [""]
+        lines += [f"- {catalog.es(q)}" for q in open_qs] + [""]
     else:
         lines += ["_Ninguna registrada._", ""]
 

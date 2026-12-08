@@ -201,9 +201,10 @@ are the Gold Standard `areas`; `area_to_topic_id()` maps them to `TOPIC-…` ids
 - **CLI** — `./kra <command>`. Current pipeline: `discover` (needs network),
   `run research [--no-discover]`, `review-package --discovery YYYY-MM`, `consolidate-topic`,
   `report-month`, `insights-month`, `obsidian-sync`, `track` (personal measurements, local),
-  `stats`; benchmark: `benchmark --model stub|fake|manual|claude`, `review-package`; legacy
-  MVP: `ingest`, `review`, `consolidate`, `report`, `insight`, `list`, `run paper`.
-  `make help` lists the shortcuts.
+  `translations` (registers canonical texts lacking a Spanish Translation), `stats`;
+  benchmark: `benchmark --model stub|fake|manual|claude`, `review-package`; legacy MVP:
+  `ingest`, `review`, `consolidate`, `report`, `insight`, `list`, `run paper`. `make help`
+  lists the shortcuts.
 - **Network** — only `kra discover` (PubMed, ClinicalTrials.gov) and `--model claude` go
   online. Tests are offline: adapters take an injected fetcher. If the interpreter has no
   `ssl` module, HTTPS falls back to the system `curl`.
@@ -259,9 +260,14 @@ gap.
   Discovery Batch are leads, not Evidence: they reach a Topic only through review →
   Quality Gates → consolidation. A Clinical Trial is never Evidence until its results are
   published as a Paper.
-- **Spanish Translations** (`sources/discovery/YYYY-MM/translations.es.json`) must be
-  faithful: no summarising, adding or reinterpreting; keep numbers, drug and device names.
-  Leave a slot empty rather than guess — the view then shows the English original.
+- **Spanish views cite studies, not ids.** `EvidenceCatalog`
+  (`infrastructure/repositories/evidence_catalog.py`) turns a DOI/PMID into title, design,
+  year and link for the Obsidian topics and the Executive Report. After a run adds evidence,
+  run `./kra translations` and fill `knowledge/translations.es.json`.
+- **Spanish Translations** (`sources/discovery/YYYY-MM/translations.es.json`,
+  `knowledge/translations.es.json`) must be faithful: no summarising, adding or
+  reinterpreting; keep numbers, drug and device names. Leave a slot empty rather than guess —
+  the view then shows the English original.
 - **Privacy:** the repository is **public** on GitHub. The Patient Profile, `tracking.jsonl`
   and Personal Insights (`reports/*-insights.md`, `Insight-*.md`) are gitignored and never
   leave the machine — never put anything from `patient/` into a source query, a commit, an

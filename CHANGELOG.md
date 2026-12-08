@@ -21,6 +21,11 @@ semantic versioning once it leaves the Release Candidate phase.
   gold, through the same Quality Gates. Discovery also dedups against earlier batches.
 - **ResearchRun Phase 0**: `kra run research` runs Literature Discovery first (manifest +
   metrics; network failures never stop the run; `--no-discover` to skip).
+- **Spanish views that cite studies**: Obsidian topics and the Executive Report show each
+  study's title (in Spanish when translated), design, year and link instead of bare DOIs;
+  impacts and controversy states in Spanish; a "Estudios" section per topic; open questions
+  raised by reviewed discoveries reach the report. `kra translations` +
+  `knowledge/translations.es.json` translate canonical texts (57 done).
 - **Personal tracking** (`kra track`): monthly measurements in the local
   `patient/tracking.jsonl`, shown with month-to-month change in the Personal Insight.
   Personal Insights are now gitignored (the repository is public).
