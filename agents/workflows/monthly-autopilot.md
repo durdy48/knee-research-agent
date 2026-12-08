@@ -1,6 +1,8 @@
 <!--
 WORKFLOW — the concrete, executable form of `monthly-research.md` for an AI agent (e.g. the
-scheduled Claude task "Kra monthly run"). It sequences KRA commands and the agent's own
+scheduled Claude task "Kra monthly run", set to "Only on this computer" so it runs on the Mac in the project
+folder, with the user's sandbox allow-list for PubMed and ClinicalTrials.gov — the cloud/VM
+mode blocks those hosts). It sequences KRA commands and the agent's own
 engine work (translation, review). Follows ADR-0001 and CLAUDE.md. Versioned on purpose:
 change the monthly behaviour here, not in the scheduler.
 -->
@@ -21,6 +23,9 @@ view (report, insight, visit sheet, Obsidian) and deliver a short Spanish summar
   the field empty (a review stance null, a translation slot empty).
 - Never push to GitHub (the repository is public). Commit locally only, never personal files
   (`patient/`, `*-insights.md`, `*-consulta.md` are gitignored — do not force-add them).
+- If a source is blocked (network or allow-list error), never disable the sandbox or look for
+  another way out: continue — the month's Discovery Batch is kept — and report the error in
+  the summary.
 - Never give medical advice. Every summary ends with: KRA no sustituye el criterio de un
   profesional sanitario.
 
