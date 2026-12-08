@@ -256,8 +256,9 @@ The step that applies the Personal Intelligence Layer to produce personalised in
 **Personal Insight Engine**
 The component (`src/core/insight/`) that answers "given all the evidence, what changed for
 *me*?" using a transparent relevance score (Clinical Match + Goal Match + Evidence Strength
-+ Novelty), and cites the studies behind each change (title, design, year, link). It highlights relevance and suggests prudent next steps; it never changes the
-science (Golden Rule 3) nor prescribes (Golden Rule 5).
++ Novelty), and cites the studies behind each change (title, design, year, link). It
+highlights relevance and suggests prudent next steps; it never changes the science (Golden
+Rule 3) nor prescribes (Golden Rule 5).
 
 **Patient Profile**
 The person's context, in two parts: *Estables* (age, surgeries, diagnoses) and *Variables*

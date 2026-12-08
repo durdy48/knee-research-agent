@@ -10,9 +10,9 @@ En 2026-12 se actualizaron **6 temas** con **11 cambios de conocimiento** (Knowl
 
 ### Ejercicio y rehabilitación (v4)
 - **Refuerzo** — la nueva evidencia refuerza lo que ya se sabía (confianza 0,60 → 0,68)
-  - Estudio: *Metaanálisis en red de la eficacia de diferentes terapias de ejercicio en pacientes con artrosis de rodilla.* (Revisión sistemática, 2026) · [10.7717/peerj.21900](https://doi.org/10.7717/peerj.21900)
+  - Estudio: *Metaanálisis en red de la eficacia de diferentes terapias de ejercicio en pacientes con artrosis de rodilla.* (Metaanálisis, 2026) · [10.7717/peerj.21900](https://doi.org/10.7717/peerj.21900)
 - **Refuerzo** — la nueva evidencia refuerza lo que ya se sabía (confianza 0,68 → 0,76)
-  - Estudio: *Efectos del ejercicio basado en ciclismo sobre los dominios del KOOS en adultos con artrosis de rodilla: revisión sistemática y metaanálisis.* (Revisión sistemática, 2026) · [10.3389/fspor.2026.1993431](https://doi.org/10.3389/fspor.2026.1993431)
+  - Estudio: *Efectos del ejercicio basado en ciclismo sobre los dominios del KOOS en adultos con artrosis de rodilla: revisión sistemática y metaanálisis.* (Metaanálisis, 2026) · [10.3389/fspor.2026.1993431](https://doi.org/10.3389/fspor.2026.1993431)
 
 ### Células madre mesenquimales (v5)
 - **Refuerzo** — la nueva evidencia refuerza lo que ya se sabía (confianza 0,48 → 0,56)

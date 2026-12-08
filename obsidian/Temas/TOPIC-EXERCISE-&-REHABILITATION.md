@@ -17,8 +17,8 @@ _Sin controversias abiertas._
 ### Apoyan lo consolidado
 
 - *Ejercicio para la artrosis de rodilla* (Metaanálisis, 2015) · [10.1002/14651858.CD004376.pub3](https://doi.org/10.1002/14651858.CD004376.pub3)
-- *Metaanálisis en red de la eficacia de diferentes terapias de ejercicio en pacientes con artrosis de rodilla.* (Revisión sistemática, 2026) · [10.7717/peerj.21900](https://doi.org/10.7717/peerj.21900)
-- *Efectos del ejercicio basado en ciclismo sobre los dominios del KOOS en adultos con artrosis de rodilla: revisión sistemática y metaanálisis.* (Revisión sistemática, 2026) · [10.3389/fspor.2026.1993431](https://doi.org/10.3389/fspor.2026.1993431)
+- *Metaanálisis en red de la eficacia de diferentes terapias de ejercicio en pacientes con artrosis de rodilla.* (Metaanálisis, 2026) · [10.7717/peerj.21900](https://doi.org/10.7717/peerj.21900)
+- *Efectos del ejercicio basado en ciclismo sobre los dominios del KOOS en adultos con artrosis de rodilla: revisión sistemática y metaanálisis.* (Metaanálisis, 2026) · [10.3389/fspor.2026.1993431](https://doi.org/10.3389/fspor.2026.1993431)
 
 ### Lo cuestionan
 
